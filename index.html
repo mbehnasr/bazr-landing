@@ -147,7 +147,7 @@ a,button{ touch-action:manipulation; }
 
 }
 
-/* ── 2 · The growth story: day 1 → 29 → 83, ریشه → گل (sticky while the section scrolls by) ── */
+/* ── 2 · The growth story: day 1 → 29 → 83, بذر → گل (sticky while the section scrolls by) ── */
 .grow{ position:relative; }
 .grow-stick{ padding-block:var(--sec) 0; }
 .grow-grid{ display:grid; gap:24px; justify-items:center; text-align:center; }
@@ -520,24 +520,23 @@ html:not(.js) .try, html:not(.js) [data-water-btn]{ display:none; }
         <h2 id="grow-h" class="h2">هر قدمی که در مسیرتان جلو می‌روید، بذر شما هم رشد می‌کند.</h2>
         <p class="day" aria-hidden="true"><span class="day-l">روز</span><span class="day-n" data-day>۱</span></p>
         <span class="day-bar" aria-hidden="true"><i data-bar></i></span>
-        <span class="stage-chip" aria-hidden="true" data-stage-name>ریشه</span>
+        <span class="stage-chip" aria-hidden="true" data-stage-name>بذر</span>
       </div>
       <div class="grow-art grow-live" aria-hidden="true">
         <img class="plant on" data-plant="0" src="assets/looks/story/plant-1.webp" width="480" height="720" alt="" decoding="async">
         <img class="plant" data-plant="1" src="assets/looks/story/plant-2.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
         <img class="plant" data-plant="2" src="assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
-        <img class="plant" data-plant="3" src="assets/looks/story/plant-4.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
-        <img class="plant" data-plant="4" src="assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+        <img class="plant" data-plant="3" src="assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
         <div class="seed-host" data-seed='{"size":130,"mood":"happy"}' data-tap data-grow-seed></div>
         <div class="worm-host" data-worm></div>
       </div>
       <div class="grow-static">
         <ol class="strip">
-          <li><img src="assets/looks/story/plant-1.webp" width="480" height="720" alt="" loading="lazy" decoding="async"><b>ریشه</b><small>روز ۱</small></li>
+          <li><img src="assets/looks/story/plant-1.webp" width="480" height="720" alt="" loading="lazy" decoding="async"><b>بذر</b><small>روز ۱</small></li>
           <li><img src="assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async"><b>ساقه</b><small>روز ۲۹</small></li>
           <li><img src="assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async"><b>گل</b><small>روز ۸۳</small></li>
         </ol>
-        <p class="stages-all">ریشه، جوانه، ساقه، برگ، گل</p>
+        <p class="stages-all">بذر، ریشه، ساقه، گل</p>
       </div>
     </div>
   </div>
@@ -678,13 +677,12 @@ html:not(.js) .try, html:not(.js) [data-water-btn]{ display:none; }
           <img class="cg-plant" data-cg="0" src="assets/looks/story/plant-1.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
           <img class="cg-plant" data-cg="1" src="assets/looks/story/plant-2.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
           <img class="cg-plant" data-cg="2" src="assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
-          <img class="cg-plant" data-cg="3" src="assets/looks/story/plant-4.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
-          <img class="cg-plant on" data-cg="4" src="assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="cg-plant on" data-cg="3" src="assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
           <span class="cg-stage" aria-hidden="true" data-cg-name>گل</span>
         </figure>
         <p class="card-eye">دوره</p>
         <h3 class="card-h">هر دوره،<br>باغی که رشد می‌کند.</h3>
-        <p class="card-p">ویس‌های هر دوره مرحله‌به‌مرحله می‌آیند، از ریشه تا گل.</p>
+        <p class="card-p">ویس‌های هر دوره مرحله‌به‌مرحله می‌آیند، از بذر تا گل.</p>
       </li>
       <li class="card" data-card="places">
         <figure class="frame"><img src="assets/looks/story/places-480.webp" srcset="assets/looks/story/places-480.webp 480w, assets/looks/story/places-760.webp 760w" sizes="(min-width:1024px) 380px, (min-width:700px) 340px, calc(100vw - 72px)" width="760" height="950" alt="نقاشی باغ بذر با چهار جای آن: سفره‌خانه، تخت زیر ماه، حیاط ورزش و آینه‌ی میان گل‌ها" loading="lazy" decoding="async"></figure>
@@ -714,14 +712,13 @@ html:not(.js) .try, html:not(.js) [data-water-btn]{ display:none; }
       <div class="wstage" aria-hidden="true">
         <img class="sky" src="assets/looks/story/sky-b-480.webp" srcset="assets/looks/story/sky-b-480.webp 480w, assets/looks/story/sky-b-760.webp 760w" sizes="min(440px, calc(100vw - 32px))" width="760" height="570" alt="" loading="lazy" decoding="async">
         <svg class="ground" viewBox="0 0 440 130" preserveAspectRatio="none"><path d="M0,34 C110,14 300,10 440,30 L440,130 L0,130Z" fill="#ead7b6"/><path d="M0,60 C120,44 300,42 440,56 L440,130 L0,130Z" fill="#e3cca6"/></svg>
-        <span class="wchip" data-wchip data-empty>ریشه</span>
+        <span class="wchip" data-wchip data-empty>بذر</span>
         <div class="pot">
           <svg class="mound" viewBox="0 0 160 40"><ellipse cx="80" cy="30" rx="74" ry="9" fill="#4e3727" opacity=".2"/><path d="M14,30 C24,14 50,8 80,8 C110,8 136,14 146,30Z" fill="#7b5b44"/><path d="M34,20 C50,13 68,12 84,12 C102,12 116,15 126,20" stroke="#a07a5c" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/><path d="M8,30 q-1,-7 -4,-10 M12,31 q0,-7 3,-11 M150,31 q1,-7 4,-10 M146,31 q-1,-6 -4,-9" stroke="#86a06a" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
           <img class="wplant" data-wp="1" src="assets/looks/story/plant-1.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
           <img class="wplant" data-wp="2" src="assets/looks/story/plant-2.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
           <img class="wplant" data-wp="3" src="assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
-          <img class="wplant" data-wp="4" src="assets/looks/story/plant-4.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
-          <img class="wplant" data-wp="5" src="assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="wplant" data-wp="4" src="assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
           <div class="drops" data-drops></div>
         </div>
         <div class="seed-host" data-seed='{"size":120,"mood":"happy"}' data-water-seed></div>

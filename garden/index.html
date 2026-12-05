@@ -238,7 +238,7 @@ a{ color:inherit; }
 .pill .bar i{ display:block; height:100%; width:20%; border-radius:inherit; background:var(--bar); }
 @media (min-width:1024px){ .pill{ margin-inline:12px; padding:12px 14px 14px; gap:6px 12px; } .pill .ic{ width:46px; height:46px; } .pill b{ font-size:1.04rem; } }
 
-/* growth: the course garden in its five stages (image 6), a row; a swipeable row on smaller screens */
+/* growth: the course garden in its four stages (image 6, ADR-0038), a row; a swipeable row on smaller screens */
 .stages-row{ display:grid; grid-auto-flow:column; grid-auto-columns:min(62vw, 248px); gap:var(--gap); overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scroll-padding-inline:var(--gut); margin-inline:calc(var(--gut) * -1); padding:4px var(--gut) 28px; scrollbar-width:none; }
 .stages-row::-webkit-scrollbar{ display:none; }
 .stage-card{ scroll-snap-align:start; border-radius:20px; background:var(--card); box-shadow:var(--frame-shadow); overflow:hidden; }
@@ -247,7 +247,7 @@ a{ color:inherit; }
 .stage-band{ display:grid; justify-items:center; gap:6px; padding:14px 10px 16px; }
 .stage-no{ padding:3px 16px; border-radius:999px; background:var(--stage); color:var(--on-primary); font-weight:700; font-size:.86rem; line-height:1.7; }
 .stage-band b{ color:var(--ink); font-weight:800; font-size:1.08rem; }
-@media (min-width:1024px){ .stages-row{ grid-auto-flow:row; grid-template-columns:repeat(5, minmax(0, 1fr)); grid-auto-columns:auto; overflow:visible; margin-inline:0; padding:0 0 4px; } }
+@media (min-width:1024px){ .stages-row{ grid-auto-flow:row; grid-template-columns:repeat(4, minmax(0, 1fr)); grid-auto-columns:auto; overflow:visible; margin-inline:0; padding:0 0 4px; } }
 
 /* membership: prices stay empty until they are announced (ADR-0006) */
 .seg{ display:inline-flex; padding:4px; border-radius:999px; background:var(--card); box-shadow:inset 0 0 0 1px var(--line); justify-self:start; margin-bottom:24px; }
@@ -528,7 +528,7 @@ a{ color:inherit; }
   </div>
 </section>
 
-<!-- ── Growth stages (highlight 4; the names from the glossary and ADR-0020): the course garden, as in image 6 ── -->
+<!-- ── Growth stages (highlight 4; the names from the glossary and ADR-0038, four since 1405/09/13): the course garden, as in image 6; stage-4 (the leafy plant) is no stage ── -->
 <section class="sec" id="grow">
   <div class="wrap grid">
     <div class="head head-text">
@@ -536,11 +536,10 @@ a{ color:inherit; }
       <h2 class="h2">هر قدمی که در مسیرتون جلو می‌رید، بذر شما هم رشد می‌کنه.</h2>
     </div>
     <ol class="stages-row" id="stages-row">
-      <li class="stage-card rv"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-1.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۱</span><b>ریشه</b></div></li>
-      <li class="stage-card rv" style="--d:110ms"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-2.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۲</span><b>جوانه</b></div></li>
+      <li class="stage-card rv"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-1.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۱</span><b>بذر</b></div></li>
+      <li class="stage-card rv" style="--d:110ms"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-2.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۲</span><b>ریشه</b></div></li>
       <li class="stage-card rv" style="--d:220ms"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-3.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۳</span><b>ساقه</b></div></li>
-      <li class="stage-card rv" style="--d:330ms"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-4.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۴</span><b>برگ</b></div></li>
-      <li class="stage-card rv" style="--d:440ms"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-5.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۵</span><b>گل</b></div></li>
+      <li class="stage-card rv" style="--d:330ms"><div class="frame"><img loading="lazy" src="../assets/looks/garden/stage-5.webp" width="560" height="700" alt=""></div><div class="stage-band"><span class="stage-no">مرحله‌ی ۴</span><b>گل</b></div></li>
     </ol>
   </div>
 </section>

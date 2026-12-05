@@ -2,7 +2,7 @@
    characters.js (window.BazrCharacters) and the page reads and works without them.
    - The characters: made when they come near the screen, their idle motion paused while they are off it; a tap on a
      seed plays the app's tap reaction (a happy jump and «دوست داشتن» in turn; a sleeping one wakes for a moment).
-   - The growth story: the scroll through #grow drives the day (۱ → ۲۹ → ۸۳) and the stage (ریشه → گل); the earthworm
+   - The growth story: the scroll through #grow drives the day (۱ → ۲۹ → ۸۳) and the stage (بذر → گل, four: ADR-0038); the earthworm
      comes up once, briefly, beside the flowering plant.
    - The carousel: dots and arrows over a native snap scroller; each moment plays once when its card is in view.
    - «آب بدهید»: each tap waters the sprout, the رکورد grows a day, the seed is happy; five taps reach گل.
@@ -20,7 +20,8 @@
   var later = function (fn, ms) { return W.setTimeout(fn, ms); };
   var $ = function (s, el) { return (el || D).querySelector(s); };
   var $$ = function (s, el) { return Array.prototype.slice.call((el || D).querySelectorAll(s)); };
-  var STAGES = ["ریشه", "جوانه", "ساقه", "برگ", "گل"];
+  // the app's four stages (ADR-0038), each with the app's picture 1, 2, 3 and 5 in the page
+  var STAGES = ["بذر", "ریشه", "ساقه", "گل"];
   var IO = "IntersectionObserver" in W;
   D.body.classList.add("ready");
 
@@ -104,8 +105,8 @@
 
   /* ───────── the growth story ───────── */
   var grow = $("#grow");
-  // [progress through the section, stage (0 ریشه … 4 گل), day]: it holds at day ۱, ۲۹ and ۸۳
-  var KF = [[0, 0, 1], [0.1, 0, 1], [0.24, 1, 15], [0.38, 2, 29], [0.5, 2, 29], [0.64, 3, 56], [0.78, 4, 83], [1, 4, 83]];
+  // [progress through the section, stage (0 بذر … 3 گل), day]: it holds at day ۱, ۲۹ and ۸۳
+  var KF = [[0, 0, 1], [0.1, 0, 1], [0.24, 1, 15], [0.38, 2, 29], [0.5, 2, 29], [0.78, 3, 83], [1, 3, 83]];
   var dayEl = grow && $("[data-day]", grow), barEl = grow && $("[data-bar]", grow), nameEl = grow && $("[data-stage-name]", grow);
   var plants = grow ? $$("[data-plant]", grow) : [];
   var growHost = grow && $("[data-grow-seed]", grow);
@@ -131,7 +132,7 @@
       nameEl.textContent = STAGES[st];
       if (up && !RM() && nameEl.animate) nameEl.animate([{ transform: "scale(.9)" }, { transform: "none" }], { duration: 360, easing: "cubic-bezier(.34,1.4,.64,1)" });
       var s = seedOf(growHost), now = Date.now();
-      if (s && up && st === 4 && !wormDone) { s.c.play("شاد بودن"); later(wormVisit, 900); }
+      if (s && up && st === STAGES.length - 1 && !wormDone) { s.c.play("شاد بودن"); later(wormVisit, 900); }
       else if (s && up && now - lastPop > 500) { lastPop = now; s.c.play("فشرده و کشیده شدن"); }
     }
   }
@@ -230,9 +231,9 @@
       if (kind === "task" && r) later(function () { r.c.play("شاد بودن"); }, 640);
       if (kind === "vine" && r) later(function () { r.c.play("دوست داشتن").then(function (ok) { if (ok) r.c.look(-1); }); }, 620);
       if (kind === "course") {
-        if (RM()) return cgShow(4);
+        if (RM()) return cgShow(STAGES.length - 1);
         var k = 0;
-        var step = function () { if (k < 4) { k++; cgShow(k); later(step, 720); } };
+        var step = function () { if (k < STAGES.length - 1) { k++; cgShow(k); later(step, 720); } };
         later(step, 520);
       }
     };
@@ -276,15 +277,15 @@
       streak.textContent = fa(n);
       wplants.forEach(function (img) { img.classList.toggle("on", +img.getAttribute("data-wp") === n); });
       if (n) { chip.textContent = STAGES[n - 1]; chip.removeAttribute("data-empty"); } else chip.setAttribute("data-empty", "");
-      btn.textContent = n >= 5 ? "از اول" : "آب بدهید";
+      btn.textContent = n >= STAGES.length ? "از اول" : "آب بدهید";
       live.textContent = fa(n) + " روز پشت هم" + (n ? "، " + STAGES[n - 1] : "");
       if (!watered) return;
       rain();
       var r = seedOf(wHost);
-      if (r) later(function () { r.c.play(n >= 5 ? "دوست داشتن" : "شاد بودن"); }, RM() ? 0 : 260);
+      if (r) later(function () { r.c.play(n >= STAGES.length ? "دوست داشتن" : "شاد بودن"); }, RM() ? 0 : 260);
     };
     btn.addEventListener("click", function () {
-      if (n >= 5) { n = 0; render(false); return; }
+      if (n >= STAGES.length) { n = 0; render(false); return; }
       n++;
       render(true);
     });
