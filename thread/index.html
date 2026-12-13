@@ -3,56 +3,466 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>[پیش‌نویس] بذر · بدن، ذهن، روح</title>
-<!-- «رشته» v12 (ADR-0038): «مراحل رشد» in four stages, بذر، ریشه، ساقه، گل, as the app; no «برگ».
-     «رشته» v11: lighter to scroll on a phone (no unused world, hidden scenes not rendered), «در بذر»'s
-     words rise on the page's paper over the drawing on a phone, and the closing's pill stays out of the
-     footer.
-     «رشته» v10 (BZR-225): the rest of the dive told through the seed too. After the tale, «داخل بذر», the trio,
-     «الگوها» and «مراحل رشد» keep their own words on soil-glass cards, each with scenes of the seed and the earthworm
-     (scene-9 … scene-18) in place of v8's painted plant and its night.
-     «رشته» v9 (BZR-225): the seed's own story. The lens of v8 closes all the way after the planting and opens again
-     under the ground, on the seed: eight scenes of the seed and the earthworm (the app lead's pictures), one at a time,
-     each with one line on a speech card; then v8's night and its cards. The eight lines are new (BZR-225).
-     «رشته» v8 (BZR-220): into the seed. Once the person has planted the seed, the camera closes in on it and the dark
-     closes in round it, into the night of «باغ زنده» (the app's own night colours); «داخل بذر» and «مراحل رشد» (moved up
-     from after the method) play round the seed on the app's night glass while its painted plant grows بذر → گل and the
-     camera pulls back; then the light comes back for «تنش آشنا». The app's look and illustration, not its screens
-     (ADR-0006). No new copy. Under «کاهش حرکت», or with no script, that part is one dark section read top to bottom.
-     «رشته» v7 (BZR-198): the Owner's picks from the variants. At the heart a tiny seed in a small ring of the three
-     threads (C3); the hand takes the seed (the ring lets go), sets it in a garden bed and covers it; through «مراحل رشد»
-     the app's own painted plant grows in that bed, ریشه → گل (E3 «باغچه»; the app's illustration, not its screens:
-     ADR-0006). The person and the three worlds in «سبز بذر». Two themes, light and dark: the phone's own setting until
-     the round button picks the other one. seed.js (the character) is gone. No new copy.
-     «رشته» v6 (BZR-183, BZR-185, BZR-187): v5 told as a story with the app's own seed «بذر» (assets/looks/thread/seed.js,
-     bazr-app's character code bundled, not a picture of the app: ADR-0006). The seed is the narrator from the first screen:
-     a warm glow at the heart opens into it, asleep; بدن wakes it, in ذهن it looks, in روح it loves; in «در بذر» the three
-     threads run into it; the person takes it from the heart, kneels, sets it in a bed of soil and stands; it stays whole
-     beside its plant, which grows بذر → گل through «مراحل رشد», and at the end it glances at «شروع». No new copy: every
-     line is v5's; the seed is aria-hidden and the page reads the same without it.
-     v6.1 (the review): it is never under words in any chapter (it steps out of their way); on a short phone it stays at
-     the heart wherever that is clear of the words; its eyes are open in بدن and ذهن; and the glow holds still with the page.
-     «رشته» v5: v4 without the seed character. In «در بذر» the person takes a tiny glowing seed
-     out of the heart, kneels, plants it in the soil, covers it and stands up (one gesture, tied to the scroll); a very
-     fine thread joins the heart and the seed; it grows بذر → گل through «مراحل رشد», and pills say lines of this page.
-     «رشته» v3: one long wire, generated in code (thread.js), loops around the volume of a standing
-     person. One large figure stays fixed behind the whole page and changes with each part: at the top the person stands
-     bowed inside a skein of loose wire («کلافه»), which unwinds as you scroll while the person straightens up; clear in the
-     three worlds (each thread coloured in turn); in «در بذر» the three threads meet at the chest in a seed that falls and
-     sprouts, and grows through «مراحل رشد» from بذر to گل; loosening in the method; clear with its three threads at the end.
-     Story screens snap (proximity: they settle only when you stop near one, so the long parts are never forced); four
-     themes on <html data-theme>. The idea only (a person emerging from a tangle of looping line) came from a photo of
-     someone else's sculpture; nothing is traced, sampled or embedded, and the photo is not in this repo. A private
-     preview: noindex stays and the footer says it is an internal preview until Owner پروژه picks a design (BZR-139,
-     ADR-0005). Copy as /bzr/; ADR-0006: no app screens, prices still empty. -->
+<title>[پیش‌نویس] بذر · هر قدم کوچک، رشد بزرگ‌تری می‌سازد</title>
+<!-- «داستان بذر» (BZR-175): a character-led landing whose structure and rhythm follow gordol.app (a huge headline over a
+     big character, a scroll story where the character grows, a snap carousel of scenes, a playful tap, pricing,
+     install, questions, a last call), told with Bazr's own seed, the Owner's painting and the course-garden stage art.
+     ADR-0047: this was the home page of bazrlife.com until 1405/09/22; it is /thread/ now and «رشته» is at the root.
+     BZR-180 (the team meeting of 1405/08/14, the Owner's choices of 1405/08/17): the night section and the seed's moods
+     on it are gone, the page is light throughout; «بذر چیست» and «متد بذر» (the TTM text) come after the growth story,
+     and a draft section of Instagram posts comes before عضویت بذر. A private preview: noindex stays and the footer says
+     it is an internal preview until Owner پروژه picks a design and says when it goes public (BZR-139, ADR-0005).
+     No app screens (ADR-0006): each carousel card is a framed piece of the painting or a moment with the seed.
+     Copy: the previous landing (old/index.html) and its highlights, addressed with «شما» (ADR-0013); the new lines are
+     listed in the BZR-175 and BZR-180 reports. Prices stay empty until they are announced. Pictures are shown at most at
+     half their pixels, so they stay sharp on a 2× screen. Characters: assets/looks/story/characters.js, the seed and the
+     earthworm of bazr-design-directions/characters.js (the Owner's sheets), never over words or buttons, the worm once. -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="بذر یعنی بدن، ذهن، روح. بذر یک پلتفرم Lifestyle و Behavior Change است که کمک می‌کند الگوهای رفتاری، نیازها، عادت‌ها و سبک زندگی خودتان را بهتر بشناسید و قدم‌به‌قدم مسیر تغییر خودتان را بسازید.">
-<meta name="theme-color" content="#f3f1ec">
+<meta name="description" content="بذر برای کم کردن فاصله‌ی میان دانستن و زندگی کردن آنچه می‌دانیم به وجود آمده است. هر قدمی که در مسیرتان جلو می‌روید، بذر شما هم رشد می‌کند.">
+<meta name="theme-color" content="#f6efe6">
+<meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
-<script>(function(d){d.classList.add("js");var t=null;try{t=localStorage.getItem("bazr-thread-theme")}catch(e){}if(t!=="paper"&&t!=="chalk")t=matchMedia("(prefers-color-scheme: dark)").matches?"chalk":"paper";d.setAttribute("data-theme",t);if(t==="chalk"){var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="#171b1a"}})(document.documentElement);</script>
-<style>@font-face{font-family:"Vazirmatn";src:url("../assets/fonts/vazirmatn.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}:root,:root[data-theme="paper"]{--canvas:#f3f1ec;--card:#fbfaf7;--band:#ebe5da;--stone:#e9e4da;--line:#e1ddd4;--line-2:#cfc8bb;--ink:#14302a;--ink-2:#3e4a45;--ink-3:#4f5954;--primary:#214d3b;--primary-hi:#2a5c47;--on-primary:#fbfaf7;--wire:#1c2420;--body:#214d3b;--body-ink:#214d3b;--mind:#3f8f72;--mind-ink:#2a6650;--soul:#9cc5a8;--soul-ink:#4a6b57;--body-tint:#eef1ec;--mind-tint:#edf2ee;--soul-tint:#f0f3ef;--soon-bg:#f3e5cc;--soon-ink:#6f460b;--focus:#14302a;--seed:#c2701f;--leaf:#214d3b;--shade:60 44 24;--track:#e6e1d8;--glow:transparent;--fig-free:.12;--fig-fade:.14;color-scheme:light}:root[data-theme="chalk"]{--canvas:#171b1a;--card:#202624;--band:#1d2220;--stone:#121514;--line:#2b322f;--line-2:#3b4440;--ink:#f2eee5;--ink-2:#d5d1c8;--ink-3:#a8a59e;--primary:#55a37e;--primary-hi:#62b08b;--on-primary:#0b1711;--wire:#ebe6da;--body:#55a37e;--body-ink:#62ad89;--mind:#8fcfb1;--mind-ink:#8fcfb1;--soul:#c4e2cc;--soul-ink:#c4e2cc;--body-tint:#18201c;--mind-tint:#17201c;--soul-tint:#1a201d;--soon-bg:#3a2f1c;--soon-ink:#f2cf8f;--focus:#f2eee5;--seed:#f0b25c;--leaf:#78c596;--shade:0 0 0;--track:#2c3330;--glow:transparent;--fig-free:.14;--fig-fade:.24;color-scheme:dark}@media (prefers-color-scheme:dark){:root:not([data-theme="paper"]){--canvas:#171b1a;--card:#202624;--band:#1d2220;--stone:#121514;--line:#2b322f;--line-2:#3b4440;--ink:#f2eee5;--ink-2:#d5d1c8;--ink-3:#a8a59e;--primary:#55a37e;--primary-hi:#62b08b;--on-primary:#0b1711;--wire:#ebe6da;--body:#55a37e;--body-ink:#62ad89;--mind:#8fcfb1;--mind-ink:#8fcfb1;--soul:#c4e2cc;--soul-ink:#c4e2cc;--body-tint:#18201c;--mind-tint:#17201c;--soul-tint:#1a201d;--soon-bg:#3a2f1c;--soon-ink:#f2cf8f;--focus:#f2eee5;--seed:#f0b25c;--leaf:#78c596;--shade:0 0 0;--track:#2c3330;--glow:transparent;--fig-free:.14;--fig-fade:.24;color-scheme:dark}}:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1);--ease-soft:cubic-bezier(.2,.7,.2,1);--shadow:0 1px 0 rgb(255 255 255 / .06) inset,0 2px 6px -2px rgb(var(--shade) / .12),0 16px 32px -20px rgb(var(--shade) / .34);--f:"Vazirmatn",Tahoma,system-ui,sans-serif;--max:1200px;--cols:4;--gut:16px;--gap:16px;--sec:88px;--head:32px;--top:60px}@media (min-width:700px){:root{--cols:8;--gut:32px;--gap:20px;--sec:112px;--head:40px}}@media (min-width:1024px){:root{--cols:12;--gut:40px;--gap:24px;--sec:144px;--head:48px;--top:68px}}[data-w="body"]{--w:var(--body);--wi:var(--body-ink)}[data-w="mind"]{--w:var(--mind);--wi:var(--mind-ink)}[data-w="soul"]{--w:var(--soul);--wi:var(--soul-ink)}[data-w="change"]{--w:var(--primary);--wi:var(--ink)}html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;background:var(--canvas)}html.js{scroll-snap-type:y mandatory}@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}*,*::before,*::after{box-sizing:border-box}body{--page:var(--canvas);margin:0;background:var(--page);background-image:radial-gradient(120vmax 80vmax at 85% -10%,var(--glow),transparent 60%);background-attachment:fixed;transition:background-color .9s ease;color:var(--ink-2);font-family:var(--f);font-size:1.0625rem;line-height:2;-webkit-font-smoothing:antialiased;overflow-x:clip}h1,h2,h3,p,ul,ol,figure,blockquote,dl,dd{margin:0}ul,ol{padding:0;list-style:none}h1,h2,h3{color:var(--ink);text-wrap:balance}p{text-wrap:pretty}img{display:block;max-width:100%;height:auto}a{color:inherit}button{font:inherit;color:inherit}[hidden]{display:none !important}::selection{background:var(--ink);color:var(--canvas)}:focus-visible{outline:2.5px solid var(--focus);outline-offset:3px;border-radius:10px}.term{font-weight:600;unicode-bidi:isolate}.skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:60;background:var(--ink);color:var(--canvas);padding:10px 16px;border-radius:12px;text-decoration:none}.skip:focus{top:12px}.wrap{max-width:calc(var(--max) + 2 * var(--gut));margin-inline:auto;padding-inline:var(--gut)}.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:var(--gap)}.grid>*{grid-column:1 / -1;min-width:0}.sec{padding-top:var(--sec);position:relative}main,.foot{position:relative;z-index:1}main,.foot,.snap,.sec{overflow-x:clip}.kick{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.86rem;line-height:1.6;color:var(--ink-3)}.kick .term{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.76rem}.kick::before{content:"";width:22px;height:1.5px;background:currentColor;flex:none}.display{font-weight:900;font-size:clamp(2.5rem,1.2rem + 4.4vw,4.6rem);line-height:1.3;color:var(--ink);text-wrap:initial}.display .line{display:block;overflow:hidden;padding-block:.16em;margin-block:-.16em}.display .line>span{display:inline-block}.h2{font-weight:800;font-size:clamp(1.6rem,1.18rem + 1.6vw,2.5rem);line-height:1.5}.h3{font-weight:800;font-size:1.14rem;line-height:1.7}.lead{font-size:clamp(1.06rem,1rem + .3vw,1.2rem);line-height:2;color:var(--ink-2)}.muted{color:var(--ink-3)}.small{font-size:.9rem;line-height:1.9}.soft{display:block;color:var(--ink-3)}.head{display:grid;gap:14px;margin-bottom:var(--head);align-content:start}.stack>* + *{margin-top:16px}.latin{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.74rem;unicode-bidi:isolate}.w{display:inline-block}.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding-inline:28px;border-radius:999px;border:0;font:inherit;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform .2s var(--ease-out),background-color .2s ease,box-shadow .25s ease,color .2s ease}.btn:active{transform:scale(.97)}.btn-go{background:var(--primary);color:var(--on-primary);box-shadow:0 12px 24px -14px rgb(var(--shade) / .7)}.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line-2)}.btn-sm{min-height:44px;padding-inline:20px;font-size:.95rem}.btn svg{width:18px;height:18px;flex:none;transition:transform .3s var(--ease-out)}@media (hover:hover) and (pointer:fine){.btn-go:hover{background:var(--primary-hi);transform:translateY(-1px);box-shadow:0 16px 28px -14px rgb(var(--shade) / .8)}.btn-line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}.btn-line:hover svg{transform:translateY(2px)}.btn:active{transform:scale(.97)}}.top{position:fixed;inset:0 0 auto;z-index:40;padding-top:env(safe-area-inset-top,0px)}.top::before{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--canvas) 95%,transparent);box-shadow:0 1px 0 var(--line);opacity:0;transform-origin:50% 0}.top-in{position:relative;height:var(--top);display:flex;align-items:center;gap:14px}.mark{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--card);box-shadow:0 0 0 1px var(--line);transition:transform .3s var(--ease-out)}.mark img{width:26px;height:26px}.top nav{display:none;align-items:center;gap:2px}.top nav a{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;text-decoration:none;color:var(--ink-2);font-size:.94rem;padding:0 11px;border-radius:999px;line-height:1.5;transition:color .2s ease}.top nav a::after{content:"";position:absolute;inset-inline:11px;bottom:7px;height:1.5px;border-radius:2px;background:var(--w,var(--ink));transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s var(--ease-out)}.top nav a[aria-current="true"]{color:var(--ink);font-weight:700}.top nav a[aria-current="true"]::after{transform:scaleX(1)}.top nav i{width:1px;height:18px;background:var(--line-2);margin-inline:6px}.top-end{margin-inline-start:auto;display:flex;align-items:center;gap:8px}@media (min-width:1024px){.top nav{display:flex}}@media (hover:hover) and (pointer:fine){.top nav a:hover{color:var(--ink)}.top nav a:hover::after{transform:scaleX(1)}.mark:hover{transform:rotate(-8deg)}}.prog{position:absolute;inset:auto 0 -4px;height:8px;overflow:hidden;pointer-events:none}.prog-clip{position:absolute;inset:0;overflow:hidden;transform:translateX(100%)}.prog-wire{position:absolute;inset:0;width:100%;height:100%;transform:translateX(-100%)}.prog-wire path{fill:none;stroke:var(--wire);stroke-width:1.3;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.7}.theme-pick{position:relative;display:none}.js .theme-pick{display:block}.tp-btn{width:44px;height:44px;border-radius:50%;border:0;background:var(--card);box-shadow:0 0 0 1px var(--line);display:grid;place-items:center;cursor:pointer;touch-action:manipulation;transition:transform .3s var(--ease-out),box-shadow .2s ease}.tp-btn svg{width:20px;height:20px;transition:transform .5s var(--ease-out)}.tp-btn[aria-pressed="true"] svg{transform:rotate(180deg)}@media (hover:hover) and (pointer:fine){.tp-btn:hover{transform:rotate(-20deg)}}.bgfig{position:fixed;left:0;top:0;width:10px;height:10px;z-index:0;pointer-events:none;transform-origin:0 0;opacity:0;will-change:transform,opacity}.seedlayer{position:fixed;left:0;top:0;width:0;height:0;z-index:0;pointer-events:none}.seed-pos,.seed-glow{position:absolute;left:0;top:0;opacity:0;will-change:transform,opacity}.seed-glow{width:100px;height:100px;margin:-50px 0 0 -50px}.seed-glow svg{display:block;width:100%;height:100%;overflow:visible}.c3-glow{transform-box:fill-box;transform-origin:center}.c3-ring{transform-box:view-box;transform-origin:30px 30px}@media (prefers-reduced-motion:no-preference){.c3-glow{animation:heart-beat 2.6s var(--ease-io) infinite}.c3-ring{animation:c3-turn 24s linear infinite}}.seedlayer.still .c3-glow,.seedlayer.still .c3-ring{animation-play-state:paused}@keyframes heart-beat{0%,100%{transform:scale(.88);opacity:.55}50%{transform:scale(1.12);opacity:1}}@keyframes c3-turn{to{transform:rotate(360deg)}}.on-seed main,.on-seed .fz{cursor:pointer}.fig-css{position:absolute;inset:2% 4%;width:92%;height:96%;fill:none;stroke:var(--wire);stroke-width:1;opacity:.55;stroke-linejoin:round}.fig-css .sk{opacity:.4;stroke-width:.8}.art .fig-css{display:none}.drift{position:absolute;z-index:0;width:min(34vw,300px);height:auto;fill:none;stroke:var(--wire);stroke-width:1.1;stroke-linecap:round;opacity:.13;pointer-events:none}.drift.d1{inset-inline-start:-4vw;top:18%}.drift.d2{inset-inline-end:-6vw;top:40%}.drift.d3{inset-inline-start:52%;bottom:6%;width:min(26vw,220px)}@media (max-width:699px){.drift{display:none}}.rail{display:none}@media (min-width:1024px) and (min-height:600px){.rail{position:fixed;z-index:30;left:14px;top:50%;transform:translateY(-50%);display:grid;gap:0;padding-block:6px}.rail::before{content:"";position:absolute;left:21px;top:24px;bottom:24px;width:1px;background:var(--line-2)}.rail a{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;min-width:44px;padding-left:14px;text-decoration:none;color:var(--ink-3);font-size:.86rem;font-weight:700}.rail i{position:relative;width:15px;height:15px;flex:none;border-radius:50%;background:var(--canvas);box-shadow:inset 0 0 0 1.5px var(--line-2);transition:transform .4s var(--ease-out),box-shadow .3s ease,background-color .3s ease}.rail span{opacity:0;transform:translateX(-6px);transition:opacity .25s ease,transform .35s var(--ease-out);white-space:nowrap;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--canvas) 88%,transparent)}.rail a[aria-current="true"] i{transform:scale(1.25);background:var(--w,var(--ink));box-shadow:0 0 0 4px color-mix(in srgb,var(--w,var(--ink)) 18%,transparent)}.rail a[aria-current="true"] span,.rail a:hover span,.rail a:focus-visible span{opacity:1;transform:none;color:var(--ink)}}.snap{position:relative;min-height:100svh;scroll-snap-align:none;display:flex;flex-direction:column;justify-content:center;padding-block:calc(var(--top) + env(safe-area-inset-top,0px) + 16px) 28px}.st{position:relative;z-index:1;width:100%}.st .grid{min-height:calc(100svh - var(--top) - 72px);align-items:center}.st-text{display:grid;gap:16px;align-content:center;justify-items:start}.js .snap[data-snap="1"]{scroll-snap-align:start}.fz{position:relative;min-height:32svh;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:grab}.fz:active{cursor:grabbing}@media (max-width:1023px){.st .grid{display:flex;flex-direction:column;align-items:stretch}.st .fz{flex:1 1 auto;order:-1}#top .fz{order:0}}@media (min-width:1024px){.st-text{grid-column:1 / span 5;grid-row:1}#top .st-text,#start .st-text{grid-column:1 / span 6}.fz{grid-column:7 / span 6;grid-row:1;align-self:stretch;min-height:0}}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--ink-3)}.thread-mark{width:34px;height:12px;flex:none}.thread-mark path{fill:none;stroke:var(--wire);stroke-width:1.4;stroke-linecap:round}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}@media (max-width:419px){.cta .btn{flex:1 1 auto}}.hint{display:none}@media (min-width:1024px){.hint{display:flex;align-items:center;gap:10px;margin-top:18px;color:var(--ink-3);font-size:.9rem;line-height:1.6}.hint svg{width:18px;height:18px}}.ch-no{display:flex;align-items:center;gap:10px;color:var(--wi);font-weight:700;font-size:.95rem;line-height:1.6}.ch-no .num{width:28px;height:28px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:.88rem;font-weight:800;line-height:1;box-shadow:inset 0 0 0 1.5px var(--w)}.ch-no .latin{color:var(--ink-3);margin-inline-start:6px}.ch-word{font-weight:900;font-size:clamp(4rem,2.4rem + 7vw,8.2rem);line-height:1.2;color:var(--ink)}.ch-word span{color:var(--wi)}.echo{margin-top:12px;padding-top:16px;border-top:1px solid var(--line-2);font-weight:700;font-size:1.1rem;line-height:1.9;color:var(--wi);justify-self:stretch}.echo strong{display:block;margin-top:4px;font-weight:900;font-size:clamp(1.5rem,1.25rem + 1.3vw,2.3rem);line-height:1.5;color:var(--ink)}@media (max-width:699px){.world .lead{font-size:1rem;line-height:1.95}.world .st-text{gap:12px}}.flow{display:grid;justify-self:stretch}.flow li{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding-bottom:18px}.flow li:last-child{padding-bottom:0}.flow li::before{content:"";position:absolute;inset-inline-start:23px;top:52px;bottom:4px;width:2px;border-radius:2px;background:linear-gradient(var(--w),var(--nw,var(--line-2)));transform-origin:50% 0}.flow li:last-child::before{display:none}.flow li[data-w="body"]{--nw:var(--mind)}.flow li[data-w="mind"]{--nw:var(--soul)}.flow li[data-w="soul"]{--nw:var(--primary)}.flow .node{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.2rem;line-height:1;color:var(--canvas);background:var(--wi)}.flow li[data-w="change"] .node,.ask li[data-w="change"] .tag-w{background:var(--card);box-shadow:inset 0 0 0 1.5px var(--primary)}.node svg,.tag-w svg{width:58%;height:58%;fill:none;stroke:var(--primary);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.flow b{display:block;color:var(--ink);font-weight:800;font-size:1.08rem;line-height:1.6;padding-top:1px}.flow div>span{display:block;color:var(--ink-3);font-size:.98rem;line-height:1.8}#together .h2{font-size:clamp(1.4rem,1.15rem + 1vw,2.05rem);line-height:1.6}#together .close{padding-top:16px;border-top:1px solid var(--line-2);justify-self:stretch}@media (max-width:1023px){#together .fz{min-height:34svh}.js #together .fz{min-height:120svh}}@media (min-width:1024px) and (max-height:599px){.js #together .fz{min-height:120svh}}.seedrun{display:none}@media (min-width:1024px) and (min-height:600px){.js .seedrun{display:block;height:130svh}}.pills{position:fixed;inset:0;z-index:35;pointer-events:none;display:none}.art .pills{display:block}.pill{position:absolute;left:0;top:0;margin:0;max-width:min(270px,62vw)}.pill span{position:relative;display:block;padding:8px 16px 9px;border-radius:16px;font-weight:800;font-size:.96rem;line-height:1.75;text-wrap:balance;box-shadow:0 10px 24px -14px rgb(var(--shade) / .55);opacity:0;transform:scale(.94);transform-origin:var(--t,50%) 100%;transition:opacity .35s ease,transform .45s var(--ease-out)}.pill.on span{opacity:1;transform:none}.pill-g span{background:var(--primary);color:var(--on-primary)}.pill-c span{background:var(--card);color:var(--primary);box-shadow:inset 0 0 0 1.5px var(--primary),0 10px 24px -14px rgb(var(--shade) / .55)}.pill span::after{content:"";position:absolute;width:12px;height:12px;background:inherit;transform:rotate(45deg)}.pill[data-tail="b"] span::after{left:calc(var(--t,50%) - 6px);bottom:-5px;border-radius:0 0 3px 0}.pill[data-tail="r"] span::after{right:-5px;top:calc(var(--t,50%) - 6px);border-radius:0 3px 0 0}.pill[data-tail="t"] span::after{left:calc(var(--t,50%) - 6px);top:-5px;border-radius:3px 0 0 0}.pill-c[data-tail="t"] span::after{box-shadow:-1.5px -1.5px 0 0 var(--primary)}.pill[data-tail="l"] span::after{left:-5px;top:calc(var(--t,50%) - 6px);border-radius:0 0 0 3px}.pill-c[data-tail] span::after{box-shadow:1.5px 1.5px 0 0 var(--primary)}.pill-c[data-tail="r"] span::after{box-shadow:1.5px -1.5px 0 0 var(--primary)}.pill-c[data-tail="l"] span::after{box-shadow:-1.5px 1.5px 0 0 var(--primary)}.pill[data-tail="0"] span::after{display:none}.pill:nth-child(3),.pill:nth-child(4){max-width:min(230px,43vw)}@media (max-width:699px){.pill span{font-size:.86rem;padding:6px 12px 7px}}@media (prefers-reduced-motion:reduce){.pill span{transition:none;transform:none}}.principle{color:var(--ink-3)}#start .h2{font-size:clamp(1.9rem,1.3rem + 2.4vw,3.2rem);line-height:1.5}.why-a{display:grid;gap:16px;align-content:start}.why-b{margin-top:48px}.why-c{margin-top:56px;display:grid;gap:12px;justify-items:center;text-align:center}.why-c p{max-width:34em}.why-c .punch{color:var(--ink);font-weight:800;font-size:clamp(1.14rem,1.05rem + .5vw,1.4rem)}.ledger{border-top:1.5px solid var(--ink)}.ledger-row{display:grid;grid-template-columns:28px minmax(0,1fr) 54px 64px;gap:12px;align-items:center;padding-block:16px;border-bottom:1px solid var(--line);line-height:1.8;color:var(--ink)}.ledger-row>:nth-child(n+3){justify-self:center}.ledger-head{padding-block:10px;font-size:.82rem;color:var(--ink-3)}.tag-w{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.9rem;line-height:1;color:var(--ink);box-shadow:inset 0 0 0 1.2px var(--line-2)}.yes{width:11px;height:11px;border-radius:50%;background:var(--primary)}.q{font-weight:800;font-size:1.4rem;line-height:1;color:var(--body-ink)}@media (max-width:419px){.ledger-row{grid-template-columns:24px minmax(0,1fr) 42px 54px;gap:8px}.ledger-row .tag-w{width:24px;height:24px;font-size:.8rem}.ledger-head{font-size:.76rem}}.big{margin-top:6px;font-weight:900;font-size:clamp(3.2rem,2rem + 5vw,6.2rem);line-height:1.2;color:var(--ink)}.big i{font-style:normal;color:var(--accent)}@media (min-width:700px){.why-a{grid-column:1 / span 6}.why-b{grid-column:1 / -1}.why-c{grid-column:2 / span 6;margin-top:72px}}@media (min-width:1024px){.why-a{grid-column:1 / span 5}.why-b{grid-column:7 / span 6;margin-top:0;padding-top:6px}.why-c{grid-column:3 / span 8;margin-top:96px}}.kbb{display:grid;gap:0 var(--gap);border-top:1.5px solid var(--ink)}.kbb li{display:grid;gap:6px;align-content:start;padding-block:22px;border-bottom:1px solid var(--line)}.kbb b{font-weight:900;font-size:clamp(1.5rem,1.2rem + 1vw,2rem);line-height:1.5;color:var(--ink)}.kbb .latin{color:var(--ink-3);justify-self:start}.kbb p{color:var(--ink-2)}.tagline{margin-top:22px;color:var(--ink-3)}@media (min-width:700px){.kbb-head{grid-column:1 / span 6}.kbb{grid-template-columns:repeat(3,minmax(0,1fr))}.kbb li{border-bottom:0;padding-block:24px 0}}@media (min-width:1024px){.kbb-head{grid-column:1 / span 7}}.steps{display:grid;border-top:1.5px solid var(--ink)}.steps>li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding-block:24px;border-bottom:1px solid var(--line)}.steps .n{font-weight:200;font-size:2.6rem;line-height:1;color:var(--ink);padding-top:2px}.steps h3{margin-bottom:6px}.qs{display:grid;margin-top:8px}.qs li{position:relative;padding-inline-start:20px;color:var(--ink)}.qs li::before{content:"";position:absolute;inset-inline-start:0;top:.95em;width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 1.4px var(--ink)}.path-close{margin-top:32px;padding:24px;border-radius:20px;background:var(--card);box-shadow:var(--shadow)}.path-close strong{display:block;color:var(--ink);font-weight:800;margin-bottom:6px}@media (min-width:700px){.path-head{grid-column:1 / span 6}}@media (min-width:1024px){.path-head{grid-column:1 / span 4;position:sticky;top:calc(var(--top) + 40px);align-self:start;margin-bottom:0}.steps{grid-column:6 / span 7}.path-close{grid-column:6 / span 7}}.band{margin-top:var(--sec);padding-block:calc(var(--sec) * .72);border-block:1px solid var(--line)}.m-text{display:grid;gap:16px}.stages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);margin-top:var(--head)}.stage{background:var(--card);border-radius:20px;padding:20px;display:grid;gap:12px;align-content:start;box-shadow:var(--shadow)}.loose{width:100%;height:auto;aspect-ratio:120 / 64;fill:none;stroke:var(--wire);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.stage .term{color:var(--ink);font-size:1.02rem;justify-self:start}.stage p{font-size:.95rem;line-height:1.85}.m-more{margin-top:var(--head);display:grid;gap:16px}.ways{display:flex;flex-wrap:wrap;gap:8px}.ways li{padding:6px 16px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font-size:.92rem;font-weight:600;line-height:1.8}.ask-lead{margin-top:56px;color:var(--ink);font-weight:700}.ask{margin-top:12px;border-top:1.5px solid var(--ink)}.ask li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:center;padding-block:16px;border-bottom:1px solid var(--line);font-weight:800;font-size:clamp(1.06rem,1rem + .4vw,1.3rem);color:var(--ink);line-height:1.7}.ask li .tag-w{width:36px;height:36px;font-size:1rem}.science{margin-top:28px;color:var(--ink-3)}@media (min-width:700px){.stages{grid-template-columns:repeat(4,minmax(0,1fr))}.m-text,.m-more,.science{grid-column:1 / span 6}.ask-lead{grid-column:1 / span 3;margin-top:72px}.ask{grid-column:4 / span 5;margin-top:72px}}@media (min-width:1024px){.m-text,.m-more,.science{grid-column:1 / span 7}.ask-lead{grid-column:1 / span 4}.ask{grid-column:6 / span 7}}.trio{display:grid;gap:0 var(--gap);border-top:1.5px solid var(--ink)}.item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding-block:20px;border-bottom:1px solid var(--line);color:var(--ink);font-weight:700;font-size:1.06rem}.item svg{width:44px;height:44px;padding:10px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);fill:none;stroke:var(--primary);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}@media (min-width:700px){.trio{grid-template-columns:repeat(3,minmax(0,1fr))}.item{grid-template-columns:none;justify-items:start;gap:14px;border-bottom:0;padding-block:24px 0}}.note{margin-top:32px;padding:22px 24px;border-radius:20px;background:var(--card);box-shadow:var(--shadow)}.note b{display:block;color:var(--ink);font-weight:800;margin-bottom:4px}@media (min-width:1024px){.in-head{grid-column:1 / span 7}.note{grid-column:1 / span 7}}.grow{margin-top:var(--sec)}.plants{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(124px,1fr);gap:var(--gap);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);margin:-12px calc(var(--gut) * -1) -24px;padding:12px var(--gut) 32px;scrollbar-width:none}.plants::-webkit-scrollbar{display:none}.plants li{scroll-snap-align:start;display:grid;justify-items:center;gap:10px;padding:18px 10px 16px;border-radius:20px;background:var(--card);box-shadow:var(--shadow)}.plants .pt{width:84px;height:84px;object-fit:cover;object-position:50% 100%}.plants .no{font-size:.8rem;color:var(--ink-3);font-weight:600;line-height:1.6}.plants b{color:var(--ink);font-weight:800;font-size:1.05rem;line-height:1.4}@media (min-width:700px){.plants{overflow:visible;margin:0;padding:0;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(5,minmax(0,1fr))}.plants .pt{width:96px;height:96px}}.plans{display:grid;gap:var(--gap)}@media (min-width:700px){.plans{grid-template-columns:repeat(3,minmax(0,1fr))}.mem-head{grid-column:1 / span 6}}@media (min-width:1024px){.mem-head{grid-column:1 / span 7}}.plan{padding:24px;display:grid;gap:18px;align-content:start;border-radius:22px;background:var(--card);box-shadow:var(--shadow)}.plan-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.plan-top b{color:var(--ink);font-weight:800;font-size:1.08rem}.soon{padding:3px 14px;border-radius:999px;background:var(--soon-bg);color:var(--soon-ink);font-weight:700;font-size:.84rem;line-height:1.8}.skel{display:block;height:10px;border-radius:6px;background:var(--track)}.w40{width:40%}.w60{width:60%}.w80{width:80%}.lines{display:grid;gap:12px;padding-block:16px;border-block:1px solid var(--line)}.mem-foot{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}@media (max-width:699px){.plan .lines{display:none}.plan{gap:12px;padding:20px 22px}}.faqs{display:grid;gap:var(--gap)}@media (min-width:700px){.faqs{grid-template-columns:repeat(2,minmax(0,1fr))}}.faq{padding-top:20px;border-top:1.5px solid var(--ink);display:grid;gap:10px;align-content:start}.faq h3{font-weight:800;font-size:1.18rem}.quote{font-weight:700;font-size:clamp(1.3rem,1.1rem + .9vw,1.85rem);line-height:1.85;color:var(--ink)}.by{margin-top:22px;display:flex;align-items:center;gap:12px;color:var(--ink-3);font-size:.95rem}.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font-weight:800}.story-side{margin-top:40px;display:grid;gap:16px}.cycle{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}.cycle li{padding:5px 14px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:.92rem;line-height:1.8;color:var(--ink)}.cycle li.arr{background:none;box-shadow:none;padding:0;color:var(--ink-3)}@media (min-width:700px){.story-q{grid-column:1 / span 7}.story-side{grid-column:1 / span 6}}@media (min-width:1024px){.story-q{grid-column:1 / span 7}.story-side{grid-column:9 / span 4;margin-top:0}}.foot{margin-top:var(--sec);background:var(--stone);padding-block:56px calc(28px + env(safe-area-inset-bottom,0px))}.foot .grid{row-gap:32px}.foot-logo{width:96px;height:auto}.foot-h{font-weight:800;color:var(--ink);font-size:.95rem;margin-bottom:4px}.foot ul a{display:inline-flex;min-height:44px;min-width:44px;align-items:center;text-decoration:none;color:var(--ink-2)}.biz{display:grid;gap:8px}.biz dt{font-size:.8rem;color:var(--ink-3);line-height:1.6}.biz dd:empty::before{content:"";display:block;width:70%;height:10px;margin-top:6px;border-radius:6px;background:var(--track)}.seal{margin-top:12px}.seal:empty{width:80px;height:88px;border:1.5px dashed var(--line-2);border-radius:12px}.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding-top:18px;border-top:1px solid var(--line-2);font-size:.84rem;color:var(--ink-3)}.f-a{grid-column:1 / span 2}.f-b{grid-column:3 / span 2}@media (min-width:700px){.f-brand{grid-column:1 / span 8}.f-a{grid-column:1 / span 2}.f-b{grid-column:3 / span 2}.f-c{grid-column:5 / span 4}}@media (min-width:1024px){.f-brand{grid-column:1 / span 4}.f-a{grid-column:6 / span 2}.f-b{grid-column:8 / span 2}.f-c{grid-column:10 / span 3}}@media (hover:hover) and (pointer:fine){.foot ul a:hover{color:var(--ink);text-decoration:underline}}.foot{z-index:2;background:var(--stone)}@media (min-width:700px){.plants li{scroll-snap-align:none}}.ask li .tag-w,.tag-w{color:var(--ink)}.dive{position:relative;--ink:#f7efe2;--ink-2:#dbd3c6;--ink-3:#b8b0a4;--card:rgb(30 39 66 / .9);--line:rgb(255 255 255 / .1);--line-2:rgb(255 255 255 / .18);--primary:#efbd6c;--leaf:#efbd6c;--focus:#f7efe2;--dv-amber:#efbd6c;--dv-on-amber:#24180a;--dv-bar:#8cc489;--dv-track:#313b5c;--shadow:0 1px 0 rgb(255 255 255 / .05) inset,0 12px 28px -14px rgb(0 0 0 / .6);color:var(--ink-2);background:radial-gradient(90vmax 50vmax at 50% 100%,rgb(255 207 134 / .08),transparent 60%),linear-gradient(180deg,#0c1224,#121a30 35%,#1b2440);padding-block:var(--sec)}.dv-pin{max-width:calc(var(--max) + 2 * var(--gut));margin-inline:auto;padding-inline:var(--gut)}.dv-spot{display:none}.dv-deck{display:grid;gap:20px;max-width:680px}.dv-card{padding:22px 22px 24px;border-radius:24px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 24px 48px -28px rgb(0 0 0 / .7)}@media (min-width:700px){.dv-card{padding:28px 32px 30px;border-radius:28px}}.dv-step>.kick{margin-bottom:12px}.dv-step .h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2.1rem);line-height:1.55}.dv-step .lead{margin-top:10px;font-size:clamp(1rem,.96rem + .2vw,1.1rem);line-height:1.95}.dive .head{margin-bottom:0;gap:10px}.dive .trio{grid-template-columns:none;border-top:0;gap:0}.dive .item{grid-template-columns:44px minmax(0,1fr);justify-items:stretch;gap:14px;padding-block:14px;border-bottom:1px solid var(--line);font-size:1rem}.dive .item:first-child{padding-top:0}.dive .item:last-child{border-bottom:0;padding-bottom:0}.dive .item svg{background:rgb(255 255 255 / .06);box-shadow:inset 0 0 0 1px var(--line)}.dive .note{margin-top:0}.dive .grow{margin-top:0}.dive .plants{display:grid;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;overflow:visible;margin:18px 0 0;padding:0;scroll-snap-type:none}.dive .plants li{gap:2px;padding:8px 2px 9px;border-radius:16px;background:rgb(255 255 255 / .05);box-shadow:inset 0 0 0 1px var(--line);scroll-snap-align:none;transition:background-color .35s ease,transform .45s var(--ease-out),box-shadow .35s ease}.dive .plants .pt{width:44px;height:44px}.dive .plants .no{font-size:.68rem;line-height:1.5;white-space:nowrap}.dive .plants b{font-size:.9rem}@media (max-width:359px){.dive .plants .no{font-size:.6rem}.dive .plants li{padding-inline:0}}.dive .plants li.done b{color:var(--dv-bar)}.dive .plants li.now{background:var(--dv-amber);box-shadow:0 10px 24px -12px rgb(239 189 108 / .7);transform:translateY(-3px)}.dive .plants li.now b,.dive .plants li.now .no{color:var(--dv-on-amber)}.dv-bar{height:6px;margin-top:16px;border-radius:6px;background:var(--dv-track);overflow:hidden}.dv-bar i{display:block;height:100%;border-radius:inherit;background:var(--dv-bar);transform-origin:100% 50%;transform:scaleX(var(--gp,1));transition:transform .3s ease-out}@media (prefers-reduced-motion:reduce){.dive .plants li{transition:none}.dive .plants li.now{transform:none}.dv-bar i{transition:none}}@media (prefers-reduced-motion:no-preference){.art .dive{background:none;padding:0;height:980svh}.art .dv-pin{position:sticky;top:0;height:100svh;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;padding-block:calc(var(--top) + env(safe-area-inset-top,0px) + 10px) max(18px,env(safe-area-inset-bottom,0px))}.art .dv-spot{display:block;grid-row:1;min-height:0}.art .dv-deck{grid-row:2;max-width:none;gap:0}.art .dv-step{grid-area:1 / 1;align-self:end;opacity:0;transform:translateY(22px) scale(.985);pointer-events:none;transition:opacity .4s ease,transform .6s var(--ease-out)}.art .dv-step.on{opacity:1;transform:none;pointer-events:auto;transition-delay:.1s}}@media (prefers-reduced-motion:no-preference) and (min-width:1024px){.art .dv-pin{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:minmax(0,1fr);column-gap:var(--gap);align-items:center;padding-bottom:28px}.art .dv-deck{grid-column:1 / span 5;grid-row:1}.art .dv-step{align-self:center}.art .dv-spot{grid-column:7 / span 6;grid-row:1;align-self:stretch}}.dv-tale{display:grid;gap:28px;max-width:560px;margin:0 0 36px}.tl{margin:0;display:grid;gap:12px}.tl img{display:block;width:100%;height:auto;border-radius:24px;background:#120904}.tl-say{display:grid;gap:2px;justify-self:start;max-width:34rem;padding:14px 20px 16px;border-radius:22px 22px 22px 8px;background:rgb(43 24 12 / .9);box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08),0 18px 36px -22px rgb(0 0 0 / .8)}.tl-who{font-size:.82rem;font-weight:700;color:#efbd6c}.tl-line{font-size:clamp(1.15rem,1rem + .9vw,1.75rem);font-weight:800;line-height:1.6;color:#f7efe2}@media (prefers-reduced-motion:no-preference){.art .dv-tale{grid-row:1 / span 2;grid-column:1;max-width:none;margin:0;min-height:0;gap:0}.art .tl{grid-area:1 / 1;min-height:0;grid-template-rows:minmax(0,1fr) auto;justify-items:center;gap:14px;opacity:0;visibility:hidden;transition:opacity .5s ease,visibility 0s linear .5s}.art .tl.on{opacity:1;visibility:visible;transition:opacity .5s ease}.art .tl img{width:auto;height:auto;max-width:100%;max-height:100%;min-height:0;align-self:end;border-radius:0;background:none;-webkit-mask-image:radial-gradient(ellipse 72% 66% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 72% 66% at 50% 50%,#000 60%,transparent 100%);transform:scale(1.05);transition:transform 1.8s var(--ease-out)}.art .tl.on img{transform:none}.art .tl[data-i="0"] img{clip-path:circle(0% at 50% 56%);transition:clip-path 1.2s var(--ease-out),transform 1.8s var(--ease-out)}.art .tl[data-i="0"].on img{clip-path:circle(75% at 50% 56%)}.art .tl-say{justify-self:stretch;max-width:none;transform:translateY(14px);transition:transform .6s var(--ease-out)}.art .tl.on .tl-say{transform:none;transition-delay:.12s}}@media (prefers-reduced-motion:no-preference) and (max-width:1023.98px){.art .dv-spot,.art .dv-deck{grid-column:1}}@media (prefers-reduced-motion:no-preference) and (min-width:1024px){.art .dv-tale{grid-column:1 / -1;grid-row:1}.art .tl{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:minmax(0,1fr);column-gap:var(--gap);align-items:center}.art .tl img{grid-column:7 / span 6;grid-row:1;max-height:min(86svh,100%);justify-self:center}.art .tl-say{grid-column:1 / span 5;grid-row:1;align-self:center}}.in-dive.in-soil .top,.in-dive.in-soil .rail{--canvas:#0e0703;--card:#24140a;--line:#3a2414;--line-2:#4e301b}.dv-sky::after{content:"";position:absolute;inset:0;background:radial-gradient(80vmax 60vmax at 50% 58%,#2a1407,#0e0703 72%);opacity:var(--tl,0)}.dive{--card:rgb(43 24 12 / .9);--line:rgb(255 255 255 / .08);--line-2:rgb(255 255 255 / .14);--dv-track:#4a2e1c;background:radial-gradient(90vmax 50vmax at 50% 100%,rgb(239 189 108 / .08),transparent 60%),linear-gradient(180deg,#0e0703,#170d06 45%,#1f1108)}.dv-pics{display:grid;gap:10px;margin:0 0 16px}.dv-pics.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.dv-pics img{display:block;width:100%;height:auto;border-radius:18px;background:#120904}.dv-spot .sc{display:none}@media (prefers-reduced-motion:no-preference){.art .dv-pics{display:none}.art .dv-spot{display:grid;place-items:center;opacity:var(--sx,1)}.art .dv-spot .sc{display:block;grid-area:1 / 1;width:auto;height:auto;max-width:100%;max-height:100%;min-height:0;opacity:0;visibility:hidden;transform:scale(1.04);-webkit-mask-image:radial-gradient(ellipse 72% 66% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 72% 66% at 50% 50%,#000 60%,transparent 100%);transition:opacity .5s ease,transform 1.6s var(--ease-out),visibility 0s linear .5s}.art .dv-spot .sc.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s ease,transform 1.6s var(--ease-out)}.art .dive .trio .item{opacity:.42;transition:opacity .35s ease}.art .dive .trio .item.hl{opacity:1}}.dv-sky,.dv-world{position:fixed;z-index:0;pointer-events:none;opacity:0}.dv-sky{inset:0;background:radial-gradient(90vmax 55vmax at 50% 105%,rgb(140 196 137 / .1),transparent 60%),linear-gradient(180deg,#0c1224,#121a30 45%,#1b2440)}.dv-world{inset:0;overflow:hidden}.dv-world>*{position:absolute;left:0;top:0;will-change:transform,opacity}.dv-light{width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;background:radial-gradient(closest-side,rgb(255 207 134 / .42),rgb(255 207 134 / .14) 55%,rgb(255 207 134 / 0))}.dv-p{width:480px;height:720px;max-width:none;transform-origin:0 0;opacity:0}.dv-ff{width:0;height:0;transform-origin:0 0}.dv-ff i{position:absolute;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#ffd99a;box-shadow:0 0 10px 3px rgb(255 207 134 / .5);opacity:0;animation:ff 7s var(--ease-io) infinite paused}.dv-world.live .dv-ff i{animation-play-state:running}@keyframes ff{0%{opacity:0;transform:none}30%{opacity:.9}70%{opacity:.55}100%{opacity:0;transform:translate(var(--fx),var(--fy))}}@media (prefers-reduced-motion:reduce){.dv-sky,.dv-world{display:none}}.in-dive .top,.in-dive .rail{--canvas:#121a30;--card:#1e2742;--line:#2f3a5a;--line-2:#435073;--ink:#f7efe2;--ink-2:#dbd3c6;--ink-3:#b8b0a4;--wire:#f7efe2;--primary:#efbd6c;--primary-hi:#f2c57e;--on-primary:#24180a;--focus:#f7efe2}#together .st-text{opacity:var(--dvf,1)}@media (max-width:1023px){.js #together .st-text{position:relative}.js #together .st{animation:none}.js #together .st-text::before{content:"";position:absolute;z-index:-1;inset:-40px calc(-1 * var(--gut)) -24px;pointer-events:none;background:linear-gradient(180deg,transparent,var(--canvas) 48px)}}[data-in]{--k:clamp(0,(var(--e,1) - var(--a,0)) / (var(--b,1) - var(--a,0)),1);--q:calc(1 - (1 - var(--k)) * (1 - var(--k)))}@media (prefers-reduced-motion:no-preference){.js #top .line>span{animation:line-up 1.05s var(--ease-out) both;animation-delay:var(--d,0ms)}.js #top .lift{animation:lift .9s var(--ease-out) both;animation-delay:var(--d,0ms)}.js .hint svg{animation:nudge 2.4s var(--ease-io) 2.2s 3}@supports (animation-timeline: view()){.snap{view-timeline:--st block}[data-in]{animation-duration:1ms;animation-timing-function:var(--ease-soft);animation-fill-mode:both;animation-timeline:--st;animation-range:entry calc(var(--a,0) * 100%) entry calc(var(--b,1) * 100%)}[data-in="rise"]{animation-name:in-rise}[data-in="focus"]{animation-name:in-focus;transform-origin:100% 50%}[data-in="fall"]{animation-name:in-fall}[data-in="slide"]{animation-name:in-slide}[data-in="word"]{animation-name:in-word}[data-in="pop"]{animation-name:in-pop}[data-in="slide"]::before{animation:in-line linear both;animation-timeline:--st;animation-range:entry calc(var(--b,1) * 100%) entry 100%}@media (min-height:640px){.snap .st{animation:st-out linear both;animation-timeline:--st;animation-range:exit 0% exit 100%}}.drift{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}.prog-clip{animation:prog-a linear both;animation-timeline:scroll(root)}.prog-wire{animation:prog-b linear both;animation-timeline:scroll(root)}.top::before{animation:bar-in linear both;animation-timeline:scroll(root);animation-range:0 120px}.top-in{animation:bar-tight linear both;animation-timeline:scroll(root);animation-range:0 120px}}.sd-fb [data-in="rise"]{opacity:var(--q);transform:translateY(calc((1 - var(--q)) * var(--dy,48px)))}.sd-fb [data-in="focus"]{opacity:var(--q);transform:scale(calc(1 - (1 - var(--q)) * var(--ds,.12)));transform-origin:100% 50%}.sd-fb [data-in="fall"]{opacity:var(--q);transform:translateY(calc((1 - var(--q)) * -36px))}.sd-fb [data-in="slide"]{opacity:var(--q);transform:translateX(calc((1 - var(--q)) * 44px))}.sd-fb [data-in="word"]{opacity:var(--q);transform:translateY(calc((1 - var(--q)) * .5em))}.sd-fb [data-in="pop"]{opacity:var(--q);transform:scale(calc(.9 + var(--q) * .1))}@media (min-height:640px){.sd-fb .snap .st{opacity:calc(1 - min(1,var(--x,0) / .6) * .85);transform:translateY(calc(min(1,var(--x,0) / .6) * -7vh))}}.sd-fb .drift{transform:translateY(calc((.5 - var(--p,.5)) * 160px)) rotate(calc((var(--p,.5) - .5) * 14deg))}.sd-fb .prog-clip{transform:translateX(calc((1 - var(--sp,0)) * 100%))}.sd-fb .prog-wire{transform:translateX(calc((var(--sp,0) - 1) * 100%))}.sd-fb .top::before{opacity:var(--hp,0);transform:scaleY(calc(1 - var(--hp,0) * .12))}.sd-fb .top-in{transform:translateY(calc(var(--hp,0) * -4px))}}@media (prefers-reduced-motion:reduce){.top::before{opacity:1}.prog{display:none}body,.btn,.rail i,.rail span,.top nav a::after{transition:none}}@keyframes line-up{from{transform:translateY(108%)}}@keyframes lift{from{opacity:0;transform:translateY(16px)}}@keyframes nudge{0%,100%{transform:none}50%{transform:translateY(4px)}}@keyframes in-rise{from{opacity:0;transform:translateY(var(--dy,48px))}to{opacity:1;transform:none}}@keyframes in-focus{from{opacity:0;transform:scale(calc(1 - var(--ds,.12)))}to{opacity:1;transform:none}}@keyframes in-fall{from{opacity:0;transform:translateY(-36px)}to{opacity:1;transform:none}}@keyframes in-slide{from{opacity:0;transform:translateX(44px)}to{opacity:1;transform:none}}@keyframes in-line{from{transform:scaleY(0)}to{transform:none}}@keyframes in-word{from{opacity:0;transform:translateY(.5em)}to{opacity:1;transform:none}}@keyframes in-pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}@keyframes st-out{0%{opacity:1;transform:none}60%,100%{opacity:.15;transform:translateY(-7vh)}}@keyframes drift{from{transform:translateY(80px) rotate(-7deg)}to{transform:translateY(-80px) rotate(7deg)}}@keyframes prog-a{from{transform:translateX(100%)}to{transform:none}}@keyframes prog-b{from{transform:translateX(-100%)}to{transform:none}}@keyframes bar-in{from{opacity:0;transform:none}to{opacity:1;transform:scaleY(.88)}}@keyframes bar-tight{to{transform:translateY(-4px)}}@media (prefers-reduced-motion:no-preference){.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease-out,transform .9s var(--ease-out);transition-delay:var(--d,0ms)}.js .rv.in{opacity:1;transform:none}}.theme-swap,.theme-swap *,.theme-swap *::before,.theme-swap *::after{transition:none !important}::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}</style>
+<script>(function(d){d.classList.add("js");if(!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))d.classList.add("anim");})(document.documentElement);</script>
+<style>
+@font-face{ font-family:"Vazirmatn"; src:url("../assets/fonts/vazirmatn.woff2") format("woff2"); font-weight:100 900; font-style:normal; font-display:swap; }
+
+/* ── Tokens: «باغ زنده» (bazr-app src/styles/looks/garden/base.css, sampled from the Owner's painting) ── */
+:root{
+  --canvas:#f6efe6; --card:#fdf9f3; --band:#f4ece2; --stone:#efe6da; --line:#e6dacb; --line-2:#d6c6b0;
+  --ink:#173e32; --ink-2:#3f4743; --ink-3:#5d625e;
+  --primary:#4c7350; --primary-hi:#567f5a; --primary-lo:#3f6343; --on-primary:#fdf9f3; --stage:#557a59; --on-stage:#fbf6ec;
+  --accent:#e3a54f; --accent-ink:#80520e; --accent-soft:#f8e8cc;
+  --bar:#5b8d58; --track:#e6dfd7; --soft:#6f7d73;
+  --stone-a:#f4e8d6; --stone-b:#e2cfb2; --stone-c:#c9b08c; --stone-lip:#ad946f; --shade:rgb(70 44 20 / .28);
+  --done-a:#a3c785; --done-b:#6f9a5c; --done-c:#507a45; --done-lip:#3d5e35;
+  --leaf:#7ea65c; --leaf-hi:#a3c473; --leaf-dk:#4f7a45; --vine-old:#6e9257; --vine-new:#8db06e; --gold:#e3a54f;
+  --soil:#7b5b44; --soil-hi:#a07a5c; --soil-dk:#4e3727; --grass-dk:#86a06a; --water:#5fbccb; --water-hi:#bfe8ec;
+  --path:#eadcc3; --path-edge:#d4c09f;
+  --shadow:0 1px 0 rgb(255 255 255 / .7) inset, 0 2px 6px -2px rgb(96 64 32 / .12), 0 14px 30px -16px rgb(96 64 32 / .3);
+  --frame-shadow:0 2px 4px rgb(96 64 32 / .08), 0 26px 50px -26px rgb(96 64 32 / .55);
+  --ease-out:cubic-bezier(.23,1,.32,1); --ease-io:cubic-bezier(.65,0,.35,1); --spring:cubic-bezier(.34,1.4,.64,1);
+  --f:"Vazirmatn", Tahoma, system-ui, sans-serif;
+  --max:1200px; --gut:16px; --sec:104px;
+  color-scheme:light;
+}
+@media (min-width:700px){ :root{ --gut:32px; --sec:136px; } }
+@media (min-width:1024px){ :root{ --gut:40px; --sec:168px; } }
+
+html{ -webkit-text-size-adjust:100%; -webkit-tap-highlight-color:transparent; scroll-padding-top:88px; }
+@media (prefers-reduced-motion:no-preference){ html{ scroll-behavior:smooth; } }
+*,*::before,*::after{ box-sizing:border-box; }
+body{ margin:0; background:var(--canvas); color:var(--ink-2); font-family:var(--f); font-size:1.0625rem; line-height:1.9; -webkit-font-smoothing:antialiased; overflow-x:clip; }
+h1,h2,h3,p,ul,ol,figure,dl,dd{ margin:0; }
+ul,ol{ padding:0; list-style:none; }
+h1,h2,h3{ color:var(--ink); text-wrap:balance; }
+p{ text-wrap:pretty; }
+img{ display:block; max-width:100%; }
+a{ color:inherit; }
+button{ font:inherit; color:inherit; }
+a,button{ touch-action:manipulation; }
+[hidden]{ display:none !important; }
+:focus-visible{ outline:2.5px solid var(--ink); outline-offset:3px; border-radius:12px; }
+.term{ font-weight:600; unicode-bidi:isolate; white-space:nowrap; font-style:normal; }
+.sr{ position:absolute !important; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; border:0; }
+.skip{ position:absolute; inset-inline-start:12px; top:-60px; z-index:60; background:var(--ink); color:var(--on-primary); padding:10px 18px; border-radius:999px; font-weight:700; text-decoration:none; }
+.skip:focus{ top:12px; }
+
+.wrap{ width:100%; max-width:calc(var(--max) + 2 * var(--gut)); margin-inline:auto; padding-inline:var(--gut); }
+.center{ text-align:center; }
+.sec{ padding-top:var(--sec); }
+
+/* ── Type: Vazirmatn at 800–900 for every heading ── */
+.display{ font-size:clamp(1.875rem, 9.4vw, 5.25rem); font-weight:900; line-height:1.24; }
+.h2{ font-size:clamp(1.875rem, 6.6vw, 3.5rem); font-weight:900; line-height:1.3; }
+.lead{ font-size:clamp(1.0625rem, 2.6vw, 1.1875rem); line-height:1.95; color:var(--ink-2); }
+.eyebrow{ font-size:.9375rem; font-weight:800; color:var(--primary); margin-bottom:10px; }
+.eyebrow.grey{ color:var(--ink-3); font-weight:700; }
+.head{ max-width:760px; margin-inline:auto; }
+.head .lead{ margin-top:14px; }
+
+/* ── Buttons ── */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:0 30px; border:0; border-radius:999px; background:var(--primary); color:var(--on-primary); font-weight:800; font-size:1.0625rem; line-height:1.2; text-decoration:none; cursor:pointer; user-select:none; -webkit-user-select:none; box-shadow:0 1px 0 rgb(255 255 255 / .22) inset, 0 12px 22px -14px rgb(40 76 46 / .9); transition:transform 140ms var(--ease-out), background-color 140ms ease; }
+.btn:active{ transform:scale(.97); background:var(--primary-lo); }
+.btn-sm{ min-height:44px; padding:0 22px; font-size:.9375rem; }
+.btn-lg{ min-height:58px; padding:0 40px; font-size:1.125rem; }
+.btn-dark{ background:var(--ink); box-shadow:0 12px 22px -14px rgb(10 30 24 / .9); }
+.btn-dark:active{ background:#0f2c23; }
+.btn-block{ display:flex; width:100%; }
+.more{ display:inline-flex; align-items:center; gap:4px; min-height:48px; padding:0 10px; font-weight:800; color:var(--primary); text-decoration:none; border-radius:999px; transition:transform 140ms var(--ease-out); }
+.more svg{ width:18px; height:18px; transition:transform 200ms var(--ease-out); }
+.more:active{ transform:scale(.97); }
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{ background:var(--primary-hi); }
+  .btn-dark:hover{ background:#20493b; }
+  .more:hover svg{ transform:translateX(-3px); }
+  .bar-links a:hover{ color:var(--ink); background:rgb(23 62 50 / .06); }
+  .car-arrow:enabled:hover{ background:#fff; }
+  .qa summary:hover{ color:var(--primary); }
+  .foot a:hover{ color:var(--ink); }
+}
+
+/* ── The bar: a cream glass pill floating over the page ── */
+.bar{ position:fixed; z-index:40; top:max(10px, env(safe-area-inset-top)); inset-inline:0; padding-inline:max(10px, env(safe-area-inset-left)) max(10px, env(safe-area-inset-right)); pointer-events:none; }
+.bar-in{ pointer-events:auto; max-width:1120px; margin-inline:auto; height:60px; display:flex; align-items:center; gap:8px; padding-inline:10px 8px; border-radius:999px; background:rgb(253 249 243 / .84); -webkit-backdrop-filter:blur(14px) saturate(1.15); backdrop-filter:blur(14px) saturate(1.15); box-shadow:0 0 0 1px rgb(255 255 255 / .75) inset, 0 0 0 1px rgb(214 198 176 / .45), 0 10px 26px -18px rgb(70 44 20 / .55); }
+.brand{ display:flex; align-items:center; gap:8px; min-height:44px; padding-inline:2px 8px; text-decoration:none; font-weight:900; font-size:1.25rem; color:var(--ink); border-radius:999px; }
+.brand img{ width:40px; height:42px; }
+.bar-links{ display:none; margin-inline:auto; gap:0; }
+.bar-links a{ display:inline-flex; align-items:center; min-height:44px; padding:0 12px; border-radius:999px; text-decoration:none; font-weight:700; font-size:.9375rem; color:var(--ink-2); white-space:nowrap; transition:background-color 140ms ease, color 140ms ease; }
+.bar .btn{ margin-inline-start:auto; }
+@media (min-width:900px){ .bar-links{ display:flex; } .bar .btn{ margin-inline-start:0; } }
+@media (min-width:1120px){ .bar-links a{ padding:0 14px; } }
+
+/* ── The seed and the earthworm (characters.js): sized by their host, never in the tab order ── */
+.seed-host,.worm-host{ position:absolute; line-height:0; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; }
+.seed-host svg,.worm-host svg{ width:100% !important; height:auto !important; overflow:visible; }
+.seed-host[data-tap]{ cursor:pointer; }
+
+/* ── 1 · Hero ── */
+.hero{ position:relative; min-height:100svh; display:flex; flex-direction:column; padding-top:calc(96px + env(safe-area-inset-top)); padding-bottom:20px; }
+.hero-grid{ flex:1; display:grid; align-content:center; justify-items:center; text-align:center; gap:clamp(16px, 3svh, 32px); }
+.hero-text{ max-width:720px; }
+.hero .lead{ margin-top:14px; max-width:34rem; margin-inline:auto; }
+.cta-row{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px 14px; margin-top:24px; }
+.hero-art{ position:relative; width:min(100%, 380px); height:clamp(196px, calc(100svh - 560px), 245px); }
+.hero-art .glow{ position:absolute; inset:-14% -4% -6%; border-radius:50%; background:radial-gradient(closest-side, rgb(253 227 180 / .8), rgb(253 227 180 / 0)); }
+/* a plant picture is 480×720 and its drawing fills the lower part: the box is the drawing, the empty top overflows */
+.hero-art .plant{ position:absolute; bottom:0; left:2%; height:calc(100% / .68); max-height:360px; width:auto; aspect-ratio:2/3; }
+.hero-art .seed-host{ right:3%; bottom:-1%; width:37%; }
+.hint{ display:flex; align-items:center; justify-content:center; gap:6px; margin-top:14px; font-size:.875rem; color:var(--ink-3); }
+.hint svg{ width:16px; height:16px; }
+.anim .hint svg{ animation:nudge 1.6s var(--ease-io) 1.2s 3 both; }
+@keyframes nudge{ 0%,100%{ transform:none; } 50%{ transform:translateY(4px); } }
+/* the hero's first appearance: words rise in turn, the art settles (CSS, so it runs before any script) */
+.anim .rise{ animation:rise 720ms var(--ease-out) both; animation-delay:calc(var(--i, 0) * 70ms); }
+@keyframes rise{ from{ opacity:0; transform:translateY(14px); } to{ opacity:1; transform:none; } }
+.anim .hero-art{ animation:settle 900ms var(--ease-out) 260ms both; }
+@keyframes settle{ from{ opacity:0; transform:translateY(18px) scale(.97); } to{ opacity:1; transform:none; } }
+@media (min-width:1024px){
+  .hero-grid{ grid-template-columns:minmax(0, 1.4fr) minmax(0, .8fr); justify-items:stretch; align-items:center; text-align:start; gap:40px; }
+  .hero .display{ font-size:clamp(3.5rem, 5.4vw, 4.75rem); }
+  .hero .lead{ margin-inline:0; }
+  .cta-row{ justify-content:flex-start; }
+  .hero-art{ width:100%; max-width:420px; height:min(245px, calc(100svh - 300px)); justify-self:center; }
+
+}
+
+/* ── 2 · The growth story: day 1 → 29 → 83, بذر → گل (sticky while the section scrolls by) ── */
+.grow{ position:relative; }
+.grow-stick{ padding-block:var(--sec) 0; }
+.grow-grid{ display:grid; gap:24px; justify-items:center; text-align:center; }
+.grow-text{ max-width:640px; display:flex; flex-direction:column; align-items:center; }
+.grow .h2{ font-size:clamp(1.625rem, 5.6vw, 3rem); }
+.day{ display:flex; align-items:baseline; justify-content:center; gap:10px; margin-top:20px; direction:rtl; }
+.day-l{ font-size:1.25rem; font-weight:800; color:var(--ink-3); }
+.day-n{ display:inline-block; width:1.24em; text-align:start; font-size:clamp(3.5rem, 13vw, 6rem); font-weight:900; line-height:1; color:var(--ink); }
+.day-bar{ width:min(260px, 70%); height:6px; margin-top:14px; border-radius:3px; background:var(--track); overflow:hidden; }
+.day-bar i{ display:block; height:100%; border-radius:inherit; background:var(--bar); transform-origin:100% 50%; transform:scaleX(0); }
+.stage-chip{ display:inline-flex; align-items:center; gap:6px; margin-top:16px; min-height:36px; padding:0 18px; border-radius:999px; background:var(--stage); color:var(--on-stage); font-weight:800; font-size:1rem; }
+.grow-art{ position:relative; width:min(100%, 360px); height:245px; }
+.grow-art .plant{ position:absolute; bottom:0; left:4%; height:calc(100% / .68); max-height:360px; width:auto; aspect-ratio:2/3; opacity:0; transform:scale(.9); transform-origin:50% 96%; transition:opacity 200ms var(--ease-out), transform 520ms var(--spring); }
+.grow-art .plant.on{ opacity:1; transform:none; transition:opacity 280ms var(--ease-out), transform 560ms var(--spring); }
+.grow-art .seed-host{ right:2%; bottom:-1%; width:35%; }
+.grow-art .worm-host{ left:-7%; bottom:-2%; width:34%; opacity:1; transition:opacity 300ms var(--ease-out); }
+.grow-live{ display:none; }
+.grow-art::before{ content:""; position:absolute; left:-14%; right:-14%; bottom:-18px; height:44px; border-radius:50%; background:radial-gradient(closest-side, rgb(214 198 176 / .55), rgb(214 198 176 / 0)); }
+/* without motion (or without script) the story is three still moments, like a page of a picture book */
+.strip{ display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px; width:100%; max-width:760px; margin-top:28px; }
+.strip li{ display:flex; flex-direction:column; align-items:center; gap:6px; padding:14px 6px 16px; border-radius:24px; background:var(--card); box-shadow:var(--shadow); }
+.strip img{ width:min(100%, 150px); height:auto; aspect-ratio:2/3; }
+.strip b{ color:var(--ink); font-weight:900; font-size:1.125rem; }
+.strip small{ display:inline-flex; min-height:28px; align-items:center; padding:0 12px; border-radius:999px; background:var(--stage); color:var(--on-stage); font-weight:800; font-size:.875rem; }
+.stages-all{ margin-top:16px; font-size:.9375rem; color:var(--ink-3); }
+.live .grow{ height:400svh; }
+.live .grow-stick{ position:sticky; top:0; height:100svh; padding-block:calc(92px + env(safe-area-inset-top)) clamp(20px, 5svh, 56px); display:flex; flex-direction:column; overflow:hidden; }
+.live .grow-stick > .wrap{ flex:1; }
+.live .grow-grid{ grid-template-rows:auto 1fr; }
+.live .grow-art{ align-self:center; }
+.live .grow-live{ display:block; }
+.live .day,.live .day-bar{ display:flex; }
+.live .grow-static{ position:absolute !important; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); }
+.day,.day-bar,.stage-chip{ display:none; }
+.live .day-bar{ display:block; }
+.live .stage-chip{ display:inline-flex; }
+.live .grow-grid{ gap:clamp(8px, 2svh, 24px); }
+.live .grow-art{ height:clamp(150px, calc(100svh - 560px), 245px); }
+@media (max-height:700px){ .live .grow .h2{ font-size:1.375rem; } .live .day{ margin-top:10px; } .live .day-n{ font-size:3.25rem; } .live .stage-chip{ margin-top:10px; } }
+@media (min-width:1024px){
+  .live .grow-grid,.grow-grid{ grid-template-columns:minmax(0, 1.1fr) minmax(0, .9fr); align-items:center; text-align:start; justify-items:stretch; gap:48px; }
+  .grow .h2{ font-size:clamp(2rem, 3vw, 2.625rem); }
+  .grow-text{ align-items:flex-start; }
+  .day{ justify-content:flex-start; }
+  .live .grow-art{ height:min(245px, calc(100svh - 300px)); width:100%; max-width:400px; justify-self:center; align-self:center; }
+  .live .grow-grid{ grid-template-rows:1fr; }
+  .grow-grid > .strip{ grid-column:1 / -1; justify-self:center; }
+}
+
+/* ── 3 · بذر چیست (the «بذر چیست» highlight): knowing is not changing, so Bazr starts with شناخت; Know · Be · Become ── */
+.what-top{ max-width:900px; margin-inline:auto; text-align:center; }
+.what-h{ font-size:clamp(1.875rem, 7.2vw, 3.75rem); line-height:1.36; }
+.what-h .soft{ display:block; margin-top:.3em; color:var(--soft); }
+.what .lead{ max-width:38rem; margin:22px auto 0; }
+.what-from{ margin-top:clamp(36px, 6vw, 56px); font-weight:800; color:var(--ink-3); }
+.know-word{ display:flex; align-items:flex-end; justify-content:center; gap:clamp(4px, 1.6vw, 16px); margin-top:4px; }
+.bigword{ font-size:clamp(3.75rem, 19.5vw, 10.5rem); font-weight:900; line-height:1.18; color:var(--ink); letter-spacing:-.01em; }
+.bigword i{ font-style:normal; color:var(--accent); }
+.know-seed{ position:relative; flex:none; width:clamp(60px, 17vw, 138px); aspect-ratio:1 / 1.12; margin-bottom:clamp(14px, 3vw, 30px); }
+.know-seed .seed-host{ inset:auto 0 0; width:100%; }
+/* the word is written in, right to left, as it comes into view */
+.anim .ready .know-word .bigword{ clip-path:inset(-20% 0 -20% 100%); transition:clip-path 1100ms var(--ease-out) 180ms; }
+.anim .ready .know-word.in .bigword{ clip-path:inset(-20% 0 -20% 0); }
+.kbb{ margin-top:clamp(96px, 13vw, 150px); }
+.kbb .h2{ font-size:clamp(1.625rem, 5.4vw, 2.75rem); }
+.trio{ display:grid; gap:18px; margin-top:36px; }
+.trio li{ display:grid; grid-template-columns:minmax(0, 38%) minmax(0, 1fr); align-items:center; gap:18px; }
+.trio .frame{ border-radius:22px; }
+.trio-k{ display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; }
+.trio-k b{ font-size:clamp(1.375rem, 5.2vw, 1.75rem); font-weight:900; line-height:1.45; color:var(--ink); }
+.trio-k .term{ font-size:.9375rem; color:var(--primary); }
+.trio li p:last-child{ margin-top:4px; font-size:1rem; line-height:1.85; }
+.tagline{ display:flex; align-items:center; justify-content:center; gap:8px; margin-top:32px; color:var(--ink-3); font-size:.9375rem; }
+.tagline svg{ width:18px; height:18px; flex:none; }
+@media (min-width:700px){
+  .trio{ grid-template-columns:repeat(3, minmax(0, 1fr)); gap:24px; max-width:1000px; margin:44px auto 0; }
+  .trio li{ grid-template-columns:1fr; align-content:start; gap:0; text-align:center; }
+  .trio .frame{ border-radius:28px; margin-bottom:22px; }
+  .trio-k{ justify-content:center; }
+  .trio li p:last-child{ max-width:18rem; margin-inline:auto; }
+}
+
+/* ── 4 · متد بذر (the TTM text, highlight «متد بذر»): five stages on the painting's steps up to the gate ── */
+.method-grid{ display:grid; gap:44px; justify-items:center; text-align:center; }
+.method-text{ max-width:600px; }
+.method .lead{ margin-top:14px; }
+.method-p{ margin-top:14px; color:var(--ink-2); }
+.steps-art{ position:relative; width:min(100%, 330px); }
+.steps-art .frame{ background:#e9dcc6; }
+.ttm{ position:absolute; inset:0; z-index:6; }
+.ttm li{ position:absolute; left:46%; translate:-50% -50%; display:flex; align-items:center; gap:8px; min-height:34px; padding-inline:5px 14px; border-radius:999px; background:rgb(253 249 243 / .92); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); box-shadow:0 0 0 1px rgb(255 255 255 / .75) inset, 0 8px 18px -10px rgb(70 44 20 / .6); white-space:nowrap; }
+.ttm .n{ display:grid; place-items:center; width:24px; height:24px; border-radius:50%; background:var(--stage); color:var(--on-stage); font-size:.8125rem; font-weight:800; line-height:1; }
+.ttm .term{ font-size:.875rem; font-weight:700; color:var(--ink); }
+.ttm li:nth-child(1){ top:91%; } .ttm li:nth-child(2){ top:79%; } .ttm li:nth-child(3){ top:67%; } .ttm li:nth-child(4){ top:55%; } .ttm li:nth-child(5){ top:37%; }
+.ttm li:nth-child(5){ background:var(--stage); box-shadow:0 0 0 1px rgb(255 255 255 / .25) inset, 0 10px 20px -10px rgb(30 60 36 / .7); }
+.ttm li:nth-child(5) .n{ background:var(--on-stage); color:var(--stage); }
+.ttm li:nth-child(5) .term{ color:var(--on-stage); }
+.steps-tag{ position:absolute; z-index:6; top:14px; inset-inline:0; text-align:center; }
+.steps-tag .term{ display:inline-flex; align-items:center; min-height:28px; padding:0 12px; border-radius:999px; background:rgb(23 62 50 / .72); color:#fbf6ec; font-size:.8125rem; font-weight:700; letter-spacing:.02em; }
+.steps-art .seed-host{ right:-5%; bottom:-7%; width:28%; z-index:7; }
+/* the stages come up the steps one after another, from the first to the fifth */
+.anim .ready .steps-art .ttm li{ opacity:0; transform:translateY(10px) scale(.96); transition:opacity 380ms var(--ease-out), transform 560ms var(--spring); }
+.anim .ready .steps-art.in .ttm li{ opacity:1; transform:none; transition-delay:calc(420ms + var(--i, 0) * 130ms); }
+.voices{ display:grid; gap:clamp(14px, 2.4vw, 22px); max-width:920px; margin:clamp(72px, 10vw, 120px) auto 0; text-align:center; }
+.voices li{ font-size:clamp(1.4375rem, 5.2vw, 2.625rem); font-weight:900; line-height:1.45; color:var(--ink); text-wrap:balance; }
+/* each line lights as it rises into the upper part of the screen (only with motion and the script) */
+.anim .voices[data-live] li{ opacity:.3; transition:opacity 520ms var(--ease-out); }
+.anim .voices[data-live] li.lit{ opacity:1; }
+.method .method-fit{ max-width:40rem; margin:clamp(56px, 8vw, 80px) auto 0; text-align:center; }
+.science{ display:flex; flex-direction:column; gap:4px; max-width:40rem; margin:28px auto 0; padding:22px 24px; border-radius:28px; background:var(--card); box-shadow:var(--shadow); text-align:center; color:var(--ink-3); font-size:1rem; line-height:1.85; }
+.science b{ color:var(--ink); font-weight:800; font-size:1.0625rem; }
+@media (min-width:1024px){
+  .method-grid{ grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); align-items:center; justify-items:stretch; text-align:start; gap:64px; }
+  .steps-art{ justify-self:center; }
+  .method .h2{ font-size:clamp(2.25rem, 3.6vw, 3.25rem); }
+}
+
+/* ── 5 · Inside Bazr: a snap carousel of painted scenes and moments with the seed ── */
+.car{ position:relative; margin-top:40px; }
+.car-track{ display:flex; gap:16px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; padding:12px max(var(--gut), calc((100% - var(--max)) / 2)) 16px; scroll-padding-inline:max(var(--gut), calc((100% - var(--max)) / 2)); scrollbar-width:none; }
+.car-track::-webkit-scrollbar{ display:none; }
+.car-track:focus-visible{ outline-offset:-4px; border-radius:28px; }
+.card{ flex:0 0 min(calc(100% - 2 * var(--gut) - 40px), 380px); scroll-snap-align:center; text-align:center; }
+@media (min-width:700px){ .card{ flex-basis:340px; scroll-snap-align:start; } }
+@media (min-width:1024px){ .card{ flex-basis:calc((min(100%, var(--max) + 2 * var(--gut)) - 2 * var(--gut) - 2 * 24px) / 3); } .car-track{ gap:24px; } }
+.frame{ position:relative; aspect-ratio:4/5; border-radius:28px; overflow:hidden; background:var(--stone); box-shadow:var(--frame-shadow); isolation:isolate; }
+.frame::after{ content:""; position:absolute; inset:0; z-index:5; border-radius:inherit; box-shadow:inset 0 0 0 1px rgb(255 255 255 / .38); pointer-events:none; }
+.frame > img:not(.cg-plant){ width:100%; height:100%; object-fit:cover; }
+.card-eye{ margin-top:22px; font-size:.9375rem; font-weight:800; color:var(--primary); }
+.card-h{ margin-top:4px; font-size:clamp(1.5rem, 5.4vw, 1.75rem); font-weight:900; line-height:1.42; }
+.card-p{ margin:8px auto 0; max-width:22rem; font-size:1rem; line-height:1.85; color:var(--ink-2); }
+.car-nav{ display:flex; align-items:center; justify-content:center; gap:10px; }
+.dots{ display:flex; }
+.dot{ position:relative; width:44px; height:44px; padding:0; border:0; background:none; cursor:pointer; border-radius:12px; }
+.dot::before,.dot::after{ content:""; position:absolute; top:50%; left:50%; height:8px; margin-top:-4px; border-radius:4px; transition:opacity 220ms var(--ease-out), transform 320ms var(--ease-out); }
+.dot::before{ width:8px; margin-left:-4px; background:var(--line-2); }
+.dot::after{ width:24px; margin-left:-12px; background:var(--ink); opacity:0; transform:scaleX(.34); }
+.dot[aria-current="true"]::before{ opacity:0; }
+.dot[aria-current="true"]::after{ opacity:1; transform:none; }
+.car-arrow{ display:none; width:48px; height:48px; place-items:center; border:0; border-radius:50%; background:var(--card); color:var(--ink); box-shadow:var(--shadow); cursor:pointer; transition:transform 140ms var(--ease-out), opacity 200ms ease, background-color 140ms ease; }
+.car-arrow svg{ width:22px; height:22px; }
+.car-arrow:active{ transform:scale(.95); }
+.car-arrow:disabled{ opacity:.35; cursor:default; }
+@media (min-width:700px){ .js .car-arrow{ display:grid; } .car-nav{ gap:16px; } }
+/* the moments drawn on the card: the sky of the painting over the cream of the path */
+.moment{ background:var(--canvas); }
+.moment .sky{ position:absolute; inset:0 0 auto; width:100%; height:auto; aspect-ratio:4/3; -webkit-mask-image:linear-gradient(#000 62%, transparent); mask-image:linear-gradient(#000 62%, transparent); }
+.moment .trail{ position:absolute; inset:auto 0 0; width:100%; height:58%; }
+.stone{ position:absolute; z-index:2; width:27%; aspect-ratio:1.12; border-radius:46% 54% 50% 50% / 56% 52% 48% 44%; background:radial-gradient(120% 95% at 35% 22%, var(--stone-a), var(--stone-b) 58%, var(--stone-c)); box-shadow:0 5px 0 var(--stone-lip), 0 16px 22px -10px var(--shade); display:grid; place-items:center; color:#a4532e; }
+.stone::after{ content:""; position:absolute; inset:9% 18% auto 20%; height:20%; border-radius:50%; background:rgb(255 255 255 / .45); filter:blur(3px); }
+.stone-fill{ position:absolute; inset:0; border-radius:inherit; background:radial-gradient(120% 95% at 35% 22%, var(--done-a), var(--done-b) 58%, var(--done-c)); box-shadow:0 5px 0 var(--done-lip); transition:opacity 180ms var(--ease-out), transform 480ms var(--spring); }
+.stone svg{ position:relative; z-index:1; width:42%; height:auto; }
+.stone .ic-check{ color:#fff; transition:opacity 160ms var(--ease-out), transform 480ms var(--spring) 80ms; }
+.stone .ic-task{ position:absolute; inset:0; margin:auto; transition:opacity 160ms var(--ease-out); }
+.patch{ position:absolute; z-index:1; width:24%; }
+.patch > svg{ display:block; width:100%; height:auto; }
+.patch .spark{ transition:opacity 220ms var(--ease-out); }
+.sprout{ position:absolute; left:50%; bottom:46%; width:62%; margin-left:-31%; transform-origin:50% 100%; transition:opacity 140ms var(--ease-out), transform 620ms var(--spring) 160ms; }
+.sprout svg{ display:block; width:100%; height:auto; }
+.vine{ position:absolute; z-index:1; left:4%; top:54%; width:92%; height:auto; overflow:visible; }
+.vine .today{ transform-box:fill-box; transform-origin:50% 100%; transition:opacity 220ms var(--ease-out), transform 700ms var(--spring); }
+.vine .bud{ transition:opacity 200ms var(--ease-out); }
+/* before a moment plays (only when motion is on and the script is here): the task waits, the vine's leaf is a bud */
+.anim .ready .card:not(.played) .stone-fill{ opacity:0; transform:scale(.6); }
+.anim .ready .card:not(.played) .ic-check{ opacity:0; transform:scale(.5); }
+.anim .ready .card:not(.played) .sprout{ opacity:0; transform:scale(.3, .05); }
+.ready .card.played .ic-task, .card .ic-task{ opacity:0; }
+.anim .ready .card:not(.played) .ic-task{ opacity:1; }
+.ready .card.played .patch .spark{ opacity:0; }
+.card .patch .spark{ opacity:0; }
+.anim .ready .card:not(.played) .patch .spark{ opacity:1; }
+.vine .bud{ opacity:0; }
+.anim .ready .card:not(.played) .vine .today{ opacity:0; transform:scale(.4); }
+.anim .ready .card:not(.played) .vine .bud{ opacity:1; }
+/* a course's garden: its plant stands in the planter of the painting (bazr-app course-garden/scenes.ts) */
+.cg-plant{ position:absolute; z-index:2; left:8.333%; top:11.26%; width:44.444%; height:53.333%; opacity:0; transform:scale(.92); transform-origin:50% 96%; transition:opacity 260ms var(--ease-out), transform 560ms var(--spring); }
+.cg-plant.on{ opacity:1; transform:none; }
+.cg-stage{ position:absolute; z-index:3; right:5%; top:5%; display:inline-flex; align-items:center; min-height:32px; padding:0 14px; border-radius:999px; background:rgb(253 249 243 / .9); color:var(--ink); font-weight:800; font-size:.875rem; box-shadow:0 0 0 1px rgb(255 255 255 / .7) inset, 0 6px 14px -8px rgb(70 44 20 / .5); }
+
+/* ── Words, big and slow, after «بذر چیست» (Know · Be · Become) ── */
+.words{ overflow:hidden; padding-block:calc(var(--sec) * .6) 0; }
+.words-track{ display:flex; width:max-content; }
+.words-run{ display:flex; align-items:center; gap:clamp(18px, 3vw, 34px); padding-inline-end:clamp(18px, 3vw, 34px); flex:none; }
+.words-run span{ font-size:clamp(2.75rem, 9vw, 5.5rem); font-weight:900; line-height:1.3; color:var(--ink); white-space:nowrap; }
+.words-run span.pale{ color:#e4d9ca; }
+.words-run svg{ width:clamp(22px, 3.4vw, 36px); height:auto; flex:none; }
+.anim .words-track{ animation:drift 46s linear infinite; }
+.words[data-paused] .words-track{ animation-play-state:paused; }
+@keyframes drift{ from{ transform:translateX(0); } to{ transform:translateX(50%); } }
+
+/* ── 6 · «آب بدهید»: a tap waters the seed's sprout and the رکورد grows a day ── */
+.water-grid{ display:grid; gap:32px; justify-items:center; text-align:center; }
+.water-text{ max-width:560px; }
+.water .lead{ margin-top:14px; }
+.try{ margin-top:14px; font-weight:800; color:var(--ink); font-size:1rem; }
+html:not(.js) .try, html:not(.js) [data-water-btn]{ display:none; }
+.wcard{ width:min(100%, 440px); border-radius:32px; overflow:hidden; background:linear-gradient(#fbf0dd, #f5e4c8); box-shadow:var(--frame-shadow); }
+.wstage{ position:relative; height:clamp(300px, 92vw, 380px); overflow:hidden; }
+.wstage .sky{ position:absolute; inset:0 0 auto; width:100%; height:auto; aspect-ratio:4/3; -webkit-mask-image:linear-gradient(#000 55%, transparent 92%); mask-image:linear-gradient(#000 55%, transparent 92%); }
+.wstage .ground{ position:absolute; inset:auto 0 0; width:100%; height:34%; }
+.wstage .pot{ position:absolute; left:8%; bottom:6%; width:56%; aspect-ratio:2/3; }
+.wplant{ position:absolute; inset:0; width:100%; height:100%; opacity:0; transform:scale(.88); transform-origin:50% 96%; transition:opacity 220ms var(--ease-out), transform 560ms var(--spring); }
+.wplant.on{ opacity:1; transform:none; }
+.mound{ position:absolute; left:18%; right:18%; bottom:0; width:64%; height:auto; transition:opacity 240ms var(--ease-out); }
+.wstage .seed-host{ right:7%; bottom:8%; width:32%; z-index:3; }
+.drops{ position:absolute; inset:0; pointer-events:none; }
+.drops svg{ position:absolute; width:22px; height:auto; margin-left:-11px; opacity:0; }
+.wchip{ position:absolute; top:16px; right:16px; z-index:4; display:inline-flex; align-items:center; min-height:34px; padding:0 16px; border-radius:999px; background:var(--stage); color:var(--on-stage); font-weight:800; font-size:.9375rem; transition:opacity 200ms var(--ease-out), transform 300ms var(--spring); }
+.wchip[data-empty]{ opacity:0; transform:scale(.9); }
+.wfoot{ display:flex; align-items:center; justify-content:space-between; gap:12px; padding:16px 18px 18px; background:rgb(253 249 243 / .7); box-shadow:0 1px 0 rgb(214 198 176 / .6) inset; }
+.streak{ display:flex; align-items:baseline; gap:8px; color:var(--ink); }
+.streak b{ display:inline-block; min-width:1.1ch; font-size:2.25rem; font-weight:900; line-height:1; }
+.streak span{ font-weight:800; font-size:1rem; }
+@media (min-width:1024px){
+  .water-grid{ grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); align-items:center; justify-items:stretch; text-align:start; gap:64px; }
+  .wcard{ justify-self:center; }
+}
+
+/* ── 7 · Instagram: a few posts the content agent made for Bazr's page (BZR-176, not yet approved: a draft here too) ── */
+.draft{ display:inline-flex; align-items:center; vertical-align:middle; min-height:26px; margin-inline-start:8px; padding:0 10px; border-radius:999px; background:var(--accent-soft); color:var(--accent-ink); font-size:.8125rem; font-weight:800; }
+.ig{ display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); align-items:start; gap:26px 12px; margin-top:36px; padding-bottom:36px; }
+.ig li:nth-child(even){ margin-top:36px; }
+.ig figure{ text-align:center; }
+.ig-img{ position:relative; aspect-ratio:4/5; border-radius:20px; overflow:hidden; background:#e8e1d3; box-shadow:var(--frame-shadow); isolation:isolate; }
+.ig-img img{ width:100%; height:100%; object-fit:cover; transition:transform 600ms var(--ease-out); }
+.ig-img::after{ content:""; position:absolute; inset:0; border-radius:inherit; box-shadow:inset 0 0 0 1px rgb(255 255 255 / .4); pointer-events:none; }
+.ig-many{ position:absolute; z-index:2; top:10px; left:10px; width:28px; height:28px; display:grid; place-items:center; border-radius:50%; background:rgb(23 62 50 / .62); color:#fbf6ec; }
+.ig-many svg{ width:15px; height:15px; }
+.ig figcaption{ margin-top:14px; padding-inline:4px; font-size:clamp(.9375rem, 2.4vw, 1.0625rem); font-weight:800; line-height:1.75; color:var(--ink); text-wrap:balance; }
+@media (min-width:700px){
+  .ig{ grid-template-columns:repeat(3, minmax(0, 300px)); justify-content:center; gap:36px 22px; padding-bottom:56px; margin-top:44px; }
+  .ig li:nth-child(even){ margin-top:0; }
+  .ig li:nth-child(3n+2){ margin-top:56px; }
+  .ig-img{ border-radius:26px; }
+}
+@media (hover:hover) and (pointer:fine){ .ig figure:hover .ig-img img{ transform:scale(1.03); } }
+
+/* ── 8 · عضویت بذر: the section is here, its prices wait to be announced (ADR-0006) ── */
+.price{ width:min(100%, 520px); margin:36px auto 0; padding:10px 22px 24px; border-radius:32px; background:var(--card); box-shadow:var(--frame-shadow); text-align:start; }
+.plans li{ display:flex; align-items:center; gap:12px; min-height:72px; padding-block:14px; border-bottom:1px solid var(--line); }
+.plans .pn{ font-weight:800; color:var(--ink-3); }
+.plans .ph{ flex:1; height:12px; max-width:120px; margin-inline-start:auto; border-radius:6px; background:linear-gradient(90deg, var(--stone), var(--line)); }
+.soon{ display:inline-flex; align-items:center; min-height:32px; padding:0 14px; border-radius:999px; background:var(--accent-soft); color:var(--accent-ink); font-weight:800; font-size:.875rem; white-space:nowrap; }
+.price .btn{ margin-top:22px; }
+.fine{ margin-top:14px; font-size:.875rem; line-height:1.8; color:var(--ink-3); text-align:center; }
+
+/* ── 9 · Install ── */
+.inst-grid{ display:grid; gap:16px; margin-top:36px; }
+@media (min-width:760px){ .inst-grid{ grid-template-columns:repeat(2, minmax(0, 1fr)); gap:24px; max-width:960px; margin-inline:auto; } }
+.inst{ display:flex; flex-direction:column; align-items:flex-start; gap:10px; padding:26px 24px 26px; border-radius:32px; background:var(--card); box-shadow:var(--shadow); }
+.inst-ic{ width:56px; height:56px; display:grid; place-items:center; border-radius:50%; background:var(--accent-soft); color:var(--accent-ink); }
+.inst-ic svg{ width:28px; height:28px; }
+.inst h3{ font-size:1.5rem; font-weight:900; margin-top:4px; }
+.inst p{ color:var(--ink-2); }
+.inst ul{ display:grid; gap:8px; margin-top:2px; }
+.inst li{ position:relative; padding-inline-start:22px; font-size:.9375rem; line-height:1.85; color:var(--ink-2); }
+.inst li::before{ content:""; position:absolute; inset-inline-start:4px; top:.72em; width:8px; height:8px; border-radius:50%; background:var(--leaf); }
+.inst .btn,.inst .soon{ margin-top:auto; }
+.inst .btn{ margin-top:12px; }
+.inst .push{ margin-top:auto; padding-top:12px; }
+
+/* ── 10 · Questions ── */
+.qa{ max-width:760px; margin:32px auto 0; display:grid; gap:12px; }
+.qa details{ border-radius:24px; background:var(--card); box-shadow:var(--shadow); }
+.qa summary{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:64px; padding:14px 22px; list-style:none; cursor:pointer; font-weight:800; font-size:1.0625rem; color:var(--ink); border-radius:24px; transition:color 140ms ease; }
+.qa summary::-webkit-details-marker{ display:none; }
+.qa summary svg{ width:22px; height:22px; flex:none; color:var(--primary); transition:transform 260ms var(--ease-out); }
+.qa details[open] summary svg{ transform:rotate(45deg); }
+.qa .ans{ padding:0 22px 20px; color:var(--ink-2); }
+
+/* ── 11 · The last call: the seed peeks over the card ── */
+.final{ padding-bottom:var(--sec); }
+.fcard{ position:relative; max-width:880px; margin:calc(var(--sec) + 80px) auto 0; padding:clamp(44px, 8vw, 72px) clamp(22px, 6vw, 64px) clamp(36px, 6vw, 56px); border-radius:40px; background:var(--card); box-shadow:var(--frame-shadow); text-align:center; }
+.fcard .peek{ position:absolute; z-index:0; left:50%; top:0; width:180px; height:160px; margin-left:-90px; transform:translateY(-100%); overflow:hidden; pointer-events:none; }
+.fcard .peek .seed-host{ position:absolute; left:24px; right:24px; top:36px; width:132px; pointer-events:auto; }
+.fcard::before{ content:""; position:absolute; inset:0; z-index:1; border-radius:inherit; background:var(--card); }
+.fcard > :not(.peek){ position:relative; z-index:2; }
+.fcard .h2{ font-size:clamp(2rem, 7vw, 3.5rem); }
+.fcard .btn{ margin-top:28px; }
+.motto{ margin-top:26px; color:var(--ink-3); font-size:1rem; line-height:1.9; }
+.motto .term{ display:block; color:var(--ink); font-weight:700; }
+
+/* ── Footer ── */
+.foot{ padding:48px 0 calc(36px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); }
+.foot-grid{ display:grid; gap:20px; }
+.foot-brand{ display:flex; align-items:center; gap:12px; }
+.foot-brand img{ width:48px; height:50px; }
+.foot-brand b{ display:block; font-size:1.25rem; font-weight:900; color:var(--ink); line-height:1.4; }
+.foot-brand span{ font-size:.9375rem; color:var(--ink-3); }
+.foot nav{ display:flex; flex-wrap:wrap; gap:4px 8px; margin-inline-start:-12px; }
+.foot nav a{ display:inline-flex; align-items:center; min-height:44px; padding:0 12px; border-radius:999px; text-decoration:none; font-weight:700; color:var(--ink-2); transition:color 140ms ease; }
+.legal{ font-size:.875rem; line-height:1.9; color:var(--ink-3); }
+@media (min-width:900px){ .foot-grid{ grid-template-columns:1fr auto; align-items:center; } .foot .legal{ grid-column:1 / -1; } }
+
+/* ── Things that appear as they come into view (only when the script runs and motion is on) ── */
+.anim .ready .rv{ opacity:0; transform:translateY(22px); transition:opacity 700ms var(--ease-out), transform 700ms var(--ease-out); transition-delay:var(--d, 0ms); }
+.anim .ready .rv.in{ opacity:1; transform:none; }
+
+/* on a 1× desktop screen the 720 px plant pictures can stand half as tall again and still not be blown up */
+@media (min-width:1024px) and (max-resolution:1.4dppx){
+  .hero-art{ max-width:520px; height:min(367px, calc(100svh - 300px)); }
+  .hero-art .plant,.grow-art .plant{ max-height:540px; }
+  .steps-art{ width:420px; }
+  .ttm li{ left:50%; min-height:38px; }
+  .ttm .term{ font-size:.9375rem; }
+  .live .grow-art{ max-width:520px; height:min(367px, calc(100svh - 280px)); }
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{ animation-duration:1ms !important; animation-iteration-count:1 !important; transition-duration:1ms !important; transition-delay:0ms !important; }
+}
+</style>
+<script src="../assets/looks/story/characters.js" defer></script>
+<script src="../assets/looks/story/story.js" defer></script>
 <!-- The faces chosen in the panel, «لندینگ» (BZR-221): the app writes this sheet (bazr-app src/lib/site-fonts.ts); where it
      cannot be had, the page keeps its own Vazirmatn. ?font= or ?headings= in the address show that face on this page
      only, for the panel's preview. -->
@@ -61,396 +471,379 @@
 </head>
 <body>
 <a class="skip" href="#main">رفتن به متن اصلی</a>
-<canvas class="bgfig" id="bgfig" aria-hidden="true"></canvas>
 
-<header class="top" id="top-bar">
-  <div class="wrap top-in">
-    <a class="mark" href="#top" aria-label="بالای صفحه"><img src="../assets/looks/brand/sprout-80.webp" width="26" height="26" alt=""></a>
-    <nav aria-label="بخش‌های صفحه">
-      <a href="#body" data-w="body">بدن</a><a href="#mind" data-w="mind">ذهن</a><a href="#soul" data-w="soul">روح</a><i aria-hidden="true"></i><a href="#path">مسیر</a><a href="#method">متد</a><a href="#inside">داخل بذر</a><a href="#membership">عضویت بذر</a><a href="#faq">سؤال‌ها</a>
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top"><img src="../assets/looks/story/logo-96.webp" width="40" height="42" alt="">بذر</a>
+    <nav class="bar-links" aria-label="بخش‌های صفحه">
+      <a href="#grow">مراحل رشد</a>
+      <a href="#what">بذر چیست؟</a>
+      <a href="#method">متد بذر</a>
+      <a href="#inside">داخل بذر</a>
+      <a href="#membership">عضویت بذر</a>
+      <a href="#faq">سؤال‌ها</a>
     </nav>
-    <div class="top-end">
-      <div class="theme-pick">
-        <button type="button" class="tp-btn" id="tp-btn" aria-pressed="false" aria-label="شب"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg></button>
-      </div>
-      <a class="btn btn-go btn-sm" href="https://app.bazrlife.ir/login">شروع</a>
-    </div>
+    <a class="btn btn-sm" href="https://app.bazrlife.ir/login">شروع</a>
   </div>
-  <div class="prog" aria-hidden="true"><div class="prog-clip"><svg class="prog-wire" viewBox="0 0 1200 8" preserveAspectRatio="none" focusable="false"><path d="M0 4 C25 0 25 8 50 4 C75 0 75 8 100 4 C125 0 125 8 150 4 C175 0 175 8 200 4 C225 0 225 8 250 4 C275 0 275 8 300 4 C325 0 325 8 350 4 C375 0 375 8 400 4 C425 0 425 8 450 4 C475 0 475 8 500 4 C525 0 525 8 550 4 C575 0 575 8 600 4 C625 0 625 8 650 4 C675 0 675 8 700 4 C725 0 725 8 750 4 C775 0 775 8 800 4 C825 0 825 8 850 4 C875 0 875 8 900 4 C925 0 925 8 950 4 C975 0 975 8 1000 4 C1025 0 1025 8 1050 4 C1075 0 1075 8 1100 4 C1125 0 1125 8 1150 4 C1175 0 1175 8 1200 4"/></svg></div></div>
 </header>
 
-<nav class="rail" aria-label="بخش‌های اصلی صفحه">
-  <a href="#top" data-k="top"><i></i><span>بذر</span></a>
-  <a href="#body" data-k="body" data-w="body"><i></i><span>بدن</span></a>
-  <a href="#mind" data-k="mind" data-w="mind"><i></i><span>ذهن</span></a>
-  <a href="#soul" data-k="soul" data-w="soul"><i></i><span>روح</span></a>
-  <a href="#together" data-k="together"><i></i><span>با هم</span></a>
-  <a href="#start" data-k="start"><i></i><span>انتخاب</span></a>
-</nav>
-
 <main id="main">
-<!-- ════ The model: ب ذ ر = بدن، ذهن، روح (Owner's note + «هایلایت مسیر بذر»). The figure starts as a tangle. ════ -->
-<section class="snap" id="top" data-k="top">
-  <div class="st"><div class="wrap grid">
-    <header class="st-text">
-      <p class="eyebrow lift" style="--d:0ms"><svg class="thread-mark" viewBox="0 0 34 12" aria-hidden="true"><path d="M1 8c5 0 6-6 10-6s3 8 7 8 4-8 8-8 4 5 7 5"/></svg><span class="latin" dir="ltr">Body · Mind · Soul</span></p>
-      <h1 class="display"><span class="line"><span style="--d:80ms">بذر یعنی</span></span><span class="line"><span style="--d:200ms">بدن، ذهن، روح.</span></span></h1>
-      <p class="lead lift" style="--d:420ms">بذر برای کم کردن فاصله‌ی میان دانستن و زندگی کردن آنچه می‌دانیم به وجود آمده است.</p>
-      <div class="cta lift" style="--d:540ms">
-        <a class="btn btn-go" href="https://app.bazrlife.ir/login">شروع</a>
-        <a class="btn btn-line" href="#body">سه دنیای بذر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></a>
+
+<!-- ── 1 · Hero. Headline: the Owner's own line under «باغ بذر» in her painted mockup (originals/5); the line under it:
+     today's hero (brand book 1.1, Purpose). ── -->
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow grey rise" style="--i:0">مسیری برای آگاهی، حضور و تغییر</p>
+      <h1 id="hero-h" class="display rise" style="--i:1">هر قدم کوچک،<br>رشد بزرگ‌تری می‌سازد.</h1>
+      <p class="lead rise" style="--i:2">بذر برای کم کردن فاصله‌ی میان دانستن و زندگی کردن آنچه می‌دانیم به وجود آمده است.</p>
+      <div class="cta-row rise" style="--i:3">
+        <a class="btn btn-lg" href="https://app.bazrlife.ir/login">شروع</a>
+        <a class="more" href="#membership">عضویت بذر<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
-      <p class="hint lift" style="--d:700ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>پایین بیایید تا هر دنیا باز شود.</p>
-    </header>
-    <div class="fz" aria-hidden="true"><svg class="fig-css" viewBox="0 0 400 500" aria-hidden="true"><path class="sk" d="M97 266L155 279L229 272L291 248L319 216L299 189L233 178L150 191L91 222L86 256L130 276L202 277L271 258L314 228M106 127L145 155L202 189L253 213L275 218L255 199L199 163L135 130L101 118L112 132L158 163L215 196L261 217L274 216M147 320L197 339L244 346L272 337L269 314L233 285L176 263L125 259L102 272L113 296L151 322L201 340L247 346L273 335M210 106L173 108L146 112L141 116L159 119L190 119L222 116L242 112L239 108L214 106L177 107L148 111L141 116L156 119M133 263L119 299L159 308L225 288L283 250L303 214L270 200L199 219L135 261L119 299L158 309L224 289L282 251L303 215M221 349L252 333L260 334L239 355L198 385L162 406L149 408L165 390L200 363L237 340L259 331L254 341L222 368L179 397M154 333L199 351L241 351L260 330L246 298L204 270L154 261L123 276L125 305L157 335L203 352L244 350L260 328L243 295M161 131L207 128L251 105L262 79L233 66L180 77L145 106L153 128L195 130L242 112L263 84L243 67L192 72L150 99M157 90L195 110L239 112L270 97L276 70L252 43L207 28L163 33L142 57L153 86L188 107L232 113L267 101L277 75M131 362L123 337L157 352L211 394L254 439L262 463L225 447L164 398L124 351L130 338L173 363L226 408L261 450L255 463M149 201L211 196L261 216L272 249L233 276L167 279L117 255L117 220L163 197L226 199L268 223L267 257L218 280L151 276M144 173L119 176L139 192L190 211L244 224L274 225L263 211L212 190L151 174L119 174L133 189L181 208L236 223L272 225M257 62L258 62L240 65L207 69L170 74L141 78L130 79L138 78L163 75L197 70L230 66L253 63L260 62L248 64M239 325L192 344L150 367L127 387L130 396L157 393L198 380L242 360L276 339L293 323L287 315L258 319L213 334L167 357M305 151L259 111L183 93L123 110L112 149L150 188L214 209L276 205L309 175L291 132L226 99L152 97L112 126L124 167M254 239L284 278L273 297L222 286L152 247L96 198L84 164L119 160L180 186L241 227L280 269L280 295L238 292L170 259"/><path d="M165 468L132 473L159 466L184 458L177 453L160 452L158 448L173 442L177 434L161 429L153 430L164 430L181 429L178 426L157 422L156 416L179 407L187 401L165 402L156 397L179 394L187 391L163 386L154 389L171 385L189 377L182 375L160 370L159 359L189 359L183 366L154 363L163 353L185 351L190 350L174 344L157 342L163 345L186 339L190 327L165 321L155 325L178 323L198 317L182 311L154 307L164 305L194 304L195 299L165 293L158 293L201 292L216 286L159 281L172 276L233 279L236 281L180 273L162 260L204 264L242 268L226 266L176 264L164 253L205 239L240 238L222 232L176 223L163 228L198 229L241 219L237 219L186 230L148 231L178 214L276 229L318 203L176 162L108 201L224 215L258 196L195 185L163 192L223 183L259 190L190 173L158 166L209 167L208 170L157 190L137 192L151 191L162 186L152 200L137 201L146 202L158 199L150 212L133 216L139 215L152 212L152 221L135 226L129 226L145 225L154 228L138 235L123 235L134 234L150 237L149 245L121 249L117 269L141 261L152 249L134 269L122 275L134 277L146 280L133 282L108 277L125 284L148 285L128 285L117 295L136 293L148 296L140 297L127 290L124 282L133 281L145 280L139 274L126 268L135 259L150 256L144 261L127 255L135 248L150 250L143 251L126 241L137 235L152 231L139 229L126 227L133 224L150 222L154 223L141 221L129 216L132 215L146 213L155 206L149 208L134 206L140 201L156 190L161 194L157 200L149 196L189 164L251 175L250 173L163 203L137 152L255 157L307 206L213 211L134 210L166 183L234 183L263 197L244 187L223 191L230 186L262 170L292 174L255 190L237 178L273 194L284 207L270 206L252 207L249 209L265 215L281 221L265 225L254 228L274 228L281 231L273 237L257 240L251 241L260 245L276 250L277 255L266 258L259 257L272 257L282 264L268 272L258 271L270 268L280 275L271 282L259 286L265 287L278 287L281 287L271 289L262 292L266 293L279 290L283 285L272 281L262 279L269 280L282 276L275 273L257 269L260 265L273 260L281 254L273 247L257 241L255 242L267 239L281 236L281 236L266 234L259 229L275 228L276 227L256 220L257 221L273 219L273 217L249 206L248 207L266 206L279 203L272 201L253 191L246 195L268 201L237 193L158 211L185 198L248 200L233 196L166 198L166 185L231 185L248 188L176 193L156 185L236 167L247 168L186 163L194 143L219 143L221 150L205 149L199 139L213 133L227 142L223 147L195 139L196 128L231 112L240 111L216 131L192 125L200 95L231 91L239 118L209 118L200 85L224 83L240 106L231 129L203 133L191 113L219 93L245 123L214 144L190 128L225 112L243 124L205 134L198 103L240 100L242 127L204 125L199 117L217 128L221 139L210 142L198 140L202 139L215 142L223 148L203 153L171 160L212 163L265 186L211 164L154 187L197 172L246 192L211 191L158 196L190 187L242 195L218 197L160 206L194 202L247 208L201 214L153 219L206 214L246 214L188 227L154 238L215 225L240 229L177 234L167 236L227 246L229 252L169 250L180 253L233 270L227 276L177 275L158 275L200 268L239 270L205 288L180 286L212 286L238 293L225 294L199 296L210 301L239 296L235 294L207 308L205 313L231 310L244 317L222 325L206 328L223 329L242 332L231 338L210 343L214 346L235 347L237 347L218 351L199 359L208 359L245 360L259 369L230 376L205 378L214 379L236 378L248 378L240 386L219 392L210 391L225 388L245 394L237 403L217 404L219 401L237 405L247 417L235 425L220 426L225 426L243 432L245 436L226 437L219 436L231 439L245 444L244 452L231 458L222 459L227 457L239 460L243 465L233 465L220 461L231 457L247 450L239 447L224 447L232 441L248 437L239 437L220 429L228 424L248 426L239 420L217 417L224 419L240 415L245 408L231 400L214 398L216 399L254 395L244 397L179 386L203 369L250 373L260 378L236 374L215 372L213 371L237 365L241 361L219 361L211 356L229 351L243 348L228 345L204 345L207 342L236 331L261 329L239 343L188 340L194 319L235 310L242 304L219 304L202 308L214 304L239 304L238 308L209 299L200 289L239 294L227 297L158 286L172 275L227 278L240 273L195 269L164 275L200 269L243 262L212 259L161 246L183 241L234 250L233 243L181 228L160 232L196 236L238 234L230 228L182 212L167 199L218 210L245 218L192 207L158 198L211 200L251 206L195 185L152 197L200 191L252 201L228 189L169 185L172 163L228 166L232 163L201 154L193 148L205 144L220 143L221 147L209 147L199 141L204 129L226 126L232 144L207 148L190 119L212 103L242 110L230 122"/></svg></div>
-  </div></div>
+    </div>
+    <div class="hero-art" role="img" aria-label="بذر، کنار گیاهی که گل داده است">
+      <span class="glow" aria-hidden="true"></span>
+      <img class="plant" src="../assets/looks/story/plant-5.webp" width="480" height="720" alt="" fetchpriority="high" decoding="async">
+      <div class="seed-host" aria-hidden="true" data-seed='{"size":150,"mood":"happy","enter":"happy"}' data-tap></div>
+    </div>
+  </div>
+  <p class="hint rise" style="--i:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v13M6.5 12.5 12 18l5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>پایین بیایید تا رشد بذر را ببینید.</p>
 </section>
 
-<section class="snap world" id="body" data-w="body" data-k="body" aria-labelledby="h-body">
-  <svg class="drift d2" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M40 120C40 40 200 20 230 90S120 210 70 160 150 30 260 60"/></svg>
-  <div class="st"><div class="wrap grid">
-    <div class="st-text">
-      <p class="ch-no" data-in="rise" style="--a:0.12;--b:0.5"><span class="num" aria-hidden="true">۱</span><span>شناخت وضعیت فعلی</span><span class="latin" dir="ltr">Body</span></p>
-      <h2 class="ch-word" id="h-body" data-in="rise" style="--a:0.18;--b:0.62;--dy:84px"><span>ب</span>دن</h2>
-      <p class="lead" data-in="rise" style="--a:0.3;--b:0.74">مسیر بذر از بدن شروع می‌شه. از جایی که هر روز باهاش زندگی می‌کنید: خوابتون، تغذیه‌تون، حرکتتون، انرژیتون و عادت‌های روزمره‌تون.</p>
-      <p data-in="rise" style="--a:0.38;--b:0.82">اول باید ببینیم بدنتون الان کجای مسیر ایستاده.</p>
-      <p class="echo" data-in="rise" style="--a:0.46;--b:0.9">گاهی تغییر از خواب و حرکت شروع می‌شه.</p>
-    </div>
-    <div class="fz" aria-hidden="true"></div>
-  </div></div>
-</section>
-
-<section class="snap world" id="mind" data-w="mind" data-k="mind" aria-labelledby="h-mind">
-  <svg class="drift d2" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M30 80C90 0 250 40 220 120S60 200 50 130 180 60 270 110"/></svg>
-  <div class="st"><div class="wrap grid">
-    <div class="st-text">
-      <p class="ch-no" data-in="focus" style="--a:0.12;--b:0.5"><span class="num" aria-hidden="true">۲</span><span>شناخت الگوها و رفتارها</span><span class="latin" dir="ltr">Mind</span></p>
-      <h2 class="ch-word" id="h-mind" data-in="focus" style="--a:0.16;--b:0.66;--ds:.3"><span>ذ</span>هن</h2>
-      <p class="lead" data-in="focus" style="--a:0.3;--b:0.76">بعد می‌ریم سراغ ذهن. الگوهایی که تکرار می‌کنید. نیازهایی که پشت رفتارهاتون هستن.</p>
-      <p data-in="focus" style="--a:0.38;--b:0.84">باورها، تصمیم‌ها و عادت‌هایی که شاید سال‌هاست بدون اینکه متوجه باشید، دارن مسیرتون رو شکل می‌دن.</p>
-      <p class="echo" data-in="focus" style="--a:0.46;--b:0.92">گاهی از شناخت یک الگوی قدیمی.</p>
-    </div>
-    <div class="fz" aria-hidden="true"></div>
-  </div></div>
-</section>
-
-<section class="snap world" id="soul" data-w="soul" data-k="soul" aria-labelledby="h-soul">
-  <svg class="drift d2" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M50 150C20 70 140 10 220 50S250 190 150 180 40 90 120 40"/></svg>
-  <div class="st"><div class="wrap grid">
-    <div class="st-text">
-      <p class="ch-no" data-in="fall" style="--a:0.2;--b:0.62"><span class="num" aria-hidden="true">۳</span><span>شناخت معنا و ارزش‌ها</span><span class="latin" dir="ltr">Soul</span></p>
-      <h2 class="ch-word" id="h-soul" data-in="fall" style="--a:0.26;--b:0.74"><span>ر</span>وح</h2>
-      <p class="lead" data-in="fall" style="--a:0.38;--b:0.86">و بعد می‌رسیم به روح. به چیزی که برای شما معنا داره. ارزش‌هاتون. رابطه‌تون با خودتون و زندگی.</p>
-      <p data-in="fall" style="--a:0.48;--b:0.94">و اینکه واقعاً می‌خواید چه جور آدمی باشید و چه جور زندگی‌ای بسازید.</p>
-      <p class="echo" data-in="fall" style="--a:0.56;--b:1">و گاهی از این سؤال ساده:<strong>«من واقعاً چی می‌خوام؟»</strong></p>
-    </div>
-    <div class="fz" aria-hidden="true"></div>
-  </div></div>
-</section>
-
-<section class="snap" id="together" data-k="together" aria-labelledby="h-together">
-  <div class="st"><div class="wrap grid">
-    <div class="st-text">
-      <p class="kick" data-in="rise" style="--a:.1;--b:.5"><span class="latin" dir="ltr">Body · Mind · Soul</span></p>
-      <h2 class="h2" id="h-together"><span class="w" data-in="word" style="--a:0.12;--b:0.48">در</span> <span class="w" data-in="word" style="--a:0.16;--b:0.52">بذر،</span> <span class="w" data-in="word" style="--a:0.21;--b:0.57">بدن،</span> <span class="w" data-in="word" style="--a:0.26;--b:0.61">ذهن</span> <span class="w" data-in="word" style="--a:0.30;--b:0.66">و</span> <span class="w" data-in="word" style="--a:0.34;--b:0.70">روح</span> <span class="w" data-in="word" style="--a:0.39;--b:0.75">سه</span> <span class="w" data-in="word" style="--a:0.43;--b:0.79">مسیر</span> <span class="w" data-in="word" style="--a:0.48;--b:0.84">جدا</span> <span class="w" data-in="word" style="--a:0.52;--b:0.88">از</span> <span class="w" data-in="word" style="--a:0.57;--b:0.93">هم</span> <span class="w" data-in="word" style="--a:0.61;--b:0.97">نیستن.</span><span class="soft"><span class="w" data-in="word" style="--a:0.50;--b:0.86">روی</span> <span class="w" data-in="word" style="--a:0.55;--b:0.91">هم</span> <span class="w" data-in="word" style="--a:0.60;--b:0.96">اثر</span> <span class="w" data-in="word" style="--a:0.65;--b:1.00">می‌ذارن.</span></span></h2>
-      <ol class="flow">
-        <li data-w="body" data-in="slide" style="--a:.34;--b:.62"><span class="node" aria-hidden="true">ب</span><div><b>بدن</b><span>شناخت وضعیت فعلی</span></div></li>
-        <li data-w="mind" data-in="slide" style="--a:.42;--b:.7"><span class="node" aria-hidden="true">ذ</span><div><b>ذهن</b><span>شناخت الگوها و رفتارها</span></div></li>
-        <li data-w="soul" data-in="slide" style="--a:.5;--b:.78"><span class="node" aria-hidden="true">ر</span><div><b>روح</b><span>شناخت معنا و ارزش‌ها</span></div></li>
-        <li data-w="change" data-in="slide" style="--a:.58;--b:.86"><span class="node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5V11"/><path d="M12 14c-.8-4-4.4-5.6-8-4.6 1 3.7 4.4 5.2 8 4.6z"/><path d="M12 11.5c.8-4 4.4-5.6 8-4.6-1 3.7-4.4 5.2-8 4.6z"/></svg></span><div><b>تغییر</b><span>انتخاب چند قدم واقعی و قابل ادامه</span></div></li>
-      </ol>
-      <p class="close" data-in="rise" style="--a:.66;--b:1;--dy:24px">قرار نیست همه‌چیز رو یک‌باره تغییر بدید. اول خودتون رو می‌شناسید. بعد چیزی رو انتخاب می‌کنید که واقعاً برای شما مهمه. و از همون‌جا، قدم‌به‌قدم مسیرتون رو می‌سازید.</p>
-    </div>
-    <div class="fz" aria-hidden="true"></div>
-  </div></div>
-  <div class="seedrun" aria-hidden="true"></div>
-</section>
-
-<!-- ════ v8 (BZR-220): into the seed. Once it is in the ground the camera closes in on it and the page darkens into the
-     night of «باغ زنده»; these four cards come one at a time, on the app's night glass, while its painted plant grows
-     ریشه → گل beside them (thread.js draws the dark and the plant on two fixed layers); then the light comes back. The
-     app's look and its illustration, not its screens (ADR-0006). The words are this page's own, moved up from after the
-     method. ════ -->
-<section class="dive" id="inside" aria-labelledby="h-inside">
-  <div class="dv-pin">
-    <div class="dv-spot" aria-hidden="true">
-      <img class="sc" src="../assets/looks/thread/scene-9-640.webp" srcset="../assets/looks/thread/scene-9-640.webp 640w, ../assets/looks/thread/scene-9.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-10-640.webp" srcset="../assets/looks/thread/scene-10-640.webp 640w, ../assets/looks/thread/scene-10.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-11-640.webp" srcset="../assets/looks/thread/scene-11-640.webp 640w, ../assets/looks/thread/scene-11.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-12-640.webp" srcset="../assets/looks/thread/scene-12-640.webp 640w, ../assets/looks/thread/scene-12.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-13-640.webp" srcset="../assets/looks/thread/scene-13-640.webp 640w, ../assets/looks/thread/scene-13.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-14-640.webp" srcset="../assets/looks/thread/scene-14-640.webp 640w, ../assets/looks/thread/scene-14.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-15-640.webp" srcset="../assets/looks/thread/scene-15-640.webp 640w, ../assets/looks/thread/scene-15.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-16-640.webp" srcset="../assets/looks/thread/scene-16-640.webp 640w, ../assets/looks/thread/scene-16.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-      <img class="sc" src="../assets/looks/thread/scene-18-640.webp" srcset="../assets/looks/thread/scene-18-640.webp 640w, ../assets/looks/thread/scene-18.webp 928w" sizes="(min-width:1024px) 46vw, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async">
-    </div>
-    <div class="dv-tale" id="tale">
-      <figure class="tl" data-i="0">
-        <img src="../assets/looks/thread/tale-1-640.webp" srcset="../assets/looks/thread/tale-1-640.webp 640w, ../assets/looks/thread/tale-1.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="بذر تنها در خاک تاریک، با یک چشم نیمه‌باز" width="1000" height="1250" loading="eager" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">بذر</span><span class="tl-line">خب… کاشته شدم. حالا چی؟</span></figcaption>
-      </figure>
-      <figure class="tl" data-i="1">
-        <img src="../assets/looks/thread/tale-2-640.webp" srcset="../assets/looks/thread/tale-2-640.webp 640w, ../assets/looks/thread/tale-2.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="بذر با اخم به ترکی در خاک کنارش نگاه می‌کند" width="1000" height="1250" loading="eager" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">بذر</span><span class="tl-line">این صدای چی بود؟</span></figcaption>
-      </figure>
-      <figure class="tl" data-i="2">
-        <img src="../assets/looks/thread/tale-3-640.webp" srcset="../assets/looks/thread/tale-3-640.webp 640w, ../assets/looks/thread/tale-3.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="کرم خاکی از خاک بیرون می‌آید و بذر و کرم هر دو از ترس فریاد می‌زنند" width="1000" height="1250" loading="lazy" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">بذر و کرم خاکی</span><span class="tl-line">واااای!</span></figcaption>
-      </figure>
-      <figure class="tl" data-i="3">
-        <img src="../assets/looks/thread/tale-4-640.webp" srcset="../assets/looks/thread/tale-4-640.webp 640w, ../assets/looks/thread/tale-4.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="کرم خاکی با اخم به بذر نگاه می‌کند" width="1000" height="1250" loading="lazy" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">کرم خاکی</span><span class="tl-line">شما دیگه کی هستید؟!</span></figcaption>
-      </figure>
-      <figure class="tl" data-i="4">
-        <img src="../assets/looks/thread/tale-5-640.webp" srcset="../assets/looks/thread/tale-5-640.webp 640w, ../assets/looks/thread/tale-5.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="کرم خاکی غر می‌زند و بذر با تعجب گوش می‌دهد" width="1000" height="1250" loading="lazy" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">کرم خاکی</span><span class="tl-line">هر کی اینجا کاشته می‌شه، دو روز بعد جا می‌زنه.</span></figcaption>
-      </figure>
-      <figure class="tl" data-i="5">
-        <img src="../assets/looks/thread/tale-6-640.webp" srcset="../assets/looks/thread/tale-6-640.webp 640w, ../assets/looks/thread/tale-6.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="بذر لبخند می‌زند و حرف می‌زند و کرم خاکی تعجب می‌کند" width="1000" height="1250" loading="lazy" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">بذر</span><span class="tl-line">من این بار می‌خوام بمونم. قدم‌به‌قدم.</span></figcaption>
-      </figure>
-      <figure class="tl" data-i="6">
-        <img src="../assets/looks/thread/tale-7-640.webp" srcset="../assets/looks/thread/tale-7-640.webp 640w, ../assets/looks/thread/tale-7.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="کرم خاکی با لبخند به بذر نزدیک می‌شود" width="1000" height="1250" loading="lazy" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">کرم خاکی</span><span class="tl-line">قدم‌به‌قدم؟ پس خاک دورتون رو براتون نرم می‌کنم.</span></figcaption>
-      </figure>
-      <figure class="tl" data-i="7">
-        <img src="../assets/looks/thread/tale-8-640.webp" srcset="../assets/looks/thread/tale-8-640.webp 640w, ../assets/looks/thread/tale-8.webp 1000w" sizes="(min-width:1024px) 46vw, 100vw" alt="کرم خاکی دور بذر حلقه زده و بغلش کرده است" width="1000" height="1250" loading="lazy" decoding="async">
-        <figcaption class="tl-say"><span class="tl-who">کرم خاکی</span><span class="tl-line">تنها نیستید. از همین‌جا شروع می‌کنیم.</span></figcaption>
-      </figure>
-    </div>
-    <div class="dv-deck">
-      <div class="dv-step dv-card" data-s="0">
-        <div class="dv-pics" aria-hidden="true"><img class="" src="../assets/looks/thread/scene-9-640.webp" srcset="../assets/looks/thread/scene-9-640.webp 640w, ../assets/looks/thread/scene-9.webp 928w" sizes="(min-width:700px) 560px, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async"></div>
-        <p class="kick">داخل بذر</p>
-        <h2 class="h2" id="h-inside">بذر فقط یک مجموعه محتوای آموزشی نیست.</h2>
-        <p class="lead">ما در حال ساخت یک تجربه‌ی شخصی‌سازی‌شده برای تغییر سبک زندگی هستیم. داخل اپ، مسیر با شناخت شروع می‌شه.</p>
+<!-- ── 2 · Growth (highlight 4, today's «مراحل رشد»; stage names from the glossary). The days are the Owner's choice for
+     this page (1405/08/11), a story, not a course's length. ── -->
+<section class="grow" id="grow" aria-labelledby="grow-h">
+  <div class="grow-stick">
+    <div class="wrap grow-grid">
+      <div class="grow-text">
+        <p class="eyebrow">مراحل رشد</p>
+        <h2 id="grow-h" class="h2">هر قدمی که در مسیرتان جلو می‌روید، بذر شما هم رشد می‌کند.</h2>
+        <p class="day" aria-hidden="true"><span class="day-l">روز</span><span class="day-n" data-day>۱</span></p>
+        <span class="day-bar" aria-hidden="true"><i data-bar></i></span>
+        <span class="stage-chip" aria-hidden="true" data-stage-name>بذر</span>
       </div>
-      <div class="dv-step dv-card" data-s="1">
-        <div class="dv-pics n3" aria-hidden="true"><img class="" src="../assets/looks/thread/scene-10-640.webp" srcset="../assets/looks/thread/scene-10-640.webp 640w, ../assets/looks/thread/scene-10.webp 928w" sizes="33vw" alt="" width="928" height="1152" loading="lazy" decoding="async"><img class="" src="../assets/looks/thread/scene-11-640.webp" srcset="../assets/looks/thread/scene-11-640.webp 640w, ../assets/looks/thread/scene-11.webp 928w" sizes="33vw" alt="" width="928" height="1152" loading="lazy" decoding="async"><img class="" src="../assets/looks/thread/scene-12-640.webp" srcset="../assets/looks/thread/scene-12-640.webp 640w, ../assets/looks/thread/scene-12.webp 928w" sizes="33vw" alt="" width="928" height="1152" loading="lazy" decoding="async"></div>
-        <ul class="trio">
-      <li class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3.5" y="13.5" width="4" height="6.5" rx="1.6"/><rect x="16.5" y="13.5" width="4" height="6.5" rx="1.6"/></svg>ویس گوش می‌دید.</li>
-      <li class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 8v6M7 11l5 3 5-3M9 21l3-7 3 7"/></svg>تمرین انجام می‌دید.</li>
-      <li class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h4L19.5 9.5a2.1 2.1 0 0 0-3-3L6 17v3z"/><path d="M14.5 8.5l3 3"/></svg>احساسات و موقعیت‌های مهم رو ثبت می‌کنید.</li>
-    </ul>
+      <div class="grow-art grow-live" aria-hidden="true">
+        <img class="plant on" data-plant="0" src="../assets/looks/story/plant-1.webp" width="480" height="720" alt="" decoding="async">
+        <img class="plant" data-plant="1" src="../assets/looks/story/plant-2.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+        <img class="plant" data-plant="2" src="../assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+        <img class="plant" data-plant="3" src="../assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+        <div class="seed-host" data-seed='{"size":130,"mood":"happy"}' data-tap data-grow-seed></div>
+        <div class="worm-host" data-worm></div>
       </div>
-      <div class="dv-step" data-s="2">
-        <div class="dv-pics" aria-hidden="true"><img class="" src="../assets/looks/thread/scene-13-640.webp" srcset="../assets/looks/thread/scene-13-640.webp 640w, ../assets/looks/thread/scene-13.webp 928w" sizes="(min-width:700px) 560px, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async"></div>
-        <div class="note dv-card"><b>الگوها</b><p>و به مرور، بذر از این داده‌ها برای پیدا کردن الگوهای تکرارشونده‌ی شما استفاده می‌کنه.</p></div>
-        <div class="note" hidden data-pending="E3"><p><span class="term" dir="ltr">AI</span> در بذر قرار نیست جای انسان تصمیم بگیره. وظیفه‌ش کمک به تحلیل اطلاعات، پیدا کردن الگوها و شخصی‌تر کردن تجربه‌ی هر کاربره.</p><p class="term" dir="ltr">We illuminate. You decide.</p></div>
-      </div>
-      <div class="dv-step dv-card grow" id="grow" data-s="3">
-        <div class="dv-pics" aria-hidden="true"><img class="" src="../assets/looks/thread/scene-18-640.webp" srcset="../assets/looks/thread/scene-18-640.webp 640w, ../assets/looks/thread/scene-18.webp 928w" sizes="(min-width:700px) 560px, 100vw" alt="" width="928" height="1152" loading="lazy" decoding="async"></div>
-        <div class="head">
-        <p class="kick">مراحل رشد</p>
-        <h2 class="h2">هر قدمی که در مسیرتون جلو می‌رید، بذر شما هم رشد می‌کنه.</h2>
-      </div>
-        <ol class="plants">
-          <li><img class="pt" src="../assets/looks/thread/plant-1.webp" alt="" width="84" height="84" loading="lazy" decoding="async"><span class="no">مرحله‌ی ۱</span><b>بذر</b></li>
-          <li><img class="pt" src="../assets/looks/thread/plant-2.webp" alt="" width="84" height="84" loading="lazy" decoding="async"><span class="no">مرحله‌ی ۲</span><b>ریشه</b></li>
-          <li><img class="pt" src="../assets/looks/thread/plant-3.webp" alt="" width="84" height="84" loading="lazy" decoding="async"><span class="no">مرحله‌ی ۳</span><b>ساقه</b></li>
-          <li><img class="pt" src="../assets/looks/thread/plant-5.webp" alt="" width="84" height="84" loading="lazy" decoding="async"><span class="no">مرحله‌ی ۴</span><b>گل</b></li>
+      <div class="grow-static">
+        <ol class="strip">
+          <li><img src="../assets/looks/story/plant-1.webp" width="480" height="720" alt="" loading="lazy" decoding="async"><b>بذر</b><small>روز ۱</small></li>
+          <li><img src="../assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async"><b>ساقه</b><small>روز ۲۹</small></li>
+          <li><img src="../assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async"><b>گل</b><small>روز ۸۳</small></li>
         </ol>
-        <div class="dv-bar" aria-hidden="true"><i></i></div>
+        <p class="stages-all">بذر، ریشه، ساقه، گل</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ════ The familiar tension (brand book 1.1) and knowing vs doing (highlight 1). The world each line belongs to is marked. ════ -->
-<section class="sec" id="why">
-  <svg class="drift d2" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M30 80C90 0 250 40 220 120S60 200 50 130 180 60 270 110"/></svg>
-  <div class="wrap grid">
-    <div class="why-a">
-      <p class="kick rv">تنش آشنا</p>
-      <h2 class="h2 rv">می‌دونم باید چی کار کنم.<span class="soft">پس چرا انجامش نمی‌دم؟</span></h2>
-      <p class="lead rv">بذر یک پلتفرم <span class="term" dir="ltr">Lifestyle</span> و <span class="term" dir="ltr">Behavior Change</span> هست که کمک می‌کنه الگوهای رفتاری، نیازها، عادت‌ها و سبک زندگی خودتون رو بهتر بشناسید و قدم‌به‌قدم مسیر تغییر مخصوص خودتون رو بسازید.</p>
+<!-- ── 3 · بذر چیست (the «بذر چیست» highlight, today's landing at /old/: its «فاصله‌ی دونستن تا انجام دادن» and
+     «Know · Be · Become»), addressed with «شما» where it speaks to the reader; the lines about all of us stay «ما».
+     Two of its examples are left out, NEEDS-REVIEW: مرجع تغذیه (BZR-180 report). Pictures: three crops of the painting. ── -->
+<section class="sec what" id="what" aria-labelledby="what-h">
+  <div class="wrap what-top">
+    <div class="rv">
+      <p class="eyebrow">بذر چیست؟</p>
+      <h2 id="what-h" class="h2 what-h">همه‌ی ما چیزهایی درباره‌ی خودمان و زندگی می‌دانیم.<span class="soft">ولی صرفِ دانستن، همیشه باعث تغییر نمی‌شود.</span></h2>
+      <p class="lead">چون خیلی وقت‌ها پیش از اینکه بدانیم «چه کاری باید انجام دهیم»، باید بفهمیم چرا الان این‌طور رفتار می‌کنیم.</p>
+      <p class="what-from">و بذر از همین نقطه شروع می‌شود:</p>
     </div>
-    <div class="why-b">
-      <div class="head rv">
-        <p class="kick">فاصله‌ی دونستن تا انجام دادن</p>
-        <h3 class="h3" style="font-size:clamp(1.2rem, 1.05rem + .6vw, 1.5rem)">همه‌ی ما چیزهایی درباره‌ی خودمون و زندگی می‌دونیم.</h3>
-      </div>
-      <div class="ledger rv" role="table" aria-label="دونستن و انجام دادن">
-        <div class="ledger-row ledger-head" role="row"><span role="columnheader"></span><span role="columnheader"></span><span role="columnheader">دونستن</span><span role="columnheader">انجام دادن</span></div>
-        <div class="ledger-row" role="row"><span role="cell" class="tag-w" data-w="body" aria-label="بدن">ب</span><span role="cell">می‌دونیم ورزش برامون خوبه.</span><span role="cell" class="yes" aria-label="بله"></span><span role="cell" class="q">؟</span></div>
-        <div class="ledger-row" role="row"><span role="cell" class="tag-w" data-w="body" aria-label="بدن">ب</span><span role="cell">می‌دونیم باید بهتر غذا بخوریم.</span><span role="cell" class="yes" aria-label="بله"></span><span role="cell" class="q">؟</span></div>
-        <div class="ledger-row" role="row"><span role="cell" class="tag-w" data-w="soul" aria-label="روح">ر</span><span role="cell">می‌دونیم بعضی آدم‌ها، رابطه‌ها یا عادت‌ها دیگه جایی توی زندگی‌ای که می‌خوایم ندارن.</span><span role="cell" class="yes" aria-label="بله"></span><span role="cell" class="q">؟</span></div>
-      </div>
-    </div>
-    <div class="why-c">
-      <p class="punch rv">ولی صرف دونستن، همیشه باعث تغییر نمی‌شه.</p>
-      <p class="rv">چون خیلی وقت‌ها قبل از اینکه بدونیم «چه کاری باید انجام بدیم»، باید بفهمیم چرا الان اینطوری رفتار می‌کنیم.</p>
-      <p class="muted rv">و بذر از همین نقطه شروع می‌شه:</p>
-      <p class="big rv">شناخت<i>.</i></p>
+    <div class="know-word rv">
+      <p class="bigword">شناخت<i>.</i></p>
+      <div class="know-seed" aria-hidden="true"><div class="seed-host" data-seed='{"size":130,"face":"happy","enter":"happy"}' data-tap></div></div>
     </div>
   </div>
-</section>
-
-<!-- ════ Know · Be · Become (highlight 1, slides 4–5) ════ -->
-<section class="sec" id="what">
-  <div class="wrap grid">
-    <div class="head kbb-head">
-      <p class="kick rv"><span class="latin" dir="ltr">Know · Be · Become</span></p>
-      <h2 class="h2 rv">اینجا یک نسخه‌ی یکسان برای همه وجود نداره.</h2>
-      <p class="lead rv">مسیر هر فرد بر اساس شرایط، رفتارها، نیازها و مرحله‌ای که در تغییر قرار داره متفاوت طراحی می‌شه.</p>
+  <div class="wrap kbb">
+    <div class="head center rv">
+      <h3 class="h2">اینجا یک نسخه‌ی یکسان برای همه وجود ندارد.</h3>
+      <p class="lead">مسیر هر کس بر اساس شرایط، رفتارها، نیازها و مرحله‌ای که در تغییر در آن قرار دارد، متفاوت طراحی می‌شود.</p>
     </div>
-    <ol class="kbb">
-      <li class="rv"><span class="latin" dir="ltr">Know</span><b>شناختن</b><p>خودتان و الگوهایتان را بشناسید.</p></li>
-      <li class="rv" style="--d:80ms"><span class="latin" dir="ltr">Be</span><b>حضور داشتن</b><p>آگاهانه‌تر در زندگی‌تان حضور داشته باشید.</p></li>
-      <li class="rv" style="--d:160ms"><span class="latin" dir="ltr">Become</span><b>تغییر کردن</b><p>در مسیر تغییر قدم بردارید.</p></li>
-    </ol>
-    <p class="tagline small"><span class="term" dir="ltr">A place to know, to be, to become.</span></p>
-  </div>
-</section>
-
-<!-- ════ Your path (highlight 2) ════ -->
-<section class="sec" id="path">
-  <div class="wrap grid">
-    <div class="head path-head">
-      <p class="kick rv">مسیر شما</p>
-      <h2 class="h2 rv">تغییر از انتخاب یک هدف شروع نمی‌شه.</h2>
-      <p class="lead rv">برای ما، تغییر از شناخت نقطه‌ای شروع می‌شه که الان در اون ایستادید.</p>
-    </div>
-    <ol class="steps">
-      <li class="rv"><span class="n" aria-hidden="true">۱</span><div><h3 class="h3">دیدن الگوها</h3><p>در مرحله‌ی اول، بذر کمک می‌کنه الگوهای تکرارشونده‌ی خودتون رو ببینید:</p><ul class="qs"><li>چه چیزهایی شما رو جلو می‌برن؟</li><li>چه چیزهایی متوقفتون می‌کنن؟</li><li>چه نیازهایی پشت رفتارهای شما قرار دارن؟</li></ul></div></li>
-      <li class="rv"><span class="n" aria-hidden="true">۲</span><div><h3 class="h3">تصویر واضح‌تر</h3><p>با ویس‌های آموزشی، تمرین‌های کوتاه و ثبت تجربه‌های روزانه، کم‌کم تصویر واضح‌تری از خودتون ساخته می‌شه.</p></div></li>
-      <li class="rv"><span class="n" aria-hidden="true">۳</span><div><h3 class="h3">چند اولویت مشخص</h3><p>بعد از شناخت، قرار نیست ده چیز رو با هم تغییر بدید. از بین مهم‌ترین الگوهای زندگی‌تون، چند اولویت مشخص انتخاب می‌شن و تغییر از همون‌ها شروع می‌شه.</p></div></li>
-      <li class="rv"><span class="n" aria-hidden="true">۴</span><div><h3 class="h3">قدم‌های کوچک</h3><p>قدم‌های کوچک. پیگیری مداوم. اصلاح مسیر بر اساس چیزی که واقعاً در زندگی شما اتفاق می‌افته.</p></div></li>
-    </ol>
-    <div class="path-close rv"><strong>هدف بذر ساختن یک «برنامه‌ی ایده‌آل» نیست.</strong><p>هدف، ساختن مسیریه که با توجه به نیازها، دغدغه‌ها و شرایط زندگی شما طراحی شده؛ تا بتونید تو روزمره‌تون بیاریدش و آروم‌آروم سبک زندگی خودتون رو بسازید.</p></div>
-  </div>
-</section>
-
-<!-- ════ The method (highlight 3). Stage names beside the four sentences were added by an agent (see the README of /old/). ════ -->
-<section class="sec band" id="method">
-  <svg class="drift d2" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M40 120C40 40 200 20 230 90S120 210 70 160 150 30 260 60"/></svg><svg class="drift d3" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M50 150C20 70 140 10 220 50S250 190 150 180 40 90 120 40"/></svg>
-  <div class="wrap grid">
-    <div class="m-text">
-      <p class="kick rv"><span class="latin" dir="ltr">TTM · Stages of Change</span></p>
-      <h2 class="h2 rv">تغییر فقط با انگیزه اتفاق نمی‌افته.</h2>
-      <p class="lead rv">برای اینکه یک تغییر ماندگار بشه، باید بفهمیم هر آدم الان دقیقاً کجای مسیر تغییر ایستاده.</p>
-      <p class="rv">یکی از مدل‌هایی که در بذر ازش استفاده می‌کنیم، مدل علمی <span class="term" dir="ltr">TTM</span> یا «مراحل تغییر»ه. این مدل می‌گه همه‌ی آدم‌ها برای تغییر یک رفتار، در یک مرحله نیستن.</p>
-    </div>
-    <ol class="stages">
-      <li class="stage rv"><svg class="loose" viewBox="0 0 120 64" aria-hidden="true"><path d="M4.0 36.0C5.8 36.2 11.2 37.8 14.8 37.2C18.4 36.6 23.3 32.2 25.6 32.4C28.0 32.6 26.8 36.8 28.9 38.6C31.0 40.4 34.4 42.2 38.1 43.5C41.7 44.8 46.5 45.8 51.0 46.4C55.5 46.9 60.6 47.1 64.9 46.9C69.3 46.7 73.7 46.1 77.2 45.1C80.6 44.2 83.6 42.8 85.6 41.1C87.6 39.5 88.7 37.4 88.9 35.3C89.2 33.2 88.4 30.8 87.1 28.5C85.8 26.2 83.4 23.7 80.9 21.6C78.3 19.5 75.0 17.4 71.7 15.8C68.5 14.3 64.8 13.0 61.5 12.3C58.2 11.6 54.7 11.4 51.9 11.7C49.1 12.1 46.4 13.1 44.5 14.5C42.6 15.8 41.1 17.9 40.5 20.0C39.8 22.2 39.8 24.9 40.5 27.4C41.2 30.0 42.8 32.8 44.7 35.2C46.7 37.6 49.4 40.0 52.2 41.7C54.9 43.4 58.3 44.8 61.2 45.5C64.0 46.1 67.2 46.2 69.5 45.6C71.9 45.0 74.1 43.7 75.4 41.9C76.7 40.2 77.5 37.8 77.4 35.3C77.4 32.8 76.5 29.8 75.1 27.1C73.7 24.4 71.4 21.5 68.9 19.2C66.4 17.0 63.2 14.8 60.1 13.5C56.9 12.1 53.3 11.3 50.1 11.1C46.9 11.0 43.5 11.6 40.7 12.8C38.0 13.9 35.4 15.8 33.4 18.0C31.5 20.1 30.0 23.0 29.1 25.7C28.3 28.4 28.0 31.5 28.3 34.1C28.6 36.8 29.5 39.5 30.8 41.6C32.1 43.7 34.1 45.5 36.1 46.6C38.2 47.8 40.7 48.4 43.1 48.5C45.6 48.5 48.4 47.9 50.8 46.8C53.3 45.8 55.9 44.1 57.9 42.2C59.9 40.4 61.7 37.9 62.6 35.6C63.5 33.3 64.0 30.6 63.5 28.4C63.0 26.1 61.7 23.7 59.7 22.0C57.6 20.2 54.6 18.6 51.3 17.8C48.0 16.9 43.7 16.5 39.7 16.7C35.7 16.9 31.1 17.7 27.3 19.0C23.5 20.3 19.6 22.3 17.0 24.5C14.3 26.6 12.2 29.4 11.4 32.0C10.6 34.7 10.8 37.7 12.2 40.3C13.6 42.9 16.3 45.6 19.6 47.8C22.9 49.9 27.6 51.8 32.1 53.0C36.6 54.2 42.0 55.0 46.8 55.0C51.5 55.0 56.7 54.3 60.6 52.9C64.6 51.6 68.3 49.4 70.6 47.0C72.9 44.6 74.2 41.4 74.3 38.5C74.4 35.5 73.2 32.2 71.2 29.5C69.1 26.9 65.7 24.3 62.0 22.5C58.4 20.8 53.6 19.6 49.3 19.1C45.0 18.7 40.0 19.1 36.1 19.9C32.1 20.7 28.2 22.4 25.5 24.0C22.8 25.7 20.7 28.0 19.7 29.9C18.7 31.8 18.8 34.0 19.6 35.5C20.4 37.1 22.4 38.4 24.7 39.2C27.0 39.9 30.3 40.1 33.6 39.9C36.9 39.6 40.8 38.7 44.3 37.6C47.9 36.5 51.6 34.8 54.8 33.1C58.0 31.5 61.0 29.5 63.3 27.7C65.6 25.9 67.5 24.0 68.6 22.5C69.7 21.0 70.1 19.5 69.7 18.4C69.4 17.4 68.3 16.5 66.7 15.9C65.0 15.3 62.6 15.0 60.0 14.8C57.4 14.7 54.1 14.7 51.0 14.8C47.9 14.9 44.4 15.2 41.4 15.5C38.4 15.9 35.3 16.3 33.0 17.0C30.6 17.6 28.6 18.3 27.2 19.3C25.9 20.2 25.2 21.4 25.1 22.7C25.1 24.0 25.7 25.6 26.9 27.2C28.0 28.8 29.9 30.7 32.1 32.4C34.3 34.1 37.1 35.9 40.0 37.4C42.8 38.8 46.2 40.2 49.3 41.0C52.4 41.9 55.8 42.4 58.6 42.3C61.5 42.2 64.3 41.5 66.4 40.4C68.5 39.3 70.3 37.5 71.3 35.6C72.2 33.7 72.6 31.2 72.1 28.9C71.7 26.5 70.4 23.8 68.6 21.6C66.8 19.4 64.1 17.2 61.3 15.7C58.5 14.3 54.9 13.1 51.8 12.8C48.6 12.5 45.1 12.9 42.3 13.9C39.6 14.9 36.9 16.8 35.2 18.9C33.6 21.1 32.5 24.0 32.5 26.8C32.4 29.6 33.3 33.0 34.9 35.7C36.5 38.5 39.3 41.4 42.3 43.5C45.3 45.6 49.3 47.4 53.1 48.3C56.9 49.3 61.3 49.6 65.0 49.2C68.8 48.8 72.6 47.6 75.6 46.0C78.5 44.5 81.0 42.2 82.5 39.9C84.1 37.7 81.8 34.6 84.7 32.5C87.7 30.3 95.2 28.0 100.4 27.2C105.6 26.5 113.4 27.9 116.0 28.0"/></svg><span class="term" dir="ltr">Contemplation</span><p>ممکنه یک نفر هنوز مطمئن نباشه اصلاً می‌خواد تغییر کنه.</p></li>
-      <li class="stage rv" style="--d:70ms"><svg class="loose" viewBox="0 0 120 64" aria-hidden="true"><path d="M4.0 36.0C6.1 35.9 12.6 36.6 16.9 35.4C21.2 34.1 27.2 29.0 29.8 28.7C32.3 28.5 30.6 32.3 32.2 33.9C33.8 35.5 36.5 37.1 39.4 38.2C42.3 39.4 46.1 40.3 49.8 40.7C53.4 41.2 57.7 41.2 61.3 40.9C65.0 40.5 68.8 39.7 71.7 38.6C74.6 37.5 77.2 35.9 78.7 34.3C80.3 32.7 81.2 30.8 81.2 29.0C81.2 27.2 80.2 25.3 78.6 23.7C77.0 22.1 74.4 20.6 71.5 19.6C68.7 18.5 65.0 17.7 61.5 17.4C58.0 17.1 54.0 17.2 50.6 17.7C47.2 18.2 43.7 19.2 41.0 20.3C38.3 21.5 36.0 23.1 34.6 24.7C33.1 26.3 32.4 28.2 32.5 29.9C32.6 31.5 33.6 33.4 35.2 34.8C36.8 36.2 39.3 37.6 42.1 38.5C44.9 39.4 48.4 40.1 51.8 40.4C55.2 40.6 59.0 40.5 62.3 40.0C65.6 39.4 69.0 38.4 71.5 37.1C74.0 35.9 76.1 34.1 77.3 32.3C78.5 30.4 78.9 28.2 78.5 26.2C78.0 24.2 76.6 21.9 74.6 20.2C72.5 18.4 69.5 16.7 66.3 15.7C63.2 14.6 59.1 13.9 55.4 13.8C51.7 13.8 47.5 14.3 44.1 15.3C40.6 16.3 37.1 18.0 34.5 19.9C32.0 21.9 29.9 24.4 28.8 26.9C27.6 29.4 27.3 32.2 27.8 34.7C28.3 37.1 29.7 39.7 31.6 41.5C33.6 43.4 36.4 45.0 39.3 45.9C42.2 46.7 45.8 47.0 49.1 46.7C52.4 46.4 56.0 45.3 59.0 43.9C62.0 42.5 64.9 40.4 67.1 38.2C69.2 36.0 71.0 33.4 72.0 30.9C73.0 28.4 73.3 25.7 72.9 23.5C72.5 21.2 71.4 19.0 69.6 17.3C67.9 15.7 65.4 14.4 62.6 13.8C59.8 13.1 56.3 12.9 53.0 13.3C49.6 13.7 45.8 14.7 42.4 16.0C39.1 17.3 35.6 19.3 32.9 21.3C30.3 23.3 27.9 25.8 26.5 28.2C25.1 30.6 24.3 33.2 24.5 35.5C24.7 37.8 25.9 40.1 27.8 42.0C29.7 43.8 32.7 45.5 36.0 46.6C39.4 47.7 43.7 48.4 47.8 48.5C51.9 48.7 56.7 48.3 60.8 47.5C64.9 46.7 69.2 45.3 72.4 43.7C75.7 42.0 78.5 39.8 80.3 37.6C82.1 35.4 83.2 32.7 83.2 30.3C83.2 28.0 82.2 25.5 80.5 23.5C78.7 21.5 75.9 19.7 72.8 18.6C69.7 17.4 65.7 16.7 62.0 16.6C58.2 16.5 53.9 17.1 50.4 18.1C46.9 19.1 43.3 20.8 40.8 22.6C38.3 24.4 36.3 26.8 35.4 29.0C34.6 31.2 34.6 33.7 35.6 35.8C36.6 37.8 38.8 39.9 41.6 41.3C44.3 42.7 48.2 43.8 52.3 44.2C56.3 44.6 61.2 44.5 65.7 43.9C70.3 43.2 75.3 41.9 79.4 40.4C83.6 38.8 87.8 36.7 90.9 34.5C93.9 32.4 96.5 29.9 97.9 27.7C99.3 25.4 97.6 22.2 99.3 21.2C100.9 20.2 104.8 20.5 107.6 21.6C110.4 22.7 114.6 26.9 116.0 28.0"/></svg><span class="term" dir="ltr">Preparation</span><p>یک نفر آماده‌ی شروع باشه.</p></li>
-      <li class="stage rv" style="--d:140ms"><svg class="loose" viewBox="0 0 120 64" aria-hidden="true"><path d="M4.0 36.0C6.6 36.1 14.6 37.2 19.9 36.3C25.2 35.4 32.8 30.4 35.8 30.6C38.8 30.9 36.3 35.7 37.8 38.0C39.2 40.3 41.7 42.6 44.5 44.3C47.4 46.1 51.1 47.5 54.7 48.3C58.3 49.1 62.6 49.4 66.3 49.1C70.0 48.8 73.9 47.9 76.9 46.6C80.0 45.2 82.8 43.2 84.6 41.1C86.4 39.0 87.5 36.3 87.7 33.8C88.0 31.4 87.3 28.6 85.9 26.2C84.6 23.8 82.3 21.4 79.6 19.7C77.0 17.9 73.5 16.4 70.2 15.5C66.8 14.7 62.9 14.4 59.6 14.6C56.2 14.9 52.7 15.8 49.9 17.0C47.2 18.3 44.7 20.2 43.2 22.3C41.7 24.3 40.8 26.8 40.7 29.2C40.7 31.6 41.5 34.2 43.0 36.4C44.4 38.7 46.8 40.9 49.5 42.5C52.1 44.1 55.6 45.5 58.9 46.2C62.2 46.9 66.1 47.1 69.5 46.7C72.9 46.4 76.4 45.4 79.2 44.0C82.0 42.6 84.5 40.6 86.1 38.6C87.7 36.5 88.7 33.9 88.8 31.5C88.9 29.2 88.2 26.5 86.8 24.4C85.4 22.2 83.0 20.1 80.4 18.5C77.7 17.0 74.3 15.8 70.9 15.2C67.6 14.6 63.7 14.6 60.3 15.0C56.9 15.5 53.3 16.5 50.5 17.9C47.8 19.3 45.3 21.2 43.7 23.2C42.1 25.2 41.2 27.6 41.1 29.8C41.0 32.0 41.8 34.4 43.3 36.4C44.7 38.3 47.1 40.2 49.8 41.6C52.4 43.0 55.9 44.0 59.3 44.5C62.6 45.0 66.5 45.0 69.9 44.6C73.2 44.2 76.8 43.2 79.5 41.9C82.2 40.7 84.6 38.9 86.2 37.1C87.7 35.2 85.9 32.7 88.6 31.0C91.3 29.2 97.7 27.0 102.3 26.5C106.9 26.0 113.7 27.7 116.0 28.0"/></svg><span class="term" dir="ltr">Action</span><p>یک نفر شروع کرده باشه ولی نتونه ادامه بده.</p></li>
-      <li class="stage rv" style="--d:210ms"><svg class="loose" viewBox="0 0 120 64" aria-hidden="true"><path d="M4.0 36.0C6.7 36.2 14.7 37.7 20.0 37.0C25.3 36.3 32.9 31.7 36.0 32.0C39.1 32.3 36.9 36.6 38.4 38.5C39.9 40.5 42.3 42.4 45.0 43.7C47.8 45.1 51.3 46.1 54.7 46.6C58.0 47.1 62.0 47.1 65.3 46.6C68.7 46.1 72.2 45.1 75.0 43.7C77.7 42.4 80.1 40.5 81.6 38.5C83.1 36.6 84.0 34.2 84.0 32.0C84.0 29.8 83.1 27.4 81.6 25.5C80.1 23.5 77.7 21.6 75.0 20.3C72.2 18.9 68.7 17.9 65.3 17.4C62.0 16.9 58.0 16.9 54.7 17.4C51.3 17.9 47.8 18.9 45.0 20.3C42.3 21.6 39.9 23.5 38.4 25.5C36.9 27.4 36.0 29.8 36.0 32.0C36.0 34.2 36.9 36.6 38.4 38.5C39.9 40.5 42.3 42.4 45.0 43.7C47.8 45.1 51.3 46.1 54.7 46.6C58.0 47.1 62.0 47.1 65.3 46.6C68.7 46.1 72.2 45.1 75.0 43.7C77.7 42.4 80.1 40.5 81.6 38.5C83.1 36.6 80.9 33.9 84.0 32.0C87.1 30.1 94.7 27.7 100.0 27.0C105.3 26.3 113.3 27.8 116.0 28.0"/></svg><span class="term" dir="ltr">Maintenance</span><p>و یک نفر درگیر حفظ تغییری باشه که ساخته.</p></li>
-    </ol>
-    <div class="m-more">
-      <p class="rv">پس منطقی نیست به همه یک توصیه‌ی یکسان بدیم. بذر سعی می‌کنه مسیر، تمرین‌ها و قدم‌های بعدی رو متناسب با مرحله‌ای که فرد در اون قرار داره طراحی کنه.</p>
-      <p class="rv">در کنار <span class="term" dir="ltr">TTM</span>، مسیر بذر با استفاده از دانش و رویکردهایی مثل این‌ها طراحی می‌شه:</p>
-      <ul class="ways rv"><li dir="ltr">Behavior Change</li><li dir="ltr">Lifestyle &amp; Health Coaching</li><li dir="ltr">Motivational Interviewing</li><li dir="ltr">Habit Formation</li><li dir="ltr">Self-Compassion</li></ul>
-    </div>
-    <p class="ask-lead rv">یعنی قبل از اینکه بذر بهتون بگه «چی کار کنید»، سعی می‌کنه بفهمه:</p>
-    <ul class="ask">
-      <li class="rv" data-w="body"><span class="tag-w" aria-hidden="true">ب</span>الان کجای مسیرید؟</li>
-      <li class="rv" data-w="mind"><span class="tag-w" aria-hidden="true">ذ</span>چه چیزی جلوی تغییرتون رو گرفته؟</li>
-      <li class="rv" data-w="soul"><span class="tag-w" aria-hidden="true">ر</span>چه چیزی واقعاً براتون مهمه؟</li>
-      <li class="rv" data-w="change"><span class="tag-w" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5V11"/><path d="M12 14c-.8-4-4.4-5.6-8-4.6 1 3.7 4.4 5.2 8 4.6z"/><path d="M12 11.5c.8-4 4.4-5.6 8-4.6-1 3.7-4.4 5.2-8 4.6z"/></svg></span>و قدم بعدی‌ای که واقعاً می‌تونید انجام بدید چیه؟</li>
+    <ul class="trio">
+      <li class="rv">
+        <figure class="frame"><img src="../assets/looks/story/know-320.webp" srcset="../assets/looks/story/know-320.webp 320w, ../assets/looks/story/know-640.webp 640w" sizes="(min-width:1024px) 317px, (min-width:700px) 30vw, 38vw" width="640" height="800" alt="نقاشی باغ بذر: آینه‌ای میان گل‌ها" loading="lazy" decoding="async"></figure>
+        <div><p class="trio-k"><b>شناختن</b><i class="term" dir="ltr">Know</i></p><p>خودتان و الگوهایتان را بشناسید.</p></div>
+      </li>
+      <li class="rv" style="--d:90ms">
+        <figure class="frame"><img src="../assets/looks/story/be-320.webp" srcset="../assets/looks/story/be-320.webp 320w, ../assets/looks/story/be-640.webp 640w" sizes="(min-width:1024px) 317px, (min-width:700px) 30vw, 38vw" width="640" height="800" alt="نقاشی باغ بذر: خورشید بالای کوه‌ها و دره" loading="lazy" decoding="async"></figure>
+        <div><p class="trio-k"><b>حضور داشتن</b><i class="term" dir="ltr">Be</i></p><p>آگاهانه‌تر در زندگی‌تان حضور داشته باشید.</p></div>
+      </li>
+      <li class="rv" style="--d:180ms">
+        <figure class="frame"><img src="../assets/looks/story/become-320.webp" srcset="../assets/looks/story/become-320.webp 320w, ../assets/looks/story/become-640.webp 640w" sizes="(min-width:1024px) 317px, (min-width:700px) 30vw, 38vw" width="640" height="800" alt="نقاشی باغ بذر: پلی چوبی روی آب، میان آبشارها" loading="lazy" decoding="async"></figure>
+        <div><p class="trio-k"><b>تغییر کردن</b><i class="term" dir="ltr">Become</i></p><p>در مسیر تغییر قدم بردارید.</p></div>
+      </li>
     </ul>
-    <p class="science rv">علم در بذر قرار نیست تبدیل به اصطلاحات پیچیده بشه. قراره نتیجه‌ش رو در یک مسیر ساده، شخصی و قابل اجرا ببینید.</p>
+    <p class="tagline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><i class="term" dir="ltr">A place to know, to be, to become.</i></p>
   </div>
 </section>
 
-<!-- ════ Membership: names, periods and prices stay empty until announced (ADR-0006) ════ -->
-<section class="sec" id="membership">
-  <div class="wrap grid">
-    <div class="head mem-head">
-      <p class="kick rv">قیمت‌ها</p>
-      <h2 class="h2 rv">عضویت بذر</h2>
-      <p class="lead rv">نام طرح‌ها، مدت و مبلغ هر کدوم به‌زودی همین‌جا اعلام می‌شه.</p>
+<!-- Know · Be · Become, the «بذر چیست» highlight, as slow big words after it -->
+<div class="words" aria-hidden="true" data-words>
+  <div class="words-track">
+    <div class="words-run"><span>شناختن</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span class="pale">حضور داشتن</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span>تغییر کردن</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span class="pale">بدن، ذهن، روح</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></div>
+    <div class="words-run"><span>شناختن</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span class="pale">حضور داشتن</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span>تغییر کردن</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span class="pale">بدن، ذهن، روح</span><svg viewBox="0 0 24 24"><path d="M5 19C5 10.5 10 5.3 20 4c-.9 9.8-6.2 15-15 15z" fill="#7ea65c"/><path d="M5 19l8.2-8.2" stroke="#4f7a45" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></div>
+  </div>
+</div>
+
+<!-- ── 4 · متد بذر (the TTM text, highlight «متد بذر», today's landing at /old/), addressed with «شما». The five names
+     are the model's own (ADR-0007); the highlight's four sentences say that people stand at different stages and are
+     not tied to a name here (the BZR-180 report says why). The approaches list after TTM is not on this page. ── -->
+<section class="sec method" id="method" aria-labelledby="method-h">
+  <div class="wrap method-grid">
+    <div class="method-text rv">
+      <p class="eyebrow">متد بذر</p>
+      <h2 id="method-h" class="h2">تغییر فقط با انگیزه<br>اتفاق نمی‌افتد.</h2>
+      <p class="lead">برای اینکه یک تغییر ماندگار شود، باید بفهمیم هر کس الان دقیقاً کجای مسیر تغییر ایستاده است.</p>
+      <p class="method-p">یکی از مدل‌هایی که در بذر از آن استفاده می‌کنیم، مدل علمی <i class="term" dir="ltr">TTM</i> یا «مراحل تغییر» است. این مدل می‌گوید همه‌ی آدم‌ها برای تغییر یک رفتار، در یک مرحله نیستند.</p>
     </div>
-    <div class="plans">
-      <div class="plan rv"><div class="plan-top"><b>نام طرح</b><span class="soon">به‌زودی</span></div><div class="lines" aria-hidden="true"><span class="skel w80"></span><span class="skel w60"></span><span class="skel w40"></span></div></div>
-      <div class="plan rv" style="--d:70ms"><div class="plan-top"><b>نام طرح</b><span class="soon">به‌زودی</span></div><div class="lines" aria-hidden="true"><span class="skel w80"></span><span class="skel w60"></span><span class="skel w40"></span></div></div>
-      <div class="plan rv" style="--d:140ms"><div class="plan-top"><b>نام طرح</b><span class="soon">به‌زودی</span></div><div class="lines" aria-hidden="true"><span class="skel w80"></span><span class="skel w60"></span><span class="skel w40"></span></div></div>
+    <div class="steps-art rv" style="--d:80ms">
+      <figure class="frame">
+        <img src="../assets/looks/story/steps-400.webp" srcset="../assets/looks/story/steps-400.webp 400w, ../assets/looks/story/steps-664.webp 664w" sizes="(min-width:1024px) and (max-resolution:1.4dppx) 420px, 330px" width="664" height="830" alt="نقاشی باغ بذر: پله‌های سنگی که به دروازه‌ای از گل می‌رسند" loading="lazy" decoding="async">
+        <figcaption class="steps-tag"><i class="term" dir="ltr">TTM · Stages of Change</i></figcaption>
+        <ol class="ttm" aria-label="پنج مرحله‌ی مدل TTM">
+          <li style="--i:0"><span class="n">۱</span><i class="term" dir="ltr">Precontemplation</i></li>
+          <li style="--i:1"><span class="n">۲</span><i class="term" dir="ltr">Contemplation</i></li>
+          <li style="--i:2"><span class="n">۳</span><i class="term" dir="ltr">Preparation</i></li>
+          <li style="--i:3"><span class="n">۴</span><i class="term" dir="ltr">Action</i></li>
+          <li style="--i:4"><span class="n">۵</span><i class="term" dir="ltr">Maintenance</i></li>
+        </ol>
+      </figure>
+      <div class="seed-host" aria-hidden="true" data-seed='{"size":110,"mood":"happy"}' data-tap></div>
     </div>
-    <div class="mem-foot rv"><a class="btn btn-go" href="https://app.bazrlife.ir/login">شروع</a><p class="small muted">مبلغ‌ها و جزئیات هر طرح بعد از اعلام رسمی اینجا قرار می‌گیرن.</p></div>
+  </div>
+  <div class="wrap">
+    <ul class="voices" data-voices>
+      <li>ممکن است یک نفر هنوز مطمئن نباشد اصلاً می‌خواهد تغییر کند.</li>
+      <li>یک نفر آماده‌ی شروع باشد.</li>
+      <li>یک نفر شروع کرده باشد، ولی نتواند ادامه دهد.</li>
+      <li>و یک نفر درگیر حفظ تغییری باشد که ساخته است.</li>
+    </ul>
+    <p class="lead method-fit rv">پس منطقی نیست به همه یک توصیه‌ی یکسان بدهیم. بذر سعی می‌کند مسیر، تمرین‌ها و قدم‌های بعدی را متناسب با مرحله‌ای طراحی کند که شما در آن هستید.</p>
+    <p class="science rv">علم در بذر قرار نیست به اصطلاحات پیچیده تبدیل شود.<b>قرار است نتیجه‌اش را در یک مسیر ساده، شخصی و قابل اجرا ببینید.</b></p>
   </div>
 </section>
 
-<!-- ════ Questions (highlight 5). «AI» waits for E3; the weight-loss question and the first answer's diet sentence wait for مرجع تغذیه. ════ -->
-<section class="sec" id="faq">
-  <svg class="drift d3" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M30 80C90 0 250 40 220 120S60 200 50 130 180 60 270 110"/></svg>
-  <div class="wrap grid">
-    <div class="head">
-      <p class="kick rv">سؤال‌های شما</p>
-      <h2 class="h2 rv">چیزهایی که معمولاً می‌پرسن.</h2>
-    </div>
-    <div class="faqs">
-      <article class="faq rv"><h3>بذر رژیم غذاییه؟</h3><p>نه. بذر فقط روی غذا یا وزن متمرکز نیست.</p></article>
-      <article class="faq rv" style="--d:80ms"><h3>بذر روان‌درمانیه؟</h3><p>نه. بذر جایگزین روان‌درمانی یا خدمات پزشکی نیست. تمرکز بذر روی <span class="term" dir="ltr">Lifestyle Coaching</span>، شناخت رفتار و ایجاد تغییرات قابل اجرا در زندگی روزمره است.</p></article>
-      <article class="faq" hidden data-pending="E3"><h3><span class="term" dir="ltr">AI</span> چه کاری انجام می‌ده؟</h3><p>کمک می‌کنه اطلاعاتی که در طول مسیر ثبت می‌کنید بهتر تحلیل بشن، الگوهای تکرارشونده شناسایی بشن و تجربه‌ی شخصی‌تری داشته باشید.</p></article>
+<!-- ── 5 · Inside Bazr (highlight 4, today's «داخل بذر»): six scenes, never a screen of the app (ADR-0006) ── -->
+<section class="sec inside" id="inside" aria-labelledby="inside-h">
+  <div class="wrap head center rv">
+    <p class="eyebrow">داخل بذر</p>
+    <h2 id="inside-h" class="h2">بذر فقط یک مجموعه محتوای آموزشی نیست.</h2>
+    <p class="lead">ما در حال ساخت یک تجربه‌ی شخصی‌سازی‌شده برای تغییر سبک زندگی هستیم.</p>
+  </div>
+  <div class="car" data-car>
+    <ul class="car-track" tabindex="0" aria-label="داخل بذر، شش تصویر" data-track>
+      <li class="card" data-card="quest">
+        <figure class="frame"><img src="../assets/looks/story/quest-480.webp" srcset="../assets/looks/story/quest-480.webp 480w, ../assets/looks/story/quest-760.webp 760w" sizes="(min-width:1024px) 380px, (min-width:700px) 340px, calc(100vw - 72px)" width="760" height="950" alt="نقاشی باغ بذر: سفره‌خانه‌ای زیر درخت، رو به کوه‌ها" loading="lazy" decoding="async"></figure>
+        <p class="card-eye">شناخت</p>
+        <h3 class="card-h">مسیر با شناخت<br>شروع می‌شود.</h3>
+        <p class="card-p">قبل از اینکه بذر بگوید «چه کار کنید»، سعی می‌کند بفهمد الان کجای مسیرید.</p>
+      </li>
+      <li class="card" data-card="parts">
+        <figure class="frame"><img src="../assets/looks/story/parts-480.webp" srcset="../assets/looks/story/parts-480.webp 480w, ../assets/looks/story/parts-760.webp 760w" sizes="(min-width:1024px) 380px, (min-width:700px) 340px, calc(100vw - 72px)" width="760" height="950" alt="سه برش از نقاشی باغ: خورشید روی کوه‌ها، آبشار و پل، و ماه در شب" loading="lazy" decoding="async"></figure>
+        <p class="card-eye">بخش‌های روز</p>
+        <h3 class="card-h">هر بخش روز،<br>قدم‌های خودش.</h3>
+        <p class="card-p">تسک‌های مسیر در سه بخش روز می‌آیند: صبح، ظهر و عصر، شب.</p>
+      </li>
+      <li class="card" data-card="task">
+        <figure class="frame moment" aria-hidden="true">
+          <img class="sky" src="../assets/looks/story/sky-a-480.webp" srcset="../assets/looks/story/sky-a-480.webp 480w, ../assets/looks/story/sky-a-760.webp 760w" sizes="(min-width:1024px) 380px, (min-width:700px) 340px, calc(100vw - 72px)" width="760" height="570" alt="" loading="lazy" decoding="async">
+          <svg class="trail" viewBox="0 0 380 276" preserveAspectRatio="none"><path d="M380,40 C300,60 250,120 200,150 C150,180 80,200 0,214 L0,276 L380,276Z" fill="#efe3cf"/><path d="M380,86 C320,104 270,150 214,180 C160,208 90,226 0,240 L0,276 L380,276Z" fill="#e9dcc4"/><path d="M380,40 C300,60 250,120 200,150 C150,180 80,200 0,214" fill="none" stroke="#d9c6a4" stroke-width="2" stroke-dasharray="1 9" stroke-linecap="round"/></svg>
+          <span class="stone" style="left:36%;top:57%"><span class="stone-fill"></span><svg class="ic-task" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.6a6 6 0 0 1-12 0C6 9.4 12 3 12 3z"/><path d="M9.3 14.2a2.8 2.8 0 0 0 2.4 2.6"/></svg><svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.6l4.4 4.4L19 7.4"/></svg></span>
+          <span class="patch" style="left:9%;top:72%"><span class="sprout"><svg viewBox="0 0 44 56"><path d="M22 55 V30" stroke="#4f7a45" stroke-width="3" stroke-linecap="round"/><path d="M22 35 C20 25 13 21 5 22.5 C6.5 30 13 35 22 35Z" fill="#7ea65c"/><path d="M22 31 C24 20 31.5 15 40 16 C38.6 25 31.5 31 22 31Z" fill="#a3c473"/><path d="M22 34 C17 29 13 26 8.6 24.6 M22 30.4 C27 25 31.6 21 37 18.4" stroke="#4f7a45" stroke-width="1" fill="none" opacity=".6"/></svg></span><svg viewBox="0 0 72 30"><ellipse cx="37" cy="19.5" rx="33" ry="9" fill="#4e3727" opacity=".22"/><ellipse cx="36" cy="16.5" rx="31" ry="9" fill="#7b5b44"/><ellipse cx="34" cy="14.6" rx="25" ry="6" fill="#a07a5c" opacity=".6"/><path d="M16,15.5 Q25,12.6 33,14.4 M39,18.6 Q48,20.4 56,17.6 M20,19.6 Q27,21.2 33,20.6" stroke="#4e3727" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".45"/><path d="M5,17 q-1,-5 -3,-7 M7,18 q0,-5 2,-8 M66,18 q1,-5 3,-7 M64,19 q-1,-4 -3,-6" stroke="#86a06a" stroke-width="1.6" fill="none" stroke-linecap="round"/><g class="spark"><ellipse cx="36" cy="15.4" rx="5.6" ry="2.2" fill="#4e3727" opacity=".8"/><path d="M36,3.5 l1.2,2.6 2.6,1.2 -2.6,1.2 -1.2,2.6 -1.2,-2.6 -2.6,-1.2 2.6,-1.2z" fill="#e3a54f"/></g></svg></span>
+          <div class="seed-host" style="right:7%;bottom:7%;width:30%" data-seed='{"size":110,"mood":"happy"}' data-moment-seed></div>
+        </figure>
+        <p class="card-eye">مسیر</p>
+        <h3 class="card-h">قدم‌های کوچک،<br>پیگیری مداوم.</h3>
+        <p class="card-p">هر تسکی که انجام می‌دهید، کنارش جوانه‌ای سبز می‌شود.</p>
+      </li>
+      <li class="card" data-card="vine">
+        <figure class="frame moment" aria-hidden="true">
+          <img class="sky" src="../assets/looks/story/sky-b-480.webp" srcset="../assets/looks/story/sky-b-480.webp 480w, ../assets/looks/story/sky-b-760.webp 760w" sizes="(min-width:1024px) 380px, (min-width:700px) 340px, calc(100vw - 72px)" width="760" height="570" alt="" loading="lazy" decoding="async">
+          <svg class="trail" viewBox="0 0 380 276" preserveAspectRatio="none"><path d="M0,70 C90,40 170,62 240,90 C300,114 340,120 380,112 L380,276 L0,276Z" fill="#efe3cf"/><path d="M0,130 C100,110 180,130 250,156 C310,178 350,182 380,178 L380,276 L0,276Z" fill="#e9dcc4"/></svg>
+          <svg class="vine" viewBox="0 -6 220 64"><g transform="translate(220,0) scale(-1,1)"><path d="M2,34 Q13.8,22 27.5,34 Q41.2,46 55,34 Q68.8,22 82.5,34 Q96.2,46 110,34 Q123.8,22 137.5,34 Q151.2,46 165,34 Q178.8,22 192.5,34 Q206.2,46 220,34" stroke="#7ea65c" stroke-width="3" fill="none" stroke-linecap="round"/><g transform="translate(13.8,28) rotate(-28)"><path d="M0,0 C-7,-6 -7,-17 0,-22 C7,-17 7,-6 0,0Z" fill="#6e9257"/><path d="M0,-2 L0,-18" stroke="#f4e8d6" stroke-width="1" opacity=".55"/></g><g transform="translate(41.2,40) rotate(208)"><path d="M0,0 C-7,-6 -7,-17 0,-22 C7,-17 7,-6 0,0Z" fill="#6e9257"/><path d="M0,-2 L0,-18" stroke="#f4e8d6" stroke-width="1" opacity=".55"/></g><g transform="translate(68.8,28) rotate(-28)"><path d="M0,0 C-7,-6 -7,-17 0,-22 C7,-17 7,-6 0,0Z" fill="#6e9257"/><path d="M0,-2 L0,-18" stroke="#f4e8d6" stroke-width="1" opacity=".55"/></g><g transform="translate(96.2,40) rotate(208)"><path d="M0,0 C-7,-6 -7,-17 0,-22 C7,-17 7,-6 0,0Z" fill="#8db06e"/><path d="M0,-2 L0,-18" stroke="#f4e8d6" stroke-width="1" opacity=".55"/></g><g transform="translate(123.8,28) rotate(-28)"><path d="M0,0 C-7,-6 -7,-17 0,-22 C7,-17 7,-6 0,0Z" fill="#8db06e"/><path d="M0,-2 L0,-18" stroke="#f4e8d6" stroke-width="1" opacity=".55"/></g><g transform="translate(151.2,40) rotate(208)"><path d="M0,0 C-7,-6 -7,-17 0,-22 C7,-17 7,-6 0,0Z" fill="#8db06e"/><path d="M0,-2 L0,-18" stroke="#f4e8d6" stroke-width="1" opacity=".55"/></g><g transform="translate(178.8,28) rotate(-28)"><path d="M0,0 C-7,-6 -7,-17 0,-22 C7,-17 7,-6 0,0Z" fill="#8db06e"/><path d="M0,-2 L0,-18" stroke="#f4e8d6" stroke-width="1" opacity=".55"/></g><g transform="translate(206.2,40) rotate(208)"><path class="today" d="M0,0 C-8,-6 -8,-18 0,-24 C8,-18 8,-6 0,0Z" fill="#e3a54f"/><path class="bud" d="M0,0 C-8,-6 -8,-18 0,-24 C8,-18 8,-6 0,0Z" fill="none" stroke="#e3a54f" stroke-width="1.8" stroke-dasharray="3 3"/></g></g></svg>
+          <div class="seed-host" style="right:12%;bottom:5%;width:29%" data-seed='{"size":110,"face":"happy"}' data-moment-seed></div>
+        </figure>
+        <p class="card-eye">رکورد</p>
+        <h3 class="card-h">رکورد شما،<br>برگ‌به‌برگ.</h3>
+        <p class="card-p">هر روزی که دست‌کم یک تسک مسیر را انجام می‌دهید، یک برگ تازه به رکوردتان اضافه می‌شود.</p>
+      </li>
+      <li class="card" data-card="course">
+        <figure class="frame">
+          <img src="../assets/looks/story/course-480.webp" srcset="../assets/looks/story/course-480.webp 480w, ../assets/looks/story/course-760.webp 760w" sizes="(min-width:1024px) 380px, (min-width:700px) 340px, calc(100vw - 72px)" width="760" height="950" alt="باغ یک دوره در نقاشی: گلدانی سنگی زیر سفره‌خانه، با گیاهی که در آن رشد می‌کند" loading="lazy" decoding="async">
+          <img class="cg-plant" data-cg="0" src="../assets/looks/story/plant-1.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="cg-plant" data-cg="1" src="../assets/looks/story/plant-2.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="cg-plant" data-cg="2" src="../assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="cg-plant on" data-cg="3" src="../assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <span class="cg-stage" aria-hidden="true" data-cg-name>گل</span>
+        </figure>
+        <p class="card-eye">دوره</p>
+        <h3 class="card-h">هر دوره،<br>باغی که رشد می‌کند.</h3>
+        <p class="card-p">ویس‌های هر دوره مرحله‌به‌مرحله می‌آیند، از بذر تا گل.</p>
+      </li>
+      <li class="card" data-card="places">
+        <figure class="frame"><img src="../assets/looks/story/places-480.webp" srcset="../assets/looks/story/places-480.webp 480w, ../assets/looks/story/places-760.webp 760w" sizes="(min-width:1024px) 380px, (min-width:700px) 340px, calc(100vw - 72px)" width="760" height="950" alt="نقاشی باغ بذر با چهار جای آن: سفره‌خانه، تخت زیر ماه، حیاط ورزش و آینه‌ی میان گل‌ها" loading="lazy" decoding="async"></figure>
+        <p class="card-eye">باغ بذر</p>
+        <h3 class="card-h">چهار گوشه،<br>یک باغ.</h3>
+        <p class="card-p">سفره‌خانه‌ی زیر درخت، تخت زیر ماه، حیاط ورزش و آینه‌ی میان گل‌ها؛ هر دوره جای خودش را دارد.</p>
+      </li>
+    </ul>
+    <div class="car-nav">
+      <button class="car-arrow" type="button" aria-label="قبلی" data-prev><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="dots" data-dots></div>
+      <button class="car-arrow" type="button" aria-label="بعدی" data-next><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
   </div>
 </section>
 
-<!-- ════ Behind the scenes (highlight 6, slides 1–4) ════ -->
-<section class="sec" id="story">
-  <div class="wrap grid">
-    <div class="story-q">
-      <p class="kick rv" style="margin-bottom:22px">پشت صحنه‌ی بذر</p>
-      <blockquote class="quote rv">«بذر از یک سؤال برای من شروع شد: چرا ما خیلی وقت‌ها می‌دونیم چه چیزی برای ما بهتره، اما باز هم نمی‌تونیم تغییرش بدیم؟»</blockquote>
-      <p class="by rv"><span class="avatar" aria-hidden="true">آ</span>آیناز، بنیان‌گذار بذر</p>
+<!-- ── 6 · «آب بدهید» (gordol's «feed the fire»): the رکورد as the glossary defines it (BZR-11) ── -->
+<section class="sec water" id="water" aria-labelledby="water-h">
+  <div class="wrap water-grid">
+    <div class="water-text rv">
+      <p class="eyebrow">رکورد</p>
+      <h2 id="water-h" class="h2">هر روز،<br>کمی آب.</h2>
+      <p class="lead">هر روزی که دست‌کم یک تسک مسیر را انجام می‌دهید، رکورد شما یک روز بلندتر می‌شود.</p>
+      <p class="try">امتحان کنید: به بذر آب بدهید.</p>
     </div>
-    <div class="story-side">
-      <p class="rv">همین سؤال باعث شد وارد دنیای <span class="term" dir="ltr">Behavior Change</span>، <span class="term" dir="ltr">Lifestyle Coaching</span> و علوم مرتبط با تغییر رفتار بشیم.</p>
-      <p class="rv">امروز بذر توسط یک تیم چندتخصصی در حال ساخته شدنه؛ از سلامت و علوم رفتاری تا محصول، فناوری و <span class="term" dir="ltr">AI</span>.</p>
-      <p class="rv" style="color:var(--ink);font-weight:700">ما هنوز در حال ساختیم.</p>
-      <ul class="cycle rv"><li>تحقیق می‌کنیم.</li><li class="arr" aria-hidden="true">←</li><li>تست می‌کنیم.</li><li class="arr" aria-hidden="true">←</li><li>اشتباه می‌کنیم.</li><li class="arr" aria-hidden="true">←</li><li>دوباره طراحی می‌کنیم.</li><li class="arr" aria-hidden="true">↻</li></ul>
+    <div class="wcard rv" style="--d:80ms" data-water>
+      <div class="wstage" aria-hidden="true">
+        <img class="sky" src="../assets/looks/story/sky-b-480.webp" srcset="../assets/looks/story/sky-b-480.webp 480w, ../assets/looks/story/sky-b-760.webp 760w" sizes="min(440px, calc(100vw - 32px))" width="760" height="570" alt="" loading="lazy" decoding="async">
+        <svg class="ground" viewBox="0 0 440 130" preserveAspectRatio="none"><path d="M0,34 C110,14 300,10 440,30 L440,130 L0,130Z" fill="#ead7b6"/><path d="M0,60 C120,44 300,42 440,56 L440,130 L0,130Z" fill="#e3cca6"/></svg>
+        <span class="wchip" data-wchip data-empty>بذر</span>
+        <div class="pot">
+          <svg class="mound" viewBox="0 0 160 40"><ellipse cx="80" cy="30" rx="74" ry="9" fill="#4e3727" opacity=".2"/><path d="M14,30 C24,14 50,8 80,8 C110,8 136,14 146,30Z" fill="#7b5b44"/><path d="M34,20 C50,13 68,12 84,12 C102,12 116,15 126,20" stroke="#a07a5c" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/><path d="M8,30 q-1,-7 -4,-10 M12,31 q0,-7 3,-11 M150,31 q1,-7 4,-10 M146,31 q-1,-6 -4,-9" stroke="#86a06a" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+          <img class="wplant" data-wp="1" src="../assets/looks/story/plant-1.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="wplant" data-wp="2" src="../assets/looks/story/plant-2.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="wplant" data-wp="3" src="../assets/looks/story/plant-3.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <img class="wplant" data-wp="4" src="../assets/looks/story/plant-5.webp" width="480" height="720" alt="" loading="lazy" decoding="async">
+          <div class="drops" data-drops></div>
+        </div>
+        <div class="seed-host" data-seed='{"size":120,"mood":"happy"}' data-water-seed></div>
+      </div>
+      <div class="wfoot">
+        <p class="streak"><b data-streak>۰</b><span>روز پشت هم</span></p>
+        <button class="btn btn-dark" type="button" data-water-btn>آب بدهید</button>
+      </div>
+      <p class="sr" aria-live="polite" data-water-live></p>
     </div>
   </div>
 </section>
 
-
-<!-- ════ The end (brand book 1.1, «اصل بنیادین»): the figure clear, its three threads together ════ -->
-<section class="snap" id="start" data-k="start" aria-labelledby="h-start">
-  <svg class="drift d2" viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M50 150C20 70 140 10 220 50S250 190 150 180 40 90 120 40"/></svg>
-  <div class="st"><div class="wrap grid">
-    <div class="st-text">
-      <p class="principle latin" dir="ltr" data-in="rise" style="--a:.1;--b:.5;--dy:20px">We illuminate. You decide.</p>
-      <h2 class="h2" id="h-start"><span class="w" data-in="word" style="--a:0.16;--b:0.52">ما</span> <span class="w" data-in="word" style="--a:0.22;--b:0.58">مسیر</span> <span class="w" data-in="word" style="--a:0.28;--b:0.64">را</span> <span class="w" data-in="word" style="--a:0.34;--b:0.70">روشن‌تر</span> <span class="w" data-in="word" style="--a:0.40;--b:0.76">می‌کنیم؛</span> <span class="w" data-in="word" style="--a:0.46;--b:0.82">انتخاب</span> <span class="w" data-in="word" style="--a:0.52;--b:0.88">با</span> <span class="w" data-in="word" style="--a:0.58;--b:0.94">شماست.</span></h2>
-      <p class="lead" data-in="rise" style="--a:.5;--b:.85;--dy:20px">مسیر مناسب خودتان را انتخاب کنید.</p>
-      <a class="btn btn-go" href="https://app.bazrlife.ir/login" data-in="pop" style="--a:.6;--b:.95">شروع</a>
-      <p class="small muted" data-in="rise" style="--a:.7;--b:1;--dy:12px"><span class="term" dir="ltr">A place to know, to be, to become.</span></p>
+<!-- ── 7 · Instagram: six posts the content agent made for Bazr's page (~/workstation/bazr-instagram/posts/:
+     1405-08-17-talangor, idea-16-before-after slide 2, idea-14-inner-map, 1405-08-18-talangor, idea-13-comic slide 3,
+     1405-09-09-typography). Not yet approved by Owner پروژه (BZR-176), so this section is a draft like the page. Each
+     line is the post's own, in the post's own voice; none carries a health or nutrition claim. No link: the account's
+     public address is not in the posts' files. ── -->
+<section class="sec insta" id="insta" aria-labelledby="insta-h">
+  <div class="wrap">
+    <div class="head center rv">
+      <p class="eyebrow">اینستاگرام بذر<span class="draft">پیش‌نویس</span></p>
+      <h2 id="insta-h" class="h2">جمله‌هایی برای<br>یک لحظه مکث.</h2>
+      <p class="lead">چند پست کوتاه که برای صفحه‌ی اینستاگرام بذر آماده شده‌اند.</p>
     </div>
-    <div class="fz" aria-hidden="true"></div>
-  </div></div>
+    <ul class="ig">
+      <li class="rv"><figure><div class="ig-img"><img src="../assets/looks/story/insta/slow-360.webp" srcset="../assets/looks/story/insta/slow-360.webp 360w, ../assets/looks/story/insta/slow-600.webp 600w" sizes="(min-width:1024px) 300px, (min-width:700px) calc((100vw - 108px) / 3), calc(50vw - 22px)" width="600" height="750" alt="لاک‌پشتی که گلدانی روی لاکش دارد" loading="lazy" decoding="async"></div><figcaption>آهسته رفتن، ایستادن نیست</figcaption></figure></li>
+      <li class="rv" style="--d:80ms"><figure><div class="ig-img"><span class="ig-many" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="3" width="13" height="13" rx="2.5"/><path d="M16 19.5a1.5 1.5 0 0 1-1.5 1.5H5.5A2.5 2.5 0 0 1 3 18.5v-9A1.5 1.5 0 0 1 4.5 8"/></svg></span><img src="../assets/looks/story/insta/small-step-360.webp" srcset="../assets/looks/story/insta/small-step-360.webp 360w, ../assets/looks/story/insta/small-step-600.webp 600w" sizes="(min-width:1024px) 300px, (min-width:700px) calc((100vw - 108px) / 3), calc(50vw - 22px)" width="600" height="750" alt="" loading="lazy" decoding="async"></div><figcaption>همین قدم کوچیک هم ارزش داره</figcaption></figure></li>
+      <li class="rv" style="--d:160ms"><figure><div class="ig-img"><img src="../assets/looks/story/insta/map-360.webp" srcset="../assets/looks/story/insta/map-360.webp 360w, ../assets/looks/story/insta/map-600.webp 600w" sizes="(min-width:1024px) 300px, (min-width:700px) calc((100vw - 108px) / 3), calc(50vw - 22px)" width="600" height="750" alt="نقشه‌ای نقاشی‌شده از کوه و رود، با راهی از «روستای شروع» تا «قله‌ی خودِ واقعی»" loading="lazy" decoding="async"></div><figcaption>تو الان کجای این نقشه‌ای؟</figcaption></figure></li>
+      <li class="rv"><figure><div class="ig-img"><img src="../assets/looks/story/insta/seasons-360.webp" srcset="../assets/looks/story/insta/seasons-360.webp 360w, ../assets/looks/story/insta/seasons-600.webp 600w" sizes="(min-width:1024px) 300px, (min-width:700px) calc((100vw - 108px) / 3), calc(50vw - 22px)" width="600" height="750" alt="دو گلدان: یکی گل داده و دیگری هنوز غنچه است" loading="lazy" decoding="async"></div><figcaption>هر گلی فصل خودش رو داره</figcaption></figure></li>
+      <li class="rv" style="--d:80ms"><figure><div class="ig-img"><span class="ig-many" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="3" width="13" height="13" rx="2.5"/><path d="M16 19.5a1.5 1.5 0 0 1-1.5 1.5H5.5A2.5 2.5 0 0 1 3 18.5v-9A1.5 1.5 0 0 1 4.5 8"/></svg></span><img src="../assets/looks/story/insta/mountain-360.webp" srcset="../assets/looks/story/insta/mountain-360.webp 360w, ../assets/looks/story/insta/mountain-600.webp 600w" sizes="(min-width:1024px) 300px, (min-width:700px) calc((100vw - 108px) / 3), calc(50vw - 22px)" width="600" height="750" alt="آدمکی گرد که آسوده روی چند جعبه نشسته است" loading="lazy" decoding="async"></div><figcaption>کوه، یکی‌یکی کوچیک می‌شه</figcaption></figure></li>
+      <li class="rv" style="--d:160ms"><figure><div class="ig-img"><img src="../assets/looks/story/insta/growth-360.webp" srcset="../assets/looks/story/insta/growth-360.webp 360w, ../assets/looks/story/insta/growth-600.webp 600w" sizes="(min-width:1024px) 300px, (min-width:700px) calc((100vw - 108px) / 3), calc(50vw - 22px)" width="600" height="750" alt="" loading="lazy" decoding="async"></div><figcaption>رشد همیشه پرسروصدا نیست؛ گاهی فقط یه نفس عمیق‌تره</figcaption></figure></li>
+    </ul>
+  </div>
 </section>
+
+<!-- ── 8 · عضویت بذر (ADR-0006: the section is here; plan names, lengths and prices wait to be announced) ── -->
+<section class="sec member" id="membership" aria-labelledby="member-h">
+  <div class="wrap center">
+    <div class="head rv">
+      <p class="eyebrow">قیمت‌ها</p>
+      <h2 id="member-h" class="h2">عضویت بذر</h2>
+      <p class="lead">نام طرح‌ها، مدت و مبلغ هر کدام به‌زودی همین‌جا اعلام می‌شود.</p>
+    </div>
+    <div class="price rv" style="--d:80ms">
+      <ul class="plans">
+        <li><span class="pn">نام طرح</span><span class="ph" aria-hidden="true"></span><span class="soon">به‌زودی</span></li>
+        <li><span class="pn">نام طرح</span><span class="ph" aria-hidden="true"></span><span class="soon">به‌زودی</span></li>
+        <li><span class="pn">نام طرح</span><span class="ph" aria-hidden="true"></span><span class="soon">به‌زودی</span></li>
+      </ul>
+      <a class="btn btn-block" href="https://app.bazrlife.ir/login">شروع</a>
+      <p class="fine">مبلغ‌ها و جزئیات هر طرح بعد از اعلام رسمی اینجا قرار می‌گیرند.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── 9 · Install: the web app works on any phone; the Android app exists, its channel is not chosen yet (E1, BZR-109) ── -->
+<section class="sec install" id="install" aria-labelledby="install-h">
+  <div class="wrap">
+    <div class="head center rv">
+      <p class="eyebrow">نصب</p>
+      <h2 id="install-h" class="h2">بذر، روی گوشی شما.</h2>
+    </div>
+    <div class="inst-grid">
+      <article class="inst rv">
+        <span class="inst-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></span>
+        <h3>اپ وب</h3>
+        <p>روی هر گوشی، در مرورگر باز می‌شود.</p>
+        <ul>
+          <li>روی اندروید، از منوی مرورگر «افزودن به صفحه‌ی اصلی» را بزنید.</li>
+          <li>روی آیفون، بذر را از منوی اشتراک‌گذاری به صفحه‌ی اصلی اضافه کنید.</li>
+        </ul>
+        <div class="push"><a class="btn" href="https://app.bazrlife.ir/login">شروع</a></div>
+      </article>
+      <article class="inst rv" style="--d:80ms">
+        <span class="inst-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg></span>
+        <h3>اپ اندروید</h3>
+        <p>اپ اندروید بذر هم ساخته شده است. نشانی دریافتش به‌زودی همین‌جا قرار می‌گیرد.</p>
+        <div class="push"><span class="soon">به‌زودی</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ── 10 · Questions (highlight 5, today's landing; the AI answer waits for E3, as there) ── -->
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="head center rv">
+      <p class="eyebrow">سؤال‌ها</p>
+      <h2 id="faq-h" class="h2">سؤال‌های شما</h2>
+      <p class="lead">چیزهایی که معمولاً می‌پرسند.</p>
+    </div>
+    <div class="qa rv">
+      <details><summary>بذر رژیم غذایی است؟<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ans">نه. بذر فقط روی غذا یا وزن متمرکز نیست.</p></details>
+      <details><summary>بذر روان‌درمانی است؟<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ans">نه. بذر جایگزین روان‌درمانی یا خدمات پزشکی نیست. تمرکز بذر روی <i class="term" dir="ltr">Lifestyle Coaching</i>، شناخت رفتار و ایجاد تغییرات قابل اجرا در زندگی روزمره است.</p></details>
+      <!-- AI claim, off the page until Owner پروژه decides E3 (BZR-138), as on today's landing. -->
+      <details hidden data-pending="E3"><summary><i class="term" dir="ltr">AI</i> چه کاری انجام می‌دهد؟<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ans">کمک می‌کند اطلاعاتی که در طول مسیر ثبت می‌کنید بهتر تحلیل شوند، الگوهای تکرارشونده شناسایی شوند و تجربه‌ی شخصی‌تری داشته باشید.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ── 11 · The last call (brand book 1.1, «اصل بنیادین»; today's landing) ── -->
+<section class="final" aria-labelledby="final-h">
+  <div class="wrap">
+    <div class="fcard rv">
+      <div class="peek" aria-hidden="true"><div class="seed-host" data-seed='{"size":132,"face":"happy","enter":"happy"}' data-tap></div></div>
+      <h2 id="final-h" class="h2">مسیر مناسب خودتان را انتخاب کنید.</h2>
+      <a class="btn btn-lg" href="https://app.bazrlife.ir/login">شروع</a>
+      <p class="motto"><span class="term" dir="ltr">We illuminate. You decide.</span>ما مسیر را روشن‌تر می‌کنیم؛ انتخاب با شماست.</p>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer class="foot">
-  <div class="wrap grid">
-    <div class="f-brand stack">
-      <img class="foot-logo" src="../assets/looks/brand/logo-208.webp" width="208" height="216" alt="نشان بذر" loading="lazy">
-      <p class="small">مسیری برای آگاهی، حضور و تغییر</p>
-      <p class="small muted" style="margin-top:4px">بذر جایگزین روان‌درمانی یا خدمات پزشکی نیست.</p>
-    </div>
-    <div class="f-a">
-      <p class="foot-h">بذر</p>
-      <ul><li><a href="#body">بدن</a></li><li><a href="#mind">ذهن</a></li><li><a href="#soul">روح</a></li><li><a href="#path">مسیر</a></li><li><a href="#method">متد</a></li></ul>
-    </div>
-    <div class="f-b">
-      <p class="foot-h">بیشتر</p>
-      <ul><li><a href="#inside">داخل بذر</a></li><li><a href="#membership">عضویت بذر</a></li><li><a href="#faq">سؤال‌های شما</a></li><li><a href="https://app.bazrlife.ir/privacy">حریم خصوصی</a></li><li><a href="https://app.bazrlife.ir/terms">قوانین و شرایط</a></li></ul>
-    </div>
-    <!-- Contact and business identity (BZR-138, BZR-67): empty until Owner پروژه gives the facts, as on /garden/. -->
-    <div class="f-c" id="contact">
-      <p class="foot-h">تماس با ما</p>
-      <dl class="biz">
-        <div><dt>مالک کسب‌وکار</dt><dd data-fact="owner"></dd></div>
-        <div><dt>نشانی</dt><dd data-fact="address"></dd></div>
-        <div><dt>تلفن</dt><dd data-fact="phone"></dd></div>
-        <div><dt>ایمیل</dt><dd data-fact="email"></dd></div>
-      </dl>
-      <div class="seal" id="enamad"></div>
-    </div>
-    <div class="legal"><span>© ۱۴۰۵ بذر</span><span>پیش‌نمایش داخلی تیم · هنوز منتشر نشده</span></div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand"><img src="../assets/looks/story/logo-96.webp" width="48" height="50" alt="" loading="lazy"><div><b>بذر</b><span>مسیری برای آگاهی، حضور و تغییر</span></div></div>
+    <nav aria-label="پیوندها">
+      <a href="https://app.bazrlife.ir/privacy">حریم خصوصی</a>
+      <a href="https://app.bazrlife.ir/terms">قوانین و شرایط</a>
+    </nav>
+    <p class="legal">بذر جایگزین روان‌درمانی یا خدمات پزشکی نیست.<br>© ۱۴۰۵ بذر · پیش‌نمایش داخلی تیم · هنوز منتشر نشده</p>
   </div>
 </footer>
-<div class="pills" aria-hidden="true"><p class="pill pill-g"><span>اول خودتون رو می‌شناسید.</span></p><p class="pill pill-c"><span>قدم‌به‌قدم مسیرتون رو می‌سازید.</span></p><p class="pill pill-g"><span>هر قدمی که در مسیرتون جلو می‌رید، بذر شما هم رشد می‌کنه.</span></p><p class="pill pill-c"><span>قدم‌های کوچک. پیگیری مداوم.</span></p><p class="pill pill-g"><span>انتخاب با شماست.</span></p></div>
-
-<script src="../assets/looks/thread/thread.js" defer></script>
 </body>
 </html>
