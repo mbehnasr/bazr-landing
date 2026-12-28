@@ -34,21 +34,19 @@
   const reducedMQ = matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-  // Match thread.js v14 timeline constants (te = 0.42, Ye = 4)
-  const TE = 0.42;
-  const YE = 4;
-  const oe = (t) => TE + (1 - TE) * t;
-  const BT = [0, 0.14, 0.44, 0.56].map(oe);
+  // Match thread.js v17 timeline constants (te = 0.94, Ye = 8 — only the 8 new story scenes!)
+  const TE = 0.94;
+  const YE = 8;
 
   const CHAPTERS = [
-    { label: "آغاز", depth: "سطح خاک", frac: TE * (0.5 / YE), b0: 0, b1: TE * (1 / YE), kind: "tale", i: 0 },
-    { label: "دیدار", depth: "زیر خاک", frac: TE * (1.5 / YE), b0: TE * (1 / YE), b1: TE * (2 / YE), kind: "tale", i: 1 },
-    { label: "تصمیم", depth: "در اعماق", frac: TE * (2.5 / YE), b0: TE * (2 / YE), b1: TE * (3 / YE), kind: "tale", i: 2 },
-    { label: "همراهی", depth: "هم‌مسیر", frac: TE * (3.5 / YE), b0: TE * (3 / YE), b1: TE, kind: "tale", i: 3 },
-    { label: "داخل بذر", depth: "شناخت", frac: (BT[0] + BT[1]) / 2, b0: BT[0], b1: BT[1], kind: "step", i: 0 },
-    { label: "در مسیر", depth: "گام‌به‌گام", frac: (BT[1] + BT[2]) / 2, b0: BT[1], b1: BT[2], kind: "step", i: 1 },
-    { label: "الگوها", depth: "الگوها", frac: (BT[2] + BT[3]) / 2, b0: BT[2], b1: BT[3], kind: "step", i: 2 },
-    { label: "رشد", depth: "رو به نور", frac: oe(0.76), b0: BT[3], b1: 0.94, kind: "step", i: 3 },
+    { label: "آغاز", depth: "سلام!", frac: TE * (0.5 / YE), b0: 0, b1: TE * (1 / YE), kind: "tale", i: 0 },
+    { label: "کنجکاوی", depth: "جست‌وجو", frac: TE * (1.5 / YE), b0: TE * (1 / YE), b1: TE * (2 / YE), kind: "tale", i: 1 },
+    { label: "آشنایی", depth: "هم‌مسیرها", frac: TE * (2.5 / YE), b0: TE * (2 / YE), b1: TE * (3 / YE), kind: "tale", i: 2 },
+    { label: "روزهای قشنگ", depth: "آرامش", frac: TE * (3.5 / YE), b0: TE * (3 / YE), b1: TE * (4 / YE), kind: "tale", i: 3 },
+    { label: "چالش‌ها", depth: "باران", frac: TE * (4.5 / YE), b0: TE * (4 / YE), b1: TE * (5 / YE), kind: "tale", i: 4 },
+    { label: "رشد", depth: "جوانه", frac: TE * (5.5 / YE), b0: TE * (5 / YE), b1: TE * (6 / YE), kind: "tale", i: 5 },
+    { label: "خود واقعی", depth: "رو به نور", frac: TE * (6.5 / YE), b0: TE * (6 / YE), b1: TE * (7 / YE), kind: "tale", i: 6 },
+    { label: "همراهی", depth: "با هم", frac: TE * (7.5 / YE), b0: TE * (7 / YE), b1: TE, kind: "tale", i: 7 },
   ];
 
   // Pentatonic ascending chimes (Hz) for the optional OFF-by-default soundscape
@@ -59,7 +57,7 @@
 
   // ── 1. Split story quotes into accessible word spans + assign speaker voice ──
   tales.forEach((fig, idx) => {
-    fig.dataset.speaker = idx === 1 || idx === 3 ? "worm" : "seed";
+    fig.dataset.speaker = "seed";
     const line = fig.querySelector(".tl-line");
     if (!line || line.dataset.split) return;
     const text = (line.textContent || "").trim();
@@ -252,6 +250,26 @@
   });
   pin.appendChild(strip);
 
+  // Wire skip-story link («گذشتن از داستان بذر») to jump cleanly past #inside into #membership
+  const skipLink = document.getElementById("dv-skip");
+  if (skipLink) {
+    skipLink.addEventListener("click", (e) => {
+      const next = document.getElementById("membership");
+      if (!next) return;
+      e.preventDefault();
+      clearPeek();
+      const targetY = next.getBoundingClientRect().top + scrollY;
+      scrollTo({ top: targetY, behavior: reducedMQ.matches ? "auto" : "smooth" });
+      const heading = next.querySelector("h2") || next;
+      const hadTab = heading.hasAttribute("tabindex");
+      if (!hadTab) heading.setAttribute("tabindex", "-1");
+      heading.focus({ preventScroll: true });
+      if (!hadTab) {
+        heading.addEventListener("blur", () => heading.removeAttribute("tabindex"), { once: true });
+      }
+    });
+  }
+
   // Optional OFF-by-default ambient soundscape toggle (pure Web Audio API)
   const audioBtn = document.createElement("button");
   audioBtn.type = "button";
@@ -375,7 +393,7 @@
       setGrowStage(peekSc - 5);
       return;
     }
-    if (activeChapter !== 7) {
+    if (activeChapter !== 11) {
       setGrowStage(-1);
       return;
     }
@@ -391,7 +409,7 @@
   function syncChapter() {
     const taleIdx = tales.findIndex((el) => el.classList.contains("on"));
     const stepIdx = steps.findIndex((el) => el.classList.contains("on"));
-    const idx = taleIdx >= 0 ? taleIdx : stepIdx >= 0 ? 4 + stepIdx : -1;
+    const idx = taleIdx >= 0 ? taleIdx : stepIdx >= 0 ? 8 + stepIdx : -1;
     if (idx !== activeChapter) {
       const prev = activeChapter;
       activeChapter = idx;
@@ -416,10 +434,10 @@
       if (idx === 0) {
         root.dataset.beat = "open";
         root.dataset.speaker = "seed";
-      } else if (idx > 0 && idx < 4) {
+      } else if (idx > 0 && idx < 8) {
         root.dataset.beat = "dialogue";
-        root.dataset.speaker = idx === 1 || idx === 3 ? "worm" : "seed";
-      } else if (idx >= 4) {
+        root.dataset.speaker = "seed";
+      } else if (idx >= 8) {
         root.dataset.beat = "deck";
         delete root.dataset.speaker;
       } else {
@@ -427,9 +445,10 @@
         delete root.dataset.speaker;
       }
 
-      if (idx === 2 || idx === 3) setMood("glow");
-      else if (idx === 6) setMood("patterns");
-      else if (idx === 7) setMood("dawn");
+      if (idx === 4) setMood("rain");
+      else if (idx === 2 || idx === 3 || idx === 7) setMood("glow");
+      else if (idx === 5 || idx === 6 || idx === 11) setMood("dawn");
+      else if (idx === 10) setMood("patterns");
       else setMood("soil");
 
       clearPeek();
@@ -574,8 +593,8 @@
 
     // Smooth entry starting softly as #inside approaches viewport top
     const enter = smoothstep(clamp01((vh * 0.42 - rect.top) / (vh * 0.36)));
-    // Smooth exit completing BEFORE #why reaches viewport (zero color bleed!)
-    const exit = 1 - smoothstep(clamp01((a - 0.89) / 0.088));
+    // Smooth exit completing cleanly after Beat 8 (zero color bleed into #membership!)
+    const exit = 1 - smoothstep(clamp01((a - 0.945) / 0.055));
     diveFade = Math.round(enter * exit * 1000) / 1000;
     if (rect.bottom <= 0 || rect.top >= vh) diveFade = 0;
 
@@ -693,7 +712,7 @@
       const blossom = dawn && growStage >= 3;
       const stem = dawn && growStage === 2;
       const patterns = mood === "patterns";
-      const companion = activeChapter === 3;
+      const companion = activeChapter === 2 || activeChapter === 7;
       const warm = mood === "glow";
       const worm = root.dataset.speaker === "worm";
       const time = now * 0.001;
